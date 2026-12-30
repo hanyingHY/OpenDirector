@@ -1,0 +1,275 @@
+{
+  "revision": "23dd72ef647dd2ec00561cc7624f5f93b439f112",
+  "scriptSha256": "2ed6bef8074d0fe20253faa3d877811e48ab7261b7f43346d31c4ee7361d9884",
+  "time": "2026-12-31T06:39:33+08:00",
+  "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+  "scope": "Real FFmpeg with synthetic half-frame masks. Direct probes bypass conform. No model calls.",
+  "cases": {},
+  "rawWebmWithoutConform": {
+    "sourceCommand": [
+      "ffmpeg",
+      "-nostdin",
+      "-v",
+      "error",
+      "-n",
+      "-f",
+      "lavfi",
+      "-i",
+      "testsrc2=size=64x36:rate=24:duration=1",
+      "-f",
+      "lavfi",
+      "-i",
+      "sine=frequency=440:sample_rate=48000:duration=1.8",
+      "-c:v",
+      "libvpx",
+      "-c:a",
+      "libopus",
+      "-threads:v",
+      "1",
+      "shared-24.webm"
+    ],
+    "direct": true,
+    "input": {
+      "sha256": "3bc941141f129da72862934f1ffb650a7fce6d11e629b3cb16d5998d32081beb",
+      "frames": 24,
+      "pts": [
+        0.0,
+        0.042,
+        0.083,
+        0.125,
+        0.167,
+        0.208,
+        0.25,
+        0.292,
+        0.333,
+        0.375,
+        0.417,
+        0.458,
+        0.5,
+        0.542,
+        0.583,
+        0.625,
+        0.667,
+        0.708,
+        0.75,
+        0.792,
+        0.833,
+        0.875,
+        0.917,
+        0.958
+      ],
+      "video": {
+        "codec_name": "vp8",
+        "codec_type": "video",
+        "r_frame_rate": "24/1",
+        "start_time": "0.000000",
+        "nb_read_frames": "24"
+      },
+      "audio": [
+        {
+          "codec_name": "opus",
+          "codec_type": "audio",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "nb_read_frames": "91"
+        }
+      ],
+      "seconds": 1.808
+    },
+    "matteInput": {
+      "sha256": "3bc941141f129da72862934f1ffb650a7fce6d11e629b3cb16d5998d32081beb",
+      "frames": 24,
+      "pts": [
+        0.0,
+        0.042,
+        0.083,
+        0.125,
+        0.167,
+        0.208,
+        0.25,
+        0.292,
+        0.333,
+        0.375,
+        0.417,
+        0.458,
+        0.5,
+        0.542,
+        0.583,
+        0.625,
+        0.667,
+        0.708,
+        0.75,
+        0.792,
+        0.833,
+        0.875,
+        0.917,
+        0.958
+      ],
+      "video": {
+        "codec_name": "vp8",
+        "codec_type": "video",
+        "r_frame_rate": "24/1",
+        "start_time": "0.000000",
+        "nb_read_frames": "24"
+      },
+      "audio": [
+        {
+          "codec_name": "opus",
+          "codec_type": "audio",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "nb_read_frames": "91"
+        }
+      ],
+      "seconds": 1.808
+    },
+    "expected": 1.0,
+    "fps": 24.0,
+    "outputs": {
+      "black": {
+        "sha256": "3b0841106b400b88b3e2d6a42b45d5629e1ec2cd56ca70c5d06c5d47817d611b",
+        "frames": 23,
+        "pts": [
+          0.0,
+          0.041667,
+          0.083333,
+          0.125,
+          0.166667,
+          0.208333,
+          0.25,
+          0.291667,
+          0.333333,
+          0.375,
+          0.416667,
+          0.458333,
+          0.5,
+          0.541667,
+          0.583333,
+          0.625,
+          0.666667,
+          0.708333,
+          0.75,
+          0.791667,
+          0.833333,
+          0.875,
+          0.916667
+        ],
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "r_frame_rate": "24/1",
+          "start_time": "0.000000",
+          "duration": "0.958333",
+          "nb_read_frames": "23"
+        },
+        "audio": [
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "start_time": "0.000000",
+            "duration": "0.938667",
+            "nb_read_frames": "44"
+          }
+        ],
+        "seconds": 0.958333
+      },
+      "green": {
+        "sha256": "f36cffaea1ad23065108274cd4b8bd4a5a86a7614eaf8adc7dbbb81ee83a6431",
+        "frames": 23,
+        "pts": [
+          0.0,
+          0.041667,
+          0.083333,
+          0.125,
+          0.166667,
+          0.208333,
+          0.25,
+          0.291667,
+          0.333333,
+          0.375,
+          0.416667,
+          0.458333,
+          0.5,
+          0.541667,
+          0.583333,
+          0.625,
+          0.666667,
+          0.708333,
+          0.75,
+          0.791667,
+          0.833333,
+          0.875,
+          0.916667
+        ],
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "r_frame_rate": "24/1",
+          "start_time": "0.000000",
+          "duration": "0.958333",
+          "nb_read_frames": "23"
+        },
+        "audio": [
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "start_time": "0.000000",
+            "duration": "0.938667",
+            "nb_read_frames": "44"
+          }
+        ],
+        "seconds": 0.958333
+      },
+      "transparent": {
+        "sha256": "876de40c5f1aafd8c5679244258b5b252e95b5e183c368c114e55ed7506ac1e3",
+        "frames": 25,
+        "pts": [
+          0.0,
+          0.042,
+          0.083,
+          0.125,
+          0.167,
+          0.208,
+          0.25,
+          0.292,
+          0.333,
+          0.375,
+          0.417,
+          0.458,
+          0.5,
+          0.542,
+          0.583,
+          0.625,
+          0.667,
+          0.708,
+          0.75,
+          0.792,
+          0.833,
+          0.875,
+          0.917,
+          0.958,
+          1.0
+        ],
+        "video": {
+          "codec_name": "vp9",
+          "codec_type": "video",
+          "r_frame_rate": "24/1",
+          "start_time": "0.000000",
+          "nb_read_frames": "25"
+        },
+        "audio": [
+          {
+            "codec_name": "opus",
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "start_time": "0.000000",
+            "nb_read_frames": "69"
+          }
+        ],
+        "seconds": 1.368
+      }
+    }
+  }
+}

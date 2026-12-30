@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "base": "23dd72ef647dd2ec00561cc7624f5f93b439f112",
+  "head": "6099fdc89f3d1499becdaee61e5d2f60c92af396",
+  "diffSha256": "faeee30550e6ba133d14c65c77a1103b5b476def702846ceccb4a95205346906",
+  "issue": null,
+  "bug": "video-matting retained an audio tail beyond the one-second conformed picture",
+  "input": {
+    "file": "pattern.mp4",
+    "sha256": "dae18c3fd856f1c8fb01a0ba755ba22210c53b49a640cd6179e7367af9902d64",
+    "video": {
+      "codec": "h264",
+      "frames": 24,
+      "fps": "24/1",
+      "seconds": 1.0
+    },
+    "audio": {
+      "codec": "aac",
+      "channels": 1,
+      "sampleRate": 44100,
+      "seconds": 0.5
+    }
+  },
+  "runs": {
+    "base4": {
+      "revision": "23dd72ef647dd2ec00561cc7624f5f93b439f112",
+      "status": "succeeded",
+      "assetDurationMs": 1771,
+      "containerSeconds": "1.770667",
+      "videoSeconds": "1.000000",
+      "audioSeconds": "1.770667",
+      "outputSha256": "d408e511bbff6bf4cef13b304c4b69c09dd121c3c3ecf59a719bf4d2de941860",
+      "outputBytes": 16606,
+      "chrome": {
+        "sha256": "d408e511bbff6bf4cef13b304c4b69c09dd121c3c3ecf59a719bf4d2de941860",
+        "width": 64,
+        "height": 36,
+        "start": 0,
+        "end": 1.770667,
+        "duration": 1.770667,
+        "totalFrames": 24,
+        "droppedFrames": 0,
+        "ended": true,
+        "error": null
+      },
+      "trim": {
+        "label": "00:00.00 / 00:01.77",
+        "seconds": "1.77 s"
+      }
+    },
+    "head1": {
+      "revision": "6099fdc89f3d1499becdaee61e5d2f60c92af396",
+      "status": "succeeded",
+      "assetDurationMs": 1000,
+      "containerSeconds": "1.000000",
+      "videoSeconds": "1.000000",
+      "audioSeconds": "1.000000",
+      "outputSha256": "bd5772cc021f6cb18f1aa7f898d3c3d97e2ef75a4909885c12286203fd423e57",
+      "outputBytes": 16254,
+      "chrome": {
+        "sha256": "bd5772cc021f6cb18f1aa7f898d3c3d97e2ef75a4909885c12286203fd423e57",
+        "width": 64,
+        "height": 36,
+        "start": 0,
+        "end": 1,
+        "duration": 1,
+        "totalFrames": 24,
+        "droppedFrames": 0,
+        "ended": true,
+        "error": null
+      },
+      "trim": {
+        "label": "00:00.00 / 00:01.00",
+        "seconds": "1.00 s"
+      }
+    }
+  },
+  "comparison": {
+    "sameSourceAndConformedBytes": true,
+    "sameOutputVideoFrameHashes": true,
+    "background": "black",
+    "videoFrames": 24,
+    "droppedFrames": {
+      "base4": 0,
+      "head1": 0
+    },
+    "browserPlaybackEnded": {
+      "base4": true,
+      "head1": true
+    }
+  },
+  "network": {
+    "externalRequests": {
+      "base4": [],
+      "head1": []
+    },
+    "generationCalls": {
+      "base4": [],
+      "head1": []
+    },
+    "portsClosed": true
+  },
+  "validation": {
+    "candidateFocused": "4 passed",
+    "baselineFocused": "4 failed on duration",
+    "mediaAndAssets": "335 passed, 9 skipped, 1 warning",
+    "static": "pre-commit range checks passed",
+    "contracts": "5 import contracts passed",
+    "generated": "creation contracts verified",
+    "gpu": "not used"
+  },
+  "limitations": [
+    "SAM3 response used tests/python/media_tools/test_tool_tasks.py tracking_server through HTTPX MockTransport.",
+    "CPU FFmpeg 9.0.2 on Windows.",
+    "The app path conforms the source to CFR H.264/AAC before matte; direct raw-WebM boundary probes are separate and are not used as an application result."
+  ]
+}

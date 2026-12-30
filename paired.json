@@ -1,0 +1,88 @@
+{
+  "fixture": "local browser with test_tool_tasks.tracking_server via httpx.MockTransport",
+  "revisions": {
+    "base4": {
+      "revision": "23dd72ef647dd2ec00561cc7624f5f93b439f112",
+      "mattedSha256": "d408e511bbff6bf4cef13b304c4b69c09dd121c3c3ecf59a719bf4d2de941860",
+      "mattedBytes": 16606,
+      "assetDurationMs": 1771,
+      "containerSeconds": "1.770667",
+      "videoSeconds": "1.000000",
+      "audioSeconds": "1.770667",
+      "chromeDuration": 1.770667,
+      "chromeFrames": 24,
+      "trimLabel": "00:00.00 / 00:01.77",
+      "trimText": "Trim\nVideo matting\n▶\n00:00.00\n00:01.77\n1.77 s\nStart\ns\nEnd\ns\nSelect full range\nOutput format\nWebM\nMP4\n\nProcessed locally into WebM. Processing plays back the selected clip.\n\nCancel\nConfirm and add to canvas",
+      "selection": "selection.png",
+      "download": "matted.mp4",
+      "canvas": "canvas.png",
+      "trimScreenshot": "trim.png",
+      "trimPanel": "trim-panel.png"
+    },
+    "head1": {
+      "revision": "6099fdc89f3d1499becdaee61e5d2f60c92af396",
+      "mattedSha256": "bd5772cc021f6cb18f1aa7f898d3c3d97e2ef75a4909885c12286203fd423e57",
+      "mattedBytes": 16254,
+      "assetDurationMs": 1000,
+      "containerSeconds": "1.000000",
+      "videoSeconds": "1.000000",
+      "audioSeconds": "1.000000",
+      "chromeDuration": 1,
+      "chromeFrames": 24,
+      "trimLabel": "00:00.00 / 00:01.00",
+      "trimText": "Trim\nVideo matting\n▶\n00:00.00\n00:01.00\n1.00 s\nStart\ns\nEnd\ns\nSelect full range\nOutput format\nWebM\nMP4\n\nProcessed locally into WebM. Processing plays back the selected clip.\n\nCancel\nConfirm and add to canvas",
+      "selection": "selection.png",
+      "download": "matted.mp4",
+      "canvas": "canvas.png",
+      "trimScreenshot": "trim.png",
+      "trimPanel": "trim-panel.png"
+    }
+  },
+  "input": {
+    "file": "pattern.mp4",
+    "sha256": "dae18c3fd856f1c8fb01a0ba755ba22210c53b49a640cd6179e7367af9902d64",
+    "video": "H.264 64x36 24 frames at 24 fps, 1.000000 s",
+    "audio": "AAC mono 44.1 kHz, 0.500000 s",
+    "conformedAudio": "AAC stereo 48 kHz, 0.500000 s"
+  },
+  "mock": {
+    "fixture": "tests/python/media_tools/test_tool_tasks.py::tracking_server",
+    "transport": "httpx.MockTransport",
+    "path": "/v1/videos/segmentations",
+    "mockPrompts": [
+      "person"
+    ],
+    "conformedSha256": "2105e13a3277f3cb54b0a1a67055dd0ac27a98a15886d84c4b8d4d6278f0584f",
+    "responseSha256": "85a5010b2fc511048a4b7bf85b4d4688cac5fa57c37757dfebffe61aeed6b876",
+    "width": 64,
+    "height": 36,
+    "fps": 24.0,
+    "maskFrames": 24,
+    "mask": "left half of each 64 x 36 frame"
+  },
+  "comparison": {
+    "sameSourceAndConformedBytes": true,
+    "sameOutputVideoFrameHashes": true,
+    "background": "black",
+    "videoFrames": 24,
+    "droppedFrames": {
+      "base4": 0,
+      "head1": 0
+    },
+    "browserPlaybackEnded": {
+      "base4": true,
+      "head1": true
+    }
+  },
+  "network": {
+    "externalRequests": {
+      "base4": [],
+      "head1": []
+    },
+    "generationCalls": {
+      "base4": [],
+      "head1": []
+    },
+    "portsClosed": true
+  }
+}

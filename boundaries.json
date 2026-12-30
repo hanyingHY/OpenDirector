@@ -1,0 +1,2252 @@
+{
+  "revision": "6099fdc89f3d1499becdaee61e5d2f60c92af396",
+  "scriptSha256": "2ed6bef8074d0fe20253faa3d877811e48ab7261b7f43346d31c4ee7361d9884",
+  "time": "2026-12-31T06:40:11+08:00",
+  "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+  "scope": "Real FFmpeg with synthetic half-frame masks. Direct probes bypass conform. No model calls.",
+  "cases": {
+    "long": {
+      "sourceCommand": [
+        "ffmpeg",
+        "-nostdin",
+        "-v",
+        "error",
+        "-n",
+        "-f",
+        "lavfi",
+        "-i",
+        "testsrc2=size=64x36:rate=24:duration=1",
+        "-f",
+        "lavfi",
+        "-i",
+        "sine=frequency=440:sample_rate=48000:duration=1.8",
+        "-c:v",
+        "libx264",
+        "-c:a",
+        "aac",
+        "-threads:v",
+        "1",
+        "raw.mp4"
+      ],
+      "direct": false,
+      "input": {
+        "sha256": "dd6450cce004a6901c6867620c25dfedd26d7457b448a2e560e7c1a0860e3171",
+        "frames": 24,
+        "pts": [
+          0.0,
+          0.041667,
+          0.083333,
+          0.125,
+          0.166667,
+          0.208333,
+          0.25,
+          0.291667,
+          0.333333,
+          0.375,
+          0.416667,
+          0.458333,
+          0.5,
+          0.541667,
+          0.583333,
+          0.625,
+          0.666667,
+          0.708333,
+          0.75,
+          0.791667,
+          0.833333,
+          0.875,
+          0.916667,
+          0.958333
+        ],
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "r_frame_rate": "24/1",
+          "start_time": "0.000000",
+          "duration": "1.000000",
+          "nb_read_frames": "24"
+        },
+        "audio": [
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "start_time": "0.000000",
+            "duration": "1.800000",
+            "nb_read_frames": "85"
+          }
+        ],
+        "seconds": 1.8
+      },
+      "matteInput": {
+        "sha256": "f371c14e0b482ceaa28de897d072068a38a711b728ffbe40dda49be467255492",
+        "frames": 24,
+        "pts": [
+          0.0,
+          0.041667,
+          0.083333,
+          0.125,
+          0.166667,
+          0.208333,
+          0.25,
+          0.291667,
+          0.333333,
+          0.375,
+          0.416667,
+          0.458333,
+          0.5,
+          0.541667,
+          0.583333,
+          0.625,
+          0.666667,
+          0.708333,
+          0.75,
+          0.791667,
+          0.833333,
+          0.875,
+          0.916667,
+          0.958333
+        ],
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "r_frame_rate": "24/1",
+          "start_time": "0.000000",
+          "duration": "1.000000",
+          "nb_read_frames": "24"
+        },
+        "audio": [
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "start_time": "0.000000",
+            "duration": "1.800000",
+            "nb_read_frames": "85"
+          }
+        ],
+        "seconds": 1.8
+      },
+      "expected": 1.0,
+      "fps": 24.0,
+      "outputs": {
+        "black": {
+          "sha256": "1903788b8c7753c0cf77a13ff64abdfb33a84419d642b433bb2ba093daa61973",
+          "frames": 24,
+          "pts": [
+            0.0,
+            0.041667,
+            0.083333,
+            0.125,
+            0.166667,
+            0.208333,
+            0.25,
+            0.291667,
+            0.333333,
+            0.375,
+            0.416667,
+            0.458333,
+            0.5,
+            0.541667,
+            0.583333,
+            0.625,
+            0.666667,
+            0.708333,
+            0.75,
+            0.791667,
+            0.833333,
+            0.875,
+            0.916667,
+            0.958333
+          ],
+          "video": {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "r_frame_rate": "24/1",
+            "start_time": "0.000000",
+            "duration": "1.000000",
+            "nb_read_frames": "24"
+          },
+          "audio": [
+            {
+              "codec_name": "aac",
+              "codec_type": "audio",
+              "r_frame_rate": "0/0",
+              "start_time": "0.000000",
+              "duration": "1.000000",
+              "nb_read_frames": "47"
+            }
+          ],
+          "seconds": 1.0
+        },
+        "green": {
+          "sha256": "03f500cad68db7471febd7e40ac133b49c3f985ec1d9ad970635171de6b7faa2",
+          "frames": 24,
+          "pts": [
+            0.0,
+            0.041667,
+            0.083333,
+            0.125,
+            0.166667,
+            0.208333,
+            0.25,
+            0.291667,
+            0.333333,
+            0.375,
+            0.416667,
+            0.458333,
+            0.5,
+            0.541667,
+            0.583333,
+            0.625,
+            0.666667,
+            0.708333,
+            0.75,
+            0.791667,
+            0.833333,
+            0.875,
+            0.916667,
+            0.958333
+          ],
+          "video": {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "r_frame_rate": "24/1",
+            "start_time": "0.000000",
+            "duration": "1.000000",
+            "nb_read_frames": "24"
+          },
+          "audio": [
+            {
+              "codec_name": "aac",
+              "codec_type": "audio",
+              "r_frame_rate": "0/0",
+              "start_time": "0.000000",
+              "duration": "1.000000",
+              "nb_read_frames": "47"
+            }
+          ],
+          "seconds": 1.0
+        },
+        "transparent": {
+          "sha256": "6b64321e1ff891700cd3fa0e22cd368a1e521a15ee3ce381e09476025d0be701",
+          "frames": 24,
+          "pts": [
+            0.0,
+            0.042,
+            0.083,
+            0.125,
+            0.167,
+            0.208,
+            0.25,
+            0.292,
+            0.333,
+            0.375,
+            0.417,
+            0.458,
+            0.5,
+            0.542,
+            0.583,
+            0.625,
+            0.667,
+            0.708,
+            0.75,
+            0.792,
+            0.833,
+            0.875,
+            0.917,
+            0.958
+          ],
+          "video": {
+            "codec_name": "vp9",
+            "codec_type": "video",
+            "r_frame_rate": "24/1",
+            "start_time": "0.000000",
+            "nb_read_frames": "24"
+          },
+          "audio": [
+            {
+              "codec_name": "opus",
+              "codec_type": "audio",
+              "r_frame_rate": "0/0",
+              "start_time": "0.000000",
+              "nb_read_frames": "51"
+            }
+          ],
+          "seconds": 1.008
+        }
+      }
+    },
+    "ntsc": {
+      "sourceCommand": [
+        "ffmpeg",
+        "-nostdin",
+        "-v",
+        "error",
+        "-n",
+        "-f",
+        "lavfi",
+        "-i",
+        "testsrc2=size=64x36:rate=30000/1001:duration=1",
+        "-f",
+        "lavfi",
+        "-i",
+        "sine=frequency=440:sample_rate=48000:duration=0.5",
+        "-c:v",
+        "libx264",
+        "-c:a",
+        "aac",
+        "-threads:v",
+        "1",
+        "raw.mp4"
+      ],
+      "direct": false,
+      "input": {
+        "sha256": "eefa09065473ed1e68679f541d36e76afb4c99868053220a8dab1f0681a8fbb1",
+        "frames": 30,
+        "pts": [
+          0.0,
+          0.033367,
+          0.066733,
+          0.1001,
+          0.133467,
+          0.166833,
+          0.2002,
+          0.233567,
+          0.266933,
+          0.3003,
+          0.333667,
+          0.367033,
+          0.4004,
+          0.433767,
+          0.467133,
+          0.5005,
+          0.533867,
+          0.567233,
+          0.6006,
+          0.633967,
+          0.667333,
+          0.7007,
+          0.734067,
+          0.767433,
+          0.8008,
+          0.834167,
+          0.867533,
+          0.9009,
+          0.934267,
+          0.967633
+        ],
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "r_frame_rate": "30000/1001",
+          "start_time": "0.000000",
+          "duration": "1.001000",
+          "nb_read_frames": "30"
+        },
+        "audio": [
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "start_time": "0.000000",
+            "duration": "0.500000",
+            "nb_read_frames": "24"
+          }
+        ],
+        "seconds": 1.001
+      },
+      "matteInput": {
+        "sha256": "9ff3fcfacf4c6a0294324ef4e5f39677d10cfffa884ef097a896fd0991fc023d",
+        "frames": 30,
+        "pts": [
+          0.0,
+          0.033367,
+          0.066733,
+          0.1001,
+          0.133467,
+          0.166834,
+          0.2002,
+          0.233567,
+          0.266934,
+          0.3003,
+          0.333667,
+          0.367034,
+          0.4004,
+          0.433767,
+          0.467134,
+          0.500501,
+          0.533867,
+          0.567234,
+          0.600601,
+          0.633967,
+          0.667334,
+          0.700701,
+          0.734067,
+          0.767434,
+          0.800801,
+          0.834168,
+          0.867534,
+          0.900901,
+          0.934268,
+          0.967634
+        ],
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "r_frame_rate": "2997/100",
+          "start_time": "0.000000",
+          "duration": "1.001001",
+          "nb_read_frames": "30"
+        },
+        "audio": [
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "start_time": "0.000000",
+            "duration": "0.500000",
+            "nb_read_frames": "24"
+          }
+        ],
+        "seconds": 1.001001
+      },
+      "expected": 1.0010000000000001,
+      "fps": 29.97002997002997,
+      "outputs": {
+        "black": {
+          "sha256": "dde3a72b72faddcccc7b7d33d8cb1539b89bc12671aeb477b5980a6d11f2458a",
+          "frames": 30,
+          "pts": [
+            0.0,
+            0.033367,
+            0.066733,
+            0.1001,
+            0.133467,
+            0.166833,
+            0.2002,
+            0.233567,
+            0.266933,
+            0.3003,
+            0.333667,
+            0.367033,
+            0.4004,
+            0.433767,
+            0.467133,
+            0.5005,
+            0.533867,
+            0.567233,
+            0.6006,
+            0.633967,
+            0.667333,
+            0.7007,
+            0.734067,
+            0.767433,
+            0.8008,
+            0.834167,
+            0.867533,
+            0.9009,
+            0.934267,
+            0.967633
+          ],
+          "video": {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "r_frame_rate": "979001/32666",
+            "start_time": "0.000000",
+            "duration": "1.001000",
+            "nb_read_frames": "30"
+          },
+          "audio": [
+            {
+              "codec_name": "aac",
+              "codec_type": "audio",
+              "r_frame_rate": "0/0",
+              "start_time": "0.000000",
+              "duration": "1.001000",
+              "nb_read_frames": "47"
+            }
+          ],
+          "seconds": 1.001
+        },
+        "green": {
+          "sha256": "cd4e1166abc2eab3ef3de10b64494e692bc63e1547bf23cbdb74924d2c794c72",
+          "frames": 30,
+          "pts": [
+            0.0,
+            0.033367,
+            0.066733,
+            0.1001,
+            0.133467,
+            0.166833,
+            0.2002,
+            0.233567,
+            0.266933,
+            0.3003,
+            0.333667,
+            0.367033,
+            0.4004,
+            0.433767,
+            0.467133,
+            0.5005,
+            0.533867,
+            0.567233,
+            0.6006,
+            0.633967,
+            0.667333,
+            0.7007,
+            0.734067,
+            0.767433,
+            0.8008,
+            0.834167,
+            0.867533,
+            0.9009,
+            0.934267,
+            0.967633
+          ],
+          "video": {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "r_frame_rate": "979001/32666",
+            "start_time": "0.000000",
+            "duration": "1.001000",
+            "nb_read_frames": "30"
+          },
+          "audio": [
+            {
+              "codec_name": "aac",
+              "codec_type": "audio",
+              "r_frame_rate": "0/0",
+              "start_time": "0.000000",
+              "duration": "1.001000",
+              "nb_read_frames": "47"
+            }
+          ],
+          "seconds": 1.001
+        },
+        "transparent": {
+          "sha256": "7fc1a29cbe102291f00d9dfb353b02d1db0107395ecaad463e89eda3cf01dc9e",
+          "frames": 30,
+          "pts": [
+            0.0,
+            0.033,
+            0.067,
+            0.1,
+            0.133,
+            0.167,
+            0.2,
+            0.234,
+            0.267,
+            0.3,
+            0.334,
+            0.367,
+            0.4,
+            0.434,
+            0.467,
+            0.501,
+            0.534,
+            0.567,
+            0.601,
+            0.634,
+            0.667,
+            0.701,
+            0.734,
+            0.767,
+            0.801,
+            0.834,
+            0.868,
+            0.901,
+            0.934,
+            0.968
+          ],
+          "video": {
+            "codec_name": "vp9",
+            "codec_type": "video",
+            "r_frame_rate": "2997/100",
+            "start_time": "0.000000",
+            "nb_read_frames": "30"
+          },
+          "audio": [
+            {
+              "codec_name": "opus",
+              "codec_type": "audio",
+              "r_frame_rate": "0/0",
+              "start_time": "0.000000",
+              "nb_read_frames": "51"
+            }
+          ],
+          "seconds": 1.009
+        }
+      }
+    },
+    "delayed": {
+      "sourceCommand": [
+        "ffmpeg",
+        "-nostdin",
+        "-v",
+        "error",
+        "-n",
+        "-f",
+        "lavfi",
+        "-i",
+        "testsrc2=size=64x36:rate=24:duration=1",
+        "-itsoffset",
+        "0.25",
+        "-f",
+        "lavfi",
+        "-i",
+        "sine=frequency=440:sample_rate=48000:duration=1.8",
+        "-c:v",
+        "libx264",
+        "-c:a",
+        "aac",
+        "-threads:v",
+        "1",
+        "raw.mp4"
+      ],
+      "direct": false,
+      "input": {
+        "sha256": "415f84e62f05dc09074bcec7bfc013ccef528e01c8c037a1b65bc5f0003270bc",
+        "frames": 24,
+        "pts": [
+          0.0,
+          0.041667,
+          0.083333,
+          0.125,
+          0.166667,
+          0.208333,
+          0.25,
+          0.291667,
+          0.333333,
+          0.375,
+          0.416667,
+          0.458333,
+          0.5,
+          0.541667,
+          0.583333,
+          0.625,
+          0.666667,
+          0.708333,
+          0.75,
+          0.791667,
+          0.833333,
+          0.875,
+          0.916667,
+          0.958333
+        ],
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "r_frame_rate": "24/1",
+          "start_time": "0.000000",
+          "duration": "1.000000",
+          "nb_read_frames": "24"
+        },
+        "audio": [
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "start_time": "0.228667",
+            "duration": "1.821333",
+            "nb_read_frames": "86"
+          }
+        ],
+        "seconds": 2.05
+      },
+      "matteInput": {
+        "sha256": "03998767069c78537bf7c08512c0cd73c30be93156a5871225c87c04cd6d0ffd",
+        "frames": 24,
+        "pts": [
+          0.0,
+          0.041667,
+          0.083333,
+          0.125,
+          0.166667,
+          0.208333,
+          0.25,
+          0.291667,
+          0.333333,
+          0.375,
+          0.416667,
+          0.458333,
+          0.5,
+          0.541667,
+          0.583333,
+          0.625,
+          0.666667,
+          0.708333,
+          0.75,
+          0.791667,
+          0.833333,
+          0.875,
+          0.916667,
+          0.958333
+        ],
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "r_frame_rate": "24/1",
+          "start_time": "0.000000",
+          "duration": "1.000000",
+          "nb_read_frames": "24"
+        },
+        "audio": [
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "start_time": "0.207333",
+            "duration": "1.856000",
+            "nb_read_frames": "87"
+          }
+        ],
+        "seconds": 2.063333
+      },
+      "expected": 1.0,
+      "fps": 24.0,
+      "outputs": {
+        "black": {
+          "sha256": "2d4b34b8d8f3c6d399e73fd045ab4af843af0c9fa404d05ce8484680290f3afc",
+          "frames": 24,
+          "pts": [
+            0.0,
+            0.041667,
+            0.083333,
+            0.125,
+            0.166667,
+            0.208333,
+            0.25,
+            0.291667,
+            0.333333,
+            0.375,
+            0.416667,
+            0.458333,
+            0.5,
+            0.541667,
+            0.583333,
+            0.625,
+            0.666667,
+            0.708333,
+            0.75,
+            0.791667,
+            0.833333,
+            0.875,
+            0.916667,
+            0.958333
+          ],
+          "video": {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "r_frame_rate": "24/1",
+            "start_time": "0.000000",
+            "duration": "1.000000",
+            "nb_read_frames": "24"
+          },
+          "audio": [
+            {
+              "codec_name": "aac",
+              "codec_type": "audio",
+              "r_frame_rate": "0/0",
+              "start_time": "0.186000",
+              "duration": "0.814000",
+              "nb_read_frames": "39"
+            }
+          ],
+          "seconds": 1.0
+        },
+        "green": {
+          "sha256": "fdef8d182b7b74e563c9087af7d2239754057c4c9729beab769c77855bf4c787",
+          "frames": 24,
+          "pts": [
+            0.0,
+            0.041667,
+            0.083333,
+            0.125,
+            0.166667,
+            0.208333,
+            0.25,
+            0.291667,
+            0.333333,
+            0.375,
+            0.416667,
+            0.458333,
+            0.5,
+            0.541667,
+            0.583333,
+            0.625,
+            0.666667,
+            0.708333,
+            0.75,
+            0.791667,
+            0.833333,
+            0.875,
+            0.916667,
+            0.958333
+          ],
+          "video": {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "r_frame_rate": "24/1",
+            "start_time": "0.000000",
+            "duration": "1.000000",
+            "nb_read_frames": "24"
+          },
+          "audio": [
+            {
+              "codec_name": "aac",
+              "codec_type": "audio",
+              "r_frame_rate": "0/0",
+              "start_time": "0.186000",
+              "duration": "0.814000",
+              "nb_read_frames": "39"
+            }
+          ],
+          "seconds": 1.0
+        },
+        "transparent": {
+          "sha256": "da2feafc6fb95e7b4dedd8f6856f129278333ab6409a67d474f8116fb2368952",
+          "frames": 24,
+          "pts": [
+            0.0,
+            0.042,
+            0.083,
+            0.125,
+            0.167,
+            0.208,
+            0.25,
+            0.292,
+            0.333,
+            0.375,
+            0.417,
+            0.458,
+            0.5,
+            0.542,
+            0.583,
+            0.625,
+            0.667,
+            0.708,
+            0.75,
+            0.792,
+            0.833,
+            0.875,
+            0.917,
+            0.958
+          ],
+          "video": {
+            "codec_name": "vp9",
+            "codec_type": "video",
+            "r_frame_rate": "24/1",
+            "start_time": "0.000000",
+            "nb_read_frames": "24"
+          },
+          "audio": [
+            {
+              "codec_name": "opus",
+              "codec_type": "audio",
+              "r_frame_rate": "0/0",
+              "start_time": "0.208000",
+              "nb_read_frames": "40"
+            }
+          ],
+          "seconds": 1.007
+        }
+      }
+    },
+    "vfr": {
+      "sourceCommand": [
+        "ffmpeg",
+        "-nostdin",
+        "-v",
+        "error",
+        "-n",
+        "-f",
+        "lavfi",
+        "-i",
+        "testsrc2=size=64x36:rate=10:duration=1",
+        "-f",
+        "lavfi",
+        "-i",
+        "sine=frequency=440:sample_rate=48000:duration=1.8",
+        "-vf",
+        "select='eq(n,0)+eq(n,1)+eq(n,4)+eq(n,8)'",
+        "-fps_mode",
+        "passthrough",
+        "-c:v",
+        "libx264",
+        "-c:a",
+        "aac",
+        "-threads:v",
+        "1",
+        "raw.mp4"
+      ],
+      "direct": false,
+      "input": {
+        "sha256": "0f382679016832e7a8de21a1c34a81f25ab40b29ac3b6e97cc651ed0982c8dbd",
+        "frames": 4,
+        "pts": [
+          0.0,
+          0.1,
+          0.4,
+          0.8
+        ],
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "r_frame_rate": "10/1",
+          "start_time": "0.000000",
+          "duration": "0.600000",
+          "nb_read_frames": "4"
+        },
+        "audio": [
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "start_time": "0.000000",
+            "duration": "1.800000",
+            "nb_read_frames": "85"
+          }
+        ],
+        "seconds": 1.8
+      },
+      "matteInput": {
+        "sha256": "9eeba7d6e36fb2fd72a251f3bb4841a0d817d71138235cd0715975938a13bf26",
+        "frames": 11,
+        "pts": [
+          0.0,
+          0.1,
+          0.2,
+          0.3,
+          0.4,
+          0.5,
+          0.6,
+          0.7,
+          0.8,
+          0.9,
+          1.0
+        ],
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "r_frame_rate": "10/1",
+          "start_time": "0.000000",
+          "duration": "1.100000",
+          "nb_read_frames": "11"
+        },
+        "audio": [
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "start_time": "0.000000",
+            "duration": "1.800000",
+            "nb_read_frames": "85"
+          }
+        ],
+        "seconds": 1.8
+      },
+      "expected": 1.1,
+      "fps": 10.0,
+      "outputs": {
+        "black": {
+          "sha256": "287fe96adb9d7c7ce0d13f5ad3466fa5080d49a4d36d397b97fb41e5299c9f07",
+          "frames": 11,
+          "pts": [
+            0.0,
+            0.1,
+            0.2,
+            0.3,
+            0.4,
+            0.5,
+            0.6,
+            0.7,
+            0.8,
+            0.9,
+            1.0
+          ],
+          "video": {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "r_frame_rate": "10/1",
+            "start_time": "0.000000",
+            "duration": "1.100000",
+            "nb_read_frames": "11"
+          },
+          "audio": [
+            {
+              "codec_name": "aac",
+              "codec_type": "audio",
+              "r_frame_rate": "0/0",
+              "start_time": "0.000000",
+              "duration": "1.100000",
+              "nb_read_frames": "52"
+            }
+          ],
+          "seconds": 1.1
+        },
+        "green": {
+          "sha256": "b9d101cbcc6de43f99795e7c8355b03cb02efe2b2fca9c480dc1b4446682c77a",
+          "frames": 11,
+          "pts": [
+            0.0,
+            0.1,
+            0.2,
+            0.3,
+            0.4,
+            0.5,
+            0.6,
+            0.7,
+            0.8,
+            0.9,
+            1.0
+          ],
+          "video": {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "r_frame_rate": "10/1",
+            "start_time": "0.000000",
+            "duration": "1.100000",
+            "nb_read_frames": "11"
+          },
+          "audio": [
+            {
+              "codec_name": "aac",
+              "codec_type": "audio",
+              "r_frame_rate": "0/0",
+              "start_time": "0.000000",
+              "duration": "1.100000",
+              "nb_read_frames": "52"
+            }
+          ],
+          "seconds": 1.1
+        },
+        "transparent": {
+          "sha256": "c1531b04eceb20e5058b32040b43e5e3973e1f4a4e0a472bbbdd703124e52318",
+          "frames": 11,
+          "pts": [
+            0.0,
+            0.1,
+            0.2,
+            0.3,
+            0.4,
+            0.5,
+            0.6,
+            0.7,
+            0.8,
+            0.9,
+            1.0
+          ],
+          "video": {
+            "codec_name": "vp9",
+            "codec_type": "video",
+            "r_frame_rate": "10/1",
+            "start_time": "0.000000",
+            "nb_read_frames": "11"
+          },
+          "audio": [
+            {
+              "codec_name": "opus",
+              "codec_type": "audio",
+              "r_frame_rate": "0/0",
+              "start_time": "0.000000",
+              "nb_read_frames": "56"
+            }
+          ],
+          "seconds": 1.108
+        }
+      }
+    },
+    "single": {
+      "sourceCommand": [
+        "ffmpeg",
+        "-nostdin",
+        "-v",
+        "error",
+        "-n",
+        "-f",
+        "lavfi",
+        "-i",
+        "testsrc2=size=64x36:rate=24:duration=0.04",
+        "-f",
+        "lavfi",
+        "-i",
+        "sine=frequency=440:sample_rate=48000:duration=1.8",
+        "-c:v",
+        "libx264",
+        "-c:a",
+        "aac",
+        "-threads:v",
+        "1",
+        "raw.mp4"
+      ],
+      "direct": false,
+      "input": {
+        "sha256": "70b5029f06504482d21817759808cc18015f3464399223b9b85bf9b299a0ce06",
+        "frames": 1,
+        "pts": [
+          0.0
+        ],
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "r_frame_rate": "24/1",
+          "start_time": "0.000000",
+          "duration": "0.041667",
+          "nb_read_frames": "1"
+        },
+        "audio": [
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "start_time": "0.000000",
+            "duration": "1.800000",
+            "nb_read_frames": "85"
+          }
+        ],
+        "seconds": 1.8
+      },
+      "matteInput": {
+        "sha256": "61a035a99d7ce8ac94816a56cea642677ef70d20133f8c5ae99760b3f2879e9c",
+        "frames": 1,
+        "pts": [
+          0.0
+        ],
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "r_frame_rate": "24/1",
+          "start_time": "0.000000",
+          "duration": "0.041667",
+          "nb_read_frames": "1"
+        },
+        "audio": [
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "start_time": "0.000000",
+            "duration": "1.800000",
+            "nb_read_frames": "85"
+          }
+        ],
+        "seconds": 1.8
+      },
+      "expected": 0.041666666666666664,
+      "fps": 24.0,
+      "outputs": {
+        "black": {
+          "sha256": "37399def0775425a732e341b38d8d1f4926cdaed70c3e32ad9b83e3ac5af981e",
+          "frames": 1,
+          "pts": [
+            0.0
+          ],
+          "video": {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "r_frame_rate": "24/1",
+            "start_time": "0.000000",
+            "duration": "0.041667",
+            "nb_read_frames": "1"
+          },
+          "audio": [
+            {
+              "codec_name": "aac",
+              "codec_type": "audio",
+              "r_frame_rate": "0/0",
+              "start_time": "0.000000",
+              "duration": "0.041667",
+              "nb_read_frames": "2"
+            }
+          ],
+          "seconds": 0.041667
+        },
+        "green": {
+          "sha256": "91602a0d0f59cd8bcfeb264f9a7a264981bc17cf357d5c9dee66c0eec8ac8617",
+          "frames": 1,
+          "pts": [
+            0.0
+          ],
+          "video": {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "r_frame_rate": "24/1",
+            "start_time": "0.000000",
+            "duration": "0.041667",
+            "nb_read_frames": "1"
+          },
+          "audio": [
+            {
+              "codec_name": "aac",
+              "codec_type": "audio",
+              "r_frame_rate": "0/0",
+              "start_time": "0.000000",
+              "duration": "0.041667",
+              "nb_read_frames": "2"
+            }
+          ],
+          "seconds": 0.041667
+        },
+        "transparent": {
+          "sha256": "25cb8e0bbc700ac196c97c7add070f29a9b3527345358e483141e4e510cf1c43",
+          "frames": 1,
+          "pts": [
+            0.0
+          ],
+          "video": {
+            "codec_name": "vp9",
+            "codec_type": "video",
+            "r_frame_rate": "24/1",
+            "start_time": "0.000000",
+            "nb_read_frames": "1"
+          },
+          "audio": [
+            {
+              "codec_name": "opus",
+              "codec_type": "audio",
+              "r_frame_rate": "0/0",
+              "start_time": "0.000000",
+              "nb_read_frames": "3"
+            }
+          ],
+          "seconds": 0.049
+        }
+      }
+    },
+    "webm24": {
+      "sourceCommand": [
+        "ffmpeg",
+        "-nostdin",
+        "-v",
+        "error",
+        "-n",
+        "-f",
+        "lavfi",
+        "-i",
+        "testsrc2=size=64x36:rate=24:duration=1",
+        "-f",
+        "lavfi",
+        "-i",
+        "sine=frequency=440:sample_rate=48000:duration=1.8",
+        "-c:v",
+        "libvpx",
+        "-c:a",
+        "libopus",
+        "-threads:v",
+        "1",
+        "shared-24.webm"
+      ],
+      "direct": false,
+      "input": {
+        "sha256": "3bc941141f129da72862934f1ffb650a7fce6d11e629b3cb16d5998d32081beb",
+        "frames": 24,
+        "pts": [
+          0.0,
+          0.042,
+          0.083,
+          0.125,
+          0.167,
+          0.208,
+          0.25,
+          0.292,
+          0.333,
+          0.375,
+          0.417,
+          0.458,
+          0.5,
+          0.542,
+          0.583,
+          0.625,
+          0.667,
+          0.708,
+          0.75,
+          0.792,
+          0.833,
+          0.875,
+          0.917,
+          0.958
+        ],
+        "video": {
+          "codec_name": "vp8",
+          "codec_type": "video",
+          "r_frame_rate": "24/1",
+          "start_time": "0.000000",
+          "nb_read_frames": "24"
+        },
+        "audio": [
+          {
+            "codec_name": "opus",
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "start_time": "0.000000",
+            "nb_read_frames": "91"
+          }
+        ],
+        "seconds": 1.808
+      },
+      "matteInput": {
+        "sha256": "7348a3ac71f4ead3ca0590f0613da7443d71a1b7a87b37a07ada2580c234f1b7",
+        "frames": 24,
+        "pts": [
+          0.0,
+          0.041667,
+          0.083333,
+          0.125,
+          0.166667,
+          0.208333,
+          0.25,
+          0.291667,
+          0.333333,
+          0.375,
+          0.416667,
+          0.458333,
+          0.5,
+          0.541667,
+          0.583333,
+          0.625,
+          0.666667,
+          0.708333,
+          0.75,
+          0.791667,
+          0.833333,
+          0.875,
+          0.916667,
+          0.958333
+        ],
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "r_frame_rate": "24/1",
+          "start_time": "0.000000",
+          "duration": "1.000000",
+          "nb_read_frames": "24"
+        },
+        "audio": [
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "start_time": "0.000000",
+            "duration": "1.800000",
+            "nb_read_frames": "85"
+          }
+        ],
+        "seconds": 1.8
+      },
+      "expected": 1.0,
+      "fps": 24.0,
+      "outputs": {
+        "black": {
+          "sha256": "96276a567ecf50661fdb950220292b25c27b6548df724e501ce2e696644a3cf0",
+          "frames": 24,
+          "pts": [
+            0.0,
+            0.041667,
+            0.083333,
+            0.125,
+            0.166667,
+            0.208333,
+            0.25,
+            0.291667,
+            0.333333,
+            0.375,
+            0.416667,
+            0.458333,
+            0.5,
+            0.541667,
+            0.583333,
+            0.625,
+            0.666667,
+            0.708333,
+            0.75,
+            0.791667,
+            0.833333,
+            0.875,
+            0.916667,
+            0.958333
+          ],
+          "video": {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "r_frame_rate": "24/1",
+            "start_time": "0.000000",
+            "duration": "1.000000",
+            "nb_read_frames": "24"
+          },
+          "audio": [
+            {
+              "codec_name": "aac",
+              "codec_type": "audio",
+              "r_frame_rate": "0/0",
+              "start_time": "0.000000",
+              "duration": "1.000000",
+              "nb_read_frames": "47"
+            }
+          ],
+          "seconds": 1.0
+        },
+        "green": {
+          "sha256": "e023e92d5a3bc56e95d4d7e666e4adaeacce6bf132588b561a5ca00c27286bed",
+          "frames": 24,
+          "pts": [
+            0.0,
+            0.041667,
+            0.083333,
+            0.125,
+            0.166667,
+            0.208333,
+            0.25,
+            0.291667,
+            0.333333,
+            0.375,
+            0.416667,
+            0.458333,
+            0.5,
+            0.541667,
+            0.583333,
+            0.625,
+            0.666667,
+            0.708333,
+            0.75,
+            0.791667,
+            0.833333,
+            0.875,
+            0.916667,
+            0.958333
+          ],
+          "video": {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "r_frame_rate": "24/1",
+            "start_time": "0.000000",
+            "duration": "1.000000",
+            "nb_read_frames": "24"
+          },
+          "audio": [
+            {
+              "codec_name": "aac",
+              "codec_type": "audio",
+              "r_frame_rate": "0/0",
+              "start_time": "0.000000",
+              "duration": "1.000000",
+              "nb_read_frames": "47"
+            }
+          ],
+          "seconds": 1.0
+        },
+        "transparent": {
+          "sha256": "4092a576ebd2950f05d606777ad0a3f525f53400f372459983d1a9d40aa04ebe",
+          "frames": 24,
+          "pts": [
+            0.0,
+            0.042,
+            0.083,
+            0.125,
+            0.167,
+            0.208,
+            0.25,
+            0.292,
+            0.333,
+            0.375,
+            0.417,
+            0.458,
+            0.5,
+            0.542,
+            0.583,
+            0.625,
+            0.667,
+            0.708,
+            0.75,
+            0.792,
+            0.833,
+            0.875,
+            0.917,
+            0.958
+          ],
+          "video": {
+            "codec_name": "vp9",
+            "codec_type": "video",
+            "r_frame_rate": "24/1",
+            "start_time": "0.000000",
+            "nb_read_frames": "24"
+          },
+          "audio": [
+            {
+              "codec_name": "opus",
+              "codec_type": "audio",
+              "r_frame_rate": "0/0",
+              "start_time": "0.000000",
+              "nb_read_frames": "51"
+            }
+          ],
+          "seconds": 1.008
+        }
+      }
+    },
+    "silent-video": {
+      "sourceCommand": [
+        "ffmpeg",
+        "-nostdin",
+        "-v",
+        "error",
+        "-n",
+        "-f",
+        "lavfi",
+        "-i",
+        "testsrc2=size=64x36:rate=24:duration=1",
+        "-c:v",
+        "libx264",
+        "-c:a",
+        "aac",
+        "-threads:v",
+        "1",
+        "raw.mp4"
+      ],
+      "direct": true,
+      "input": {
+        "sha256": "1f609f09c6f4f8fd59ee812342e4ac91e4bcede470615f5983693ee651ce5c86",
+        "frames": 24,
+        "pts": [
+          0.0,
+          0.041667,
+          0.083333,
+          0.125,
+          0.166667,
+          0.208333,
+          0.25,
+          0.291667,
+          0.333333,
+          0.375,
+          0.416667,
+          0.458333,
+          0.5,
+          0.541667,
+          0.583333,
+          0.625,
+          0.666667,
+          0.708333,
+          0.75,
+          0.791667,
+          0.833333,
+          0.875,
+          0.916667,
+          0.958333
+        ],
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "r_frame_rate": "24/1",
+          "start_time": "0.000000",
+          "duration": "1.000000",
+          "nb_read_frames": "24"
+        },
+        "audio": [],
+        "seconds": 1.0
+      },
+      "matteInput": {
+        "sha256": "1f609f09c6f4f8fd59ee812342e4ac91e4bcede470615f5983693ee651ce5c86",
+        "frames": 24,
+        "pts": [
+          0.0,
+          0.041667,
+          0.083333,
+          0.125,
+          0.166667,
+          0.208333,
+          0.25,
+          0.291667,
+          0.333333,
+          0.375,
+          0.416667,
+          0.458333,
+          0.5,
+          0.541667,
+          0.583333,
+          0.625,
+          0.666667,
+          0.708333,
+          0.75,
+          0.791667,
+          0.833333,
+          0.875,
+          0.916667,
+          0.958333
+        ],
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "r_frame_rate": "24/1",
+          "start_time": "0.000000",
+          "duration": "1.000000",
+          "nb_read_frames": "24"
+        },
+        "audio": [],
+        "seconds": 1.0
+      },
+      "expected": 1.0,
+      "fps": 24.0,
+      "outputs": {
+        "black": {
+          "sha256": "9fa295ca4b7cfa926acb33b0966fef085c4edebce5ae6b6a2d93eaf021ea05f5",
+          "frames": 24,
+          "pts": [
+            0.0,
+            0.041667,
+            0.083333,
+            0.125,
+            0.166667,
+            0.208333,
+            0.25,
+            0.291667,
+            0.333333,
+            0.375,
+            0.416667,
+            0.458333,
+            0.5,
+            0.541667,
+            0.583333,
+            0.625,
+            0.666667,
+            0.708333,
+            0.75,
+            0.791667,
+            0.833333,
+            0.875,
+            0.916667,
+            0.958333
+          ],
+          "video": {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "r_frame_rate": "24/1",
+            "start_time": "0.000000",
+            "duration": "1.000000",
+            "nb_read_frames": "24"
+          },
+          "audio": [],
+          "seconds": 1.0
+        },
+        "green": {
+          "sha256": "3214381e78960920d7e2b2313010f7ee9ba8704bf92c36cc82dea4450c68fcb9",
+          "frames": 24,
+          "pts": [
+            0.0,
+            0.041667,
+            0.083333,
+            0.125,
+            0.166667,
+            0.208333,
+            0.25,
+            0.291667,
+            0.333333,
+            0.375,
+            0.416667,
+            0.458333,
+            0.5,
+            0.541667,
+            0.583333,
+            0.625,
+            0.666667,
+            0.708333,
+            0.75,
+            0.791667,
+            0.833333,
+            0.875,
+            0.916667,
+            0.958333
+          ],
+          "video": {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "r_frame_rate": "24/1",
+            "start_time": "0.000000",
+            "duration": "1.000000",
+            "nb_read_frames": "24"
+          },
+          "audio": [],
+          "seconds": 1.0
+        },
+        "transparent": {
+          "sha256": "cd079fc4fc4fe1393506dd78eb5e990517ff84e0bffac7e6bce6f05d10abe706",
+          "frames": 24,
+          "pts": [
+            0.0,
+            0.042,
+            0.083,
+            0.125,
+            0.167,
+            0.208,
+            0.25,
+            0.292,
+            0.333,
+            0.375,
+            0.417,
+            0.458,
+            0.5,
+            0.542,
+            0.583,
+            0.625,
+            0.667,
+            0.708,
+            0.75,
+            0.792,
+            0.833,
+            0.875,
+            0.917,
+            0.958
+          ],
+          "video": {
+            "codec_name": "vp9",
+            "codec_type": "video",
+            "r_frame_rate": "24/1",
+            "start_time": "0.000000",
+            "nb_read_frames": "24"
+          },
+          "audio": [],
+          "seconds": 1.0
+        }
+      }
+    },
+    "webm25": {
+      "sourceCommand": [
+        "ffmpeg",
+        "-nostdin",
+        "-v",
+        "error",
+        "-n",
+        "-f",
+        "lavfi",
+        "-i",
+        "testsrc2=size=64x36:rate=25:duration=1",
+        "-f",
+        "lavfi",
+        "-i",
+        "sine=frequency=440:sample_rate=48000:duration=1.8",
+        "-c:v",
+        "libvpx",
+        "-c:a",
+        "libopus",
+        "-threads:v",
+        "1",
+        "raw.webm"
+      ],
+      "direct": true,
+      "input": {
+        "sha256": "8239cbd6f7b954a9ef6e897966f01882852dfb9e437fb7cc139663fcd57a1f76",
+        "frames": 25,
+        "pts": [
+          0.0,
+          0.04,
+          0.08,
+          0.12,
+          0.16,
+          0.2,
+          0.24,
+          0.28,
+          0.32,
+          0.36,
+          0.4,
+          0.44,
+          0.48,
+          0.52,
+          0.56,
+          0.6,
+          0.64,
+          0.68,
+          0.72,
+          0.76,
+          0.8,
+          0.84,
+          0.88,
+          0.92,
+          0.96
+        ],
+        "video": {
+          "codec_name": "vp8",
+          "codec_type": "video",
+          "r_frame_rate": "25/1",
+          "start_time": "0.000000",
+          "nb_read_frames": "25"
+        },
+        "audio": [
+          {
+            "codec_name": "opus",
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "start_time": "0.000000",
+            "nb_read_frames": "91"
+          }
+        ],
+        "seconds": 1.808
+      },
+      "matteInput": {
+        "sha256": "8239cbd6f7b954a9ef6e897966f01882852dfb9e437fb7cc139663fcd57a1f76",
+        "frames": 25,
+        "pts": [
+          0.0,
+          0.04,
+          0.08,
+          0.12,
+          0.16,
+          0.2,
+          0.24,
+          0.28,
+          0.32,
+          0.36,
+          0.4,
+          0.44,
+          0.48,
+          0.52,
+          0.56,
+          0.6,
+          0.64,
+          0.68,
+          0.72,
+          0.76,
+          0.8,
+          0.84,
+          0.88,
+          0.92,
+          0.96
+        ],
+        "video": {
+          "codec_name": "vp8",
+          "codec_type": "video",
+          "r_frame_rate": "25/1",
+          "start_time": "0.000000",
+          "nb_read_frames": "25"
+        },
+        "audio": [
+          {
+            "codec_name": "opus",
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "start_time": "0.000000",
+            "nb_read_frames": "91"
+          }
+        ],
+        "seconds": 1.808
+      },
+      "expected": 1.0,
+      "fps": 25.0,
+      "outputs": {
+        "black": {
+          "sha256": "1655d766285c492befec751195e9f3afc5e9b06dc7e3fca7ebd3f0cd456f7d63",
+          "frames": 25,
+          "pts": [
+            0.0,
+            0.04,
+            0.08,
+            0.12,
+            0.16,
+            0.2,
+            0.24,
+            0.28,
+            0.32,
+            0.36,
+            0.4,
+            0.44,
+            0.48,
+            0.52,
+            0.56,
+            0.6,
+            0.64,
+            0.68,
+            0.72,
+            0.76,
+            0.8,
+            0.84,
+            0.88,
+            0.92,
+            0.96
+          ],
+          "video": {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "r_frame_rate": "25/1",
+            "start_time": "0.000000",
+            "duration": "1.000000",
+            "nb_read_frames": "25"
+          },
+          "audio": [
+            {
+              "codec_name": "aac",
+              "codec_type": "audio",
+              "r_frame_rate": "0/0",
+              "start_time": "0.000000",
+              "duration": "1.000000",
+              "nb_read_frames": "47"
+            }
+          ],
+          "seconds": 1.0
+        },
+        "green": {
+          "sha256": "470ec11c61de5a6c63600ee5aaaf573c353d3e60bf5263933993996314fa511d",
+          "frames": 25,
+          "pts": [
+            0.0,
+            0.04,
+            0.08,
+            0.12,
+            0.16,
+            0.2,
+            0.24,
+            0.28,
+            0.32,
+            0.36,
+            0.4,
+            0.44,
+            0.48,
+            0.52,
+            0.56,
+            0.6,
+            0.64,
+            0.68,
+            0.72,
+            0.76,
+            0.8,
+            0.84,
+            0.88,
+            0.92,
+            0.96
+          ],
+          "video": {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "r_frame_rate": "25/1",
+            "start_time": "0.000000",
+            "duration": "1.000000",
+            "nb_read_frames": "25"
+          },
+          "audio": [
+            {
+              "codec_name": "aac",
+              "codec_type": "audio",
+              "r_frame_rate": "0/0",
+              "start_time": "0.000000",
+              "duration": "1.000000",
+              "nb_read_frames": "47"
+            }
+          ],
+          "seconds": 1.0
+        },
+        "transparent": {
+          "sha256": "05608a5955b6cdf3a47a85b71e4c21e65dc56e5bd220d3f9b2f2cb29fdfb3e79",
+          "frames": 25,
+          "pts": [
+            0.0,
+            0.04,
+            0.08,
+            0.12,
+            0.16,
+            0.2,
+            0.24,
+            0.28,
+            0.32,
+            0.36,
+            0.4,
+            0.44,
+            0.48,
+            0.52,
+            0.56,
+            0.6,
+            0.64,
+            0.68,
+            0.72,
+            0.76,
+            0.8,
+            0.84,
+            0.88,
+            0.92,
+            0.96
+          ],
+          "video": {
+            "codec_name": "vp9",
+            "codec_type": "video",
+            "r_frame_rate": "25/1",
+            "start_time": "0.000000",
+            "nb_read_frames": "25"
+          },
+          "audio": [
+            {
+              "codec_name": "opus",
+              "codec_type": "audio",
+              "r_frame_rate": "0/0",
+              "start_time": "0.000000",
+              "nb_read_frames": "51"
+            }
+          ],
+          "seconds": 1.008
+        }
+      }
+    }
+  },
+  "rawWebmWithoutConform": {
+    "sourceCommand": [
+      "ffmpeg",
+      "-nostdin",
+      "-v",
+      "error",
+      "-n",
+      "-f",
+      "lavfi",
+      "-i",
+      "testsrc2=size=64x36:rate=24:duration=1",
+      "-f",
+      "lavfi",
+      "-i",
+      "sine=frequency=440:sample_rate=48000:duration=1.8",
+      "-c:v",
+      "libvpx",
+      "-c:a",
+      "libopus",
+      "-threads:v",
+      "1",
+      "shared-24.webm"
+    ],
+    "direct": true,
+    "input": {
+      "sha256": "3bc941141f129da72862934f1ffb650a7fce6d11e629b3cb16d5998d32081beb",
+      "frames": 24,
+      "pts": [
+        0.0,
+        0.042,
+        0.083,
+        0.125,
+        0.167,
+        0.208,
+        0.25,
+        0.292,
+        0.333,
+        0.375,
+        0.417,
+        0.458,
+        0.5,
+        0.542,
+        0.583,
+        0.625,
+        0.667,
+        0.708,
+        0.75,
+        0.792,
+        0.833,
+        0.875,
+        0.917,
+        0.958
+      ],
+      "video": {
+        "codec_name": "vp8",
+        "codec_type": "video",
+        "r_frame_rate": "24/1",
+        "start_time": "0.000000",
+        "nb_read_frames": "24"
+      },
+      "audio": [
+        {
+          "codec_name": "opus",
+          "codec_type": "audio",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "nb_read_frames": "91"
+        }
+      ],
+      "seconds": 1.808
+    },
+    "matteInput": {
+      "sha256": "3bc941141f129da72862934f1ffb650a7fce6d11e629b3cb16d5998d32081beb",
+      "frames": 24,
+      "pts": [
+        0.0,
+        0.042,
+        0.083,
+        0.125,
+        0.167,
+        0.208,
+        0.25,
+        0.292,
+        0.333,
+        0.375,
+        0.417,
+        0.458,
+        0.5,
+        0.542,
+        0.583,
+        0.625,
+        0.667,
+        0.708,
+        0.75,
+        0.792,
+        0.833,
+        0.875,
+        0.917,
+        0.958
+      ],
+      "video": {
+        "codec_name": "vp8",
+        "codec_type": "video",
+        "r_frame_rate": "24/1",
+        "start_time": "0.000000",
+        "nb_read_frames": "24"
+      },
+      "audio": [
+        {
+          "codec_name": "opus",
+          "codec_type": "audio",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "nb_read_frames": "91"
+        }
+      ],
+      "seconds": 1.808
+    },
+    "expected": 1.0,
+    "fps": 24.0,
+    "outputs": {
+      "black": {
+        "sha256": "c47a1c4374d8f13645d89523cf1aaed1d5f75b7bd0796cbda34a9058725d99fd",
+        "frames": 23,
+        "pts": [
+          0.0,
+          0.041667,
+          0.083333,
+          0.125,
+          0.166667,
+          0.208333,
+          0.25,
+          0.291667,
+          0.333333,
+          0.375,
+          0.416667,
+          0.458333,
+          0.5,
+          0.541667,
+          0.583333,
+          0.625,
+          0.666667,
+          0.708333,
+          0.75,
+          0.791667,
+          0.833333,
+          0.875,
+          0.916667
+        ],
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "r_frame_rate": "24/1",
+          "start_time": "0.000000",
+          "duration": "0.958333",
+          "nb_read_frames": "23"
+        },
+        "audio": [
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "start_time": "0.000000",
+            "duration": "1.000000",
+            "nb_read_frames": "47"
+          }
+        ],
+        "seconds": 1.0
+      },
+      "green": {
+        "sha256": "0d4809d08ee4b79f6aa1633140bbbd7af7ae7a8a799779a7fd2ce2c241d7b0f3",
+        "frames": 23,
+        "pts": [
+          0.0,
+          0.041667,
+          0.083333,
+          0.125,
+          0.166667,
+          0.208333,
+          0.25,
+          0.291667,
+          0.333333,
+          0.375,
+          0.416667,
+          0.458333,
+          0.5,
+          0.541667,
+          0.583333,
+          0.625,
+          0.666667,
+          0.708333,
+          0.75,
+          0.791667,
+          0.833333,
+          0.875,
+          0.916667
+        ],
+        "video": {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "r_frame_rate": "24/1",
+          "start_time": "0.000000",
+          "duration": "0.958333",
+          "nb_read_frames": "23"
+        },
+        "audio": [
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "start_time": "0.000000",
+            "duration": "1.000000",
+            "nb_read_frames": "47"
+          }
+        ],
+        "seconds": 1.0
+      },
+      "transparent": {
+        "sha256": "ea5b3b281130829231e9b91a8c363e159a48d6ffddac8cf813d356a75da6434c",
+        "frames": 25,
+        "pts": [
+          0.0,
+          0.042,
+          0.083,
+          0.125,
+          0.167,
+          0.208,
+          0.25,
+          0.292,
+          0.333,
+          0.375,
+          0.417,
+          0.458,
+          0.5,
+          0.542,
+          0.583,
+          0.625,
+          0.667,
+          0.708,
+          0.75,
+          0.792,
+          0.833,
+          0.875,
+          0.917,
+          0.958,
+          1.0
+        ],
+        "video": {
+          "codec_name": "vp9",
+          "codec_type": "video",
+          "r_frame_rate": "24/1",
+          "start_time": "0.000000",
+          "nb_read_frames": "25"
+        },
+        "audio": [
+          {
+            "codec_name": "opus",
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "start_time": "0.000000",
+            "nb_read_frames": "51"
+          }
+        ],
+        "seconds": 1.042
+      }
+    }
+  }
+}
