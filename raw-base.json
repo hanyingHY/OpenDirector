@@ -1,7 +1,7 @@
 {
   "revision": "23dd72ef647dd2ec00561cc7624f5f93b439f112",
-  "scriptSha256": "2ed6bef8074d0fe20253faa3d877811e48ab7261b7f43346d31c4ee7361d9884",
-  "time": "2026-12-31T06:39:33+08:00",
+  "scriptSha256": "dcce5b5ed4b5251b207c13999af67edfee5016f35ad007b847c6aa243524ebf2",
+  "time": "2026-12-31T06:51:28+08:00",
   "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
   "scope": "Real FFmpeg with synthetic half-frame masks. Direct probes bypass conform. No model calls.",
   "cases": {},
@@ -30,7 +30,7 @@
     ],
     "direct": true,
     "input": {
-      "sha256": "3bc941141f129da72862934f1ffb650a7fce6d11e629b3cb16d5998d32081beb",
+      "sha256": "6782d747191e200608ea4db93d77d4b5480b609de3dc0f55e146145f0176dac1",
       "frames": 24,
       "pts": [
         0.0,
@@ -77,7 +77,7 @@
       "seconds": 1.808
     },
     "matteInput": {
-      "sha256": "3bc941141f129da72862934f1ffb650a7fce6d11e629b3cb16d5998d32081beb",
+      "sha256": "6782d747191e200608ea4db93d77d4b5480b609de3dc0f55e146145f0176dac1",
       "frames": 24,
       "pts": [
         0.0,
@@ -175,7 +175,7 @@
         "seconds": 0.958333
       },
       "green": {
-        "sha256": "f36cffaea1ad23065108274cd4b8bd4a5a86a7614eaf8adc7dbbb81ee83a6431",
+        "sha256": "c8dbcbcc570d3423922676d394b316414f8780698b2ae2bebee6cc7d4db0c409",
         "frames": 23,
         "pts": [
           0.0,
@@ -216,14 +216,14 @@
             "codec_type": "audio",
             "r_frame_rate": "0/0",
             "start_time": "0.000000",
-            "duration": "0.938667",
-            "nb_read_frames": "44"
+            "duration": "0.981333",
+            "nb_read_frames": "46"
           }
         ],
-        "seconds": 0.958333
+        "seconds": 0.981333
       },
       "transparent": {
-        "sha256": "876de40c5f1aafd8c5679244258b5b252e95b5e183c368c114e55ed7506ac1e3",
+        "sha256": "0e5d5dc4b8773980e790e10d70da403563d58c06bee44bf1dd5b9b7aec4f0f9f",
         "frames": 25,
         "pts": [
           0.0,

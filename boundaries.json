@@ -1,7 +1,7 @@
 {
   "revision": "6099fdc89f3d1499becdaee61e5d2f60c92af396",
-  "scriptSha256": "2ed6bef8074d0fe20253faa3d877811e48ab7261b7f43346d31c4ee7361d9884",
-  "time": "2026-12-31T06:40:11+08:00",
+  "scriptSha256": "dcce5b5ed4b5251b207c13999af67edfee5016f35ad007b847c6aa243524ebf2",
+  "time": "2026-12-31T06:53:18+08:00",
   "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
   "scope": "Real FFmpeg with synthetic half-frame masks. Direct probes bypass conform. No model calls.",
   "cases": {
@@ -229,7 +229,7 @@
           "seconds": 1.0
         },
         "transparent": {
-          "sha256": "6b64321e1ff891700cd3fa0e22cd368a1e521a15ee3ce381e09476025d0be701",
+          "sha256": "dd4f3848afbe3caa47d5ee4684aa3676f9a175b7290dd9e223bcf91a8ea192da",
           "frames": 24,
           "pts": [
             0.0,
@@ -525,7 +525,7 @@
           "seconds": 1.001
         },
         "transparent": {
-          "sha256": "7fc1a29cbe102291f00d9dfb353b02d1db0107395ecaad463e89eda3cf01dc9e",
+          "sha256": "abed51d82b3219cef1558461c8205938843ad6584e362d0439b34b9cbc717187",
           "frames": 30,
           "pts": [
             0.0,
@@ -805,7 +805,7 @@
           "seconds": 1.0
         },
         "transparent": {
-          "sha256": "da2feafc6fb95e7b4dedd8f6856f129278333ab6409a67d474f8116fb2368952",
+          "sha256": "79139779cf081383a62e2edcef528bd39721cff9721be03135d406c88c0f0fa0",
           "frames": 24,
           "pts": [
             0.0,
@@ -1022,7 +1022,7 @@
           "seconds": 1.1
         },
         "transparent": {
-          "sha256": "c1531b04eceb20e5058b32040b43e5e3973e1f4a4e0a472bbbdd703124e52318",
+          "sha256": "016db46dfde455002b77b2e9077d98cbd7adb176324d09925da491fd4336afdd",
           "frames": 11,
           "pts": [
             0.0,
@@ -1189,7 +1189,7 @@
           "seconds": 0.041667
         },
         "transparent": {
-          "sha256": "25cb8e0bbc700ac196c97c7add070f29a9b3527345358e483141e4e510cf1c43",
+          "sha256": "3bd3d0e718a84d97a7944a093b433309ed74766d12b7577ec9c048664250d3f7",
           "frames": 1,
           "pts": [
             0.0
@@ -1239,7 +1239,7 @@
       ],
       "direct": false,
       "input": {
-        "sha256": "3bc941141f129da72862934f1ffb650a7fce6d11e629b3cb16d5998d32081beb",
+        "sha256": "6782d747191e200608ea4db93d77d4b5480b609de3dc0f55e146145f0176dac1",
         "frames": 24,
         "pts": [
           0.0,
@@ -1436,7 +1436,7 @@
           "seconds": 1.0
         },
         "transparent": {
-          "sha256": "4092a576ebd2950f05d606777ad0a3f525f53400f372459983d1a9d40aa04ebe",
+          "sha256": "75cd33fd09f53bc03f49a46a3ac69b595651331ce1dad91d2c2e69fec2abc629",
           "frames": 24,
           "pts": [
             0.0,
@@ -1668,7 +1668,7 @@
           "seconds": 1.0
         },
         "transparent": {
-          "sha256": "cd079fc4fc4fe1393506dd78eb5e990517ff84e0bffac7e6bce6f05d10abe706",
+          "sha256": "21541264b205100aaeb9dd2d3cec2e5f4151571463d2cc98a4b9ae9621f9917b",
           "frames": 24,
           "pts": [
             0.0,
@@ -1733,7 +1733,7 @@
       ],
       "direct": true,
       "input": {
-        "sha256": "8239cbd6f7b954a9ef6e897966f01882852dfb9e437fb7cc139663fcd57a1f76",
+        "sha256": "35bced1712920974c0865db1c493a8db55dbadde3baa750a912a3a6180f077be",
         "frames": 25,
         "pts": [
           0.0,
@@ -1781,7 +1781,7 @@
         "seconds": 1.808
       },
       "matteInput": {
-        "sha256": "8239cbd6f7b954a9ef6e897966f01882852dfb9e437fb7cc139663fcd57a1f76",
+        "sha256": "35bced1712920974c0865db1c493a8db55dbadde3baa750a912a3a6180f077be",
         "frames": 25,
         "pts": [
           0.0,
@@ -1932,7 +1932,7 @@
           "seconds": 1.0
         },
         "transparent": {
-          "sha256": "05608a5955b6cdf3a47a85b71e4c21e65dc56e5bd220d3f9b2f2cb29fdfb3e79",
+          "sha256": "759c5f6b6a2adf6ce9a4de8702bcc06b0c9a18d1cfb536ada74156c0bea5659b",
           "frames": 25,
           "pts": [
             0.0,
@@ -2007,7 +2007,7 @@
     ],
     "direct": true,
     "input": {
-      "sha256": "3bc941141f129da72862934f1ffb650a7fce6d11e629b3cb16d5998d32081beb",
+      "sha256": "6782d747191e200608ea4db93d77d4b5480b609de3dc0f55e146145f0176dac1",
       "frames": 24,
       "pts": [
         0.0,
@@ -2054,7 +2054,7 @@
       "seconds": 1.808
     },
     "matteInput": {
-      "sha256": "3bc941141f129da72862934f1ffb650a7fce6d11e629b3cb16d5998d32081beb",
+      "sha256": "6782d747191e200608ea4db93d77d4b5480b609de3dc0f55e146145f0176dac1",
       "frames": 24,
       "pts": [
         0.0,
@@ -2200,7 +2200,7 @@
         "seconds": 1.0
       },
       "transparent": {
-        "sha256": "ea5b3b281130829231e9b91a8c363e159a48d6ffddac8cf813d356a75da6434c",
+        "sha256": "a2cdc1df09a3e3a0cdcb9b212c3044192055e69236efbd8b2bb8f2cea35d86fb",
         "frames": 25,
         "pts": [
           0.0,
