@@ -1,0 +1,412 @@
+{
+  "workflow": "Upload the synthetic reference.png from tests/browser/agent/assistant_reference_dedupe.mjs. Use Ctrl+D, name the two image nodes Shot A and Shot B, then pick both in chat with @. Read the saved draft through the application API.",
+  "environment": "Windows, Node 24.22.1, isolated project test server, English Chrome UI, no provider call.",
+  "before": {
+    "revision": "23dd72ef647dd2ec00561cc7624f5f93b439f112",
+    "tree": "0f624dd5d08e8caaab210c3617fb6be67482ce54",
+    "captured_utc": "2026-12-30T19:24:53.154427+00:00",
+    "browser": "159.0.8154.113",
+    "fixtureSha256": "d4849d00cbc18508a0c041b65c7592362363c420bf3064cb61210cf8703685f2",
+    "nodeIds": [
+      "c2ebf834-d708-4761-afab-4f79c65c49ae",
+      "232c815f-a999-4a7a-9d30-5aa63d957437"
+    ],
+    "nodes": [
+      {
+        "id": "c2ebf834-d708-4761-afab-4f79c65c49ae",
+        "title": "Shot A",
+        "binding": {
+          "role": "material",
+          "objectRef": {
+            "assetId": "0e4f198c-c434-5f01-8960-507f80bb5f92",
+            "revision": 1,
+            "fingerprint": "sha256:d4849d00cbc18508a0c041b65c7592362363c420bf3064cb61210cf8703685f2",
+            "kind": "image"
+          }
+        }
+      },
+      {
+        "id": "232c815f-a999-4a7a-9d30-5aa63d957437",
+        "title": "Shot B",
+        "binding": {
+          "role": "material",
+          "objectRef": {
+            "assetId": "0e4f198c-c434-5f01-8960-507f80bb5f92",
+            "revision": 1,
+            "fingerprint": "sha256:d4849d00cbc18508a0c041b65c7592362363c420bf3064cb61210cf8703685f2",
+            "kind": "image"
+          }
+        }
+      }
+    ],
+    "assetId": "0e4f198c-c434-5f01-8960-507f80bb5f92",
+    "options": [
+      [
+        "Shot A",
+        "Shot B"
+      ],
+      [
+        "Shot A",
+        "Shot B"
+      ]
+    ],
+    "selections": [
+      {
+        "observed": [
+          {
+            "part": {
+              "type": "reference",
+              "assetId": "0e4f198c-c434-5f01-8960-507f80bb5f92",
+              "nodeId": "c2ebf834-d708-4761-afab-4f79c65c49ae",
+              "name": "Shot A",
+              "fingerprint": "sha256:d4849d00cbc18508a0c041b65c7592362363c420bf3064cb61210cf8703685f2"
+            },
+            "label": "Shot A",
+            "ariaLabel": "Reference: Shot A",
+            "title": "Shot A",
+            "unavailable": false,
+            "offCanvas": false
+          }
+        ]
+      },
+      {
+        "observed": [
+          {
+            "part": {
+              "type": "reference",
+              "assetId": "0e4f198c-c434-5f01-8960-507f80bb5f92",
+              "nodeId": "c2ebf834-d708-4761-afab-4f79c65c49ae",
+              "name": "Shot A",
+              "fingerprint": "sha256:d4849d00cbc18508a0c041b65c7592362363c420bf3064cb61210cf8703685f2"
+            },
+            "label": "Shot B",
+            "ariaLabel": "Reference: Shot B",
+            "title": "Shot B",
+            "unavailable": false,
+            "offCanvas": false
+          },
+          {
+            "part": {
+              "type": "reference",
+              "assetId": "0e4f198c-c434-5f01-8960-507f80bb5f92",
+              "nodeId": "232c815f-a999-4a7a-9d30-5aa63d957437",
+              "name": "Shot B",
+              "fingerprint": "sha256:d4849d00cbc18508a0c041b65c7592362363c420bf3064cb61210cf8703685f2"
+            },
+            "label": "Shot B",
+            "ariaLabel": "Reference: Shot B",
+            "title": "Shot B",
+            "unavailable": false,
+            "offCanvas": false
+          }
+        ]
+      }
+    ],
+    "observed": [
+      {
+        "part": {
+          "type": "reference",
+          "assetId": "0e4f198c-c434-5f01-8960-507f80bb5f92",
+          "nodeId": "c2ebf834-d708-4761-afab-4f79c65c49ae",
+          "name": "Shot A",
+          "fingerprint": "sha256:d4849d00cbc18508a0c041b65c7592362363c420bf3064cb61210cf8703685f2"
+        },
+        "label": "Shot B",
+        "ariaLabel": "Reference: Shot B",
+        "title": "Shot B",
+        "unavailable": false,
+        "offCanvas": false
+      },
+      {
+        "part": {
+          "type": "reference",
+          "assetId": "0e4f198c-c434-5f01-8960-507f80bb5f92",
+          "nodeId": "232c815f-a999-4a7a-9d30-5aa63d957437",
+          "name": "Shot B",
+          "fingerprint": "sha256:d4849d00cbc18508a0c041b65c7592362363c420bf3064cb61210cf8703685f2"
+        },
+        "label": "Shot B",
+        "ariaLabel": "Reference: Shot B",
+        "title": "Shot B",
+        "unavailable": false,
+        "offCanvas": false
+      }
+    ],
+    "saved": {
+      "draftContent": [
+        {
+          "type": "reference",
+          "assetId": "0e4f198c-c434-5f01-8960-507f80bb5f92",
+          "nodeId": "c2ebf834-d708-4761-afab-4f79c65c49ae",
+          "name": "Shot A",
+          "fingerprint": "sha256:d4849d00cbc18508a0c041b65c7592362363c420bf3064cb61210cf8703685f2"
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "reference",
+          "assetId": "0e4f198c-c434-5f01-8960-507f80bb5f92",
+          "nodeId": "232c815f-a999-4a7a-9d30-5aa63d957437",
+          "name": "Shot B",
+          "fingerprint": "sha256:d4849d00cbc18508a0c041b65c7592362363c420bf3064cb61210cf8703685f2"
+        }
+      ],
+      "assets": [
+        {
+          "id": "0e4f198c-c434-5f01-8960-507f80bb5f92",
+          "name": "reference.png",
+          "type": "image/png",
+          "size": 82,
+          "fingerprint": "sha256:d4849d00cbc18508a0c041b65c7592362363c420bf3064cb61210cf8703685f2"
+        }
+      ],
+      "messages": 0
+    },
+    "jobs": 0,
+    "requestErrors": [],
+    "pageErrors": [],
+    "lastDraftWrite": {
+      "draftContent": [
+        {
+          "type": "reference",
+          "assetId": "0e4f198c-c434-5f01-8960-507f80bb5f92",
+          "nodeId": "c2ebf834-d708-4761-afab-4f79c65c49ae",
+          "name": "Shot A",
+          "fingerprint": "sha256:d4849d00cbc18508a0c041b65c7592362363c420bf3064cb61210cf8703685f2"
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "reference",
+          "assetId": "0e4f198c-c434-5f01-8960-507f80bb5f92",
+          "nodeId": "232c815f-a999-4a7a-9d30-5aa63d957437",
+          "name": "Shot B",
+          "fingerprint": "sha256:d4849d00cbc18508a0c041b65c7592362363c420bf3064cb61210cf8703685f2"
+        }
+      ],
+      "assets": [
+        {
+          "id": "0e4f198c-c434-5f01-8960-507f80bb5f92",
+          "name": "reference.png",
+          "type": "image/png",
+          "size": 82,
+          "fingerprint": "sha256:d4849d00cbc18508a0c041b65c7592362363c420bf3064cb61210cf8703685f2"
+        }
+      ],
+      "conversationId": "38c46fd7-23a8-5f37-abfb-ddd4702b4db0",
+      "status": 200
+    }
+  },
+  "after": {
+    "revision": "7b520cf6f5a42487cd61369f5c8dc67e4391f2d6",
+    "tree": "1e9cf103323221732699a208835bd0f186b784b7",
+    "captured_utc": "2026-12-30T19:29:02.110626+00:00",
+    "browser": "159.0.8154.113",
+    "fixtureSha256": "d4849d00cbc18508a0c041b65c7592362363c420bf3064cb61210cf8703685f2",
+    "nodeIds": [
+      "d4f5c00a-b61d-4502-95d0-2110349f8bbf",
+      "12b5c801-7d9d-41eb-a538-814521e7583f"
+    ],
+    "nodes": [
+      {
+        "id": "d4f5c00a-b61d-4502-95d0-2110349f8bbf",
+        "title": "Shot A",
+        "binding": {
+          "role": "material",
+          "objectRef": {
+            "assetId": "9fde0b4d-e710-51ec-a556-be70fd997d9e",
+            "revision": 1,
+            "fingerprint": "sha256:d4849d00cbc18508a0c041b65c7592362363c420bf3064cb61210cf8703685f2",
+            "kind": "image"
+          }
+        }
+      },
+      {
+        "id": "12b5c801-7d9d-41eb-a538-814521e7583f",
+        "title": "Shot B",
+        "binding": {
+          "role": "material",
+          "objectRef": {
+            "assetId": "9fde0b4d-e710-51ec-a556-be70fd997d9e",
+            "revision": 1,
+            "fingerprint": "sha256:d4849d00cbc18508a0c041b65c7592362363c420bf3064cb61210cf8703685f2",
+            "kind": "image"
+          }
+        }
+      }
+    ],
+    "assetId": "9fde0b4d-e710-51ec-a556-be70fd997d9e",
+    "options": [
+      [
+        "Shot A",
+        "Shot B"
+      ],
+      [
+        "Shot A",
+        "Shot B"
+      ]
+    ],
+    "selections": [
+      {
+        "observed": [
+          {
+            "part": {
+              "type": "reference",
+              "assetId": "9fde0b4d-e710-51ec-a556-be70fd997d9e",
+              "nodeId": "d4f5c00a-b61d-4502-95d0-2110349f8bbf",
+              "name": "Shot A",
+              "fingerprint": "sha256:d4849d00cbc18508a0c041b65c7592362363c420bf3064cb61210cf8703685f2"
+            },
+            "label": "Shot A",
+            "ariaLabel": "Reference: Shot A",
+            "title": "Shot A",
+            "unavailable": false,
+            "offCanvas": false
+          }
+        ]
+      },
+      {
+        "observed": [
+          {
+            "part": {
+              "type": "reference",
+              "assetId": "9fde0b4d-e710-51ec-a556-be70fd997d9e",
+              "nodeId": "d4f5c00a-b61d-4502-95d0-2110349f8bbf",
+              "name": "Shot A",
+              "fingerprint": "sha256:d4849d00cbc18508a0c041b65c7592362363c420bf3064cb61210cf8703685f2"
+            },
+            "label": "Shot A",
+            "ariaLabel": "Reference: Shot A",
+            "title": "Shot A",
+            "unavailable": false,
+            "offCanvas": false
+          },
+          {
+            "part": {
+              "type": "reference",
+              "assetId": "9fde0b4d-e710-51ec-a556-be70fd997d9e",
+              "nodeId": "12b5c801-7d9d-41eb-a538-814521e7583f",
+              "name": "Shot B",
+              "fingerprint": "sha256:d4849d00cbc18508a0c041b65c7592362363c420bf3064cb61210cf8703685f2"
+            },
+            "label": "Shot B",
+            "ariaLabel": "Reference: Shot B",
+            "title": "Shot B",
+            "unavailable": false,
+            "offCanvas": false
+          }
+        ]
+      }
+    ],
+    "observed": [
+      {
+        "part": {
+          "type": "reference",
+          "assetId": "9fde0b4d-e710-51ec-a556-be70fd997d9e",
+          "nodeId": "d4f5c00a-b61d-4502-95d0-2110349f8bbf",
+          "name": "Shot A",
+          "fingerprint": "sha256:d4849d00cbc18508a0c041b65c7592362363c420bf3064cb61210cf8703685f2"
+        },
+        "label": "Shot A",
+        "ariaLabel": "Reference: Shot A",
+        "title": "Shot A",
+        "unavailable": false,
+        "offCanvas": false
+      },
+      {
+        "part": {
+          "type": "reference",
+          "assetId": "9fde0b4d-e710-51ec-a556-be70fd997d9e",
+          "nodeId": "12b5c801-7d9d-41eb-a538-814521e7583f",
+          "name": "Shot B",
+          "fingerprint": "sha256:d4849d00cbc18508a0c041b65c7592362363c420bf3064cb61210cf8703685f2"
+        },
+        "label": "Shot B",
+        "ariaLabel": "Reference: Shot B",
+        "title": "Shot B",
+        "unavailable": false,
+        "offCanvas": false
+      }
+    ],
+    "saved": {
+      "draftContent": [
+        {
+          "type": "reference",
+          "assetId": "9fde0b4d-e710-51ec-a556-be70fd997d9e",
+          "nodeId": "d4f5c00a-b61d-4502-95d0-2110349f8bbf",
+          "name": "Shot A",
+          "fingerprint": "sha256:d4849d00cbc18508a0c041b65c7592362363c420bf3064cb61210cf8703685f2"
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "reference",
+          "assetId": "9fde0b4d-e710-51ec-a556-be70fd997d9e",
+          "nodeId": "12b5c801-7d9d-41eb-a538-814521e7583f",
+          "name": "Shot B",
+          "fingerprint": "sha256:d4849d00cbc18508a0c041b65c7592362363c420bf3064cb61210cf8703685f2"
+        }
+      ],
+      "assets": [
+        {
+          "id": "9fde0b4d-e710-51ec-a556-be70fd997d9e",
+          "name": "reference.png",
+          "type": "image/png",
+          "size": 82,
+          "fingerprint": "sha256:d4849d00cbc18508a0c041b65c7592362363c420bf3064cb61210cf8703685f2"
+        }
+      ],
+      "messages": 0
+    },
+    "jobs": 0,
+    "requestErrors": [],
+    "pageErrors": [],
+    "lastDraftWrite": {
+      "draftContent": [
+        {
+          "type": "reference",
+          "assetId": "9fde0b4d-e710-51ec-a556-be70fd997d9e",
+          "nodeId": "d4f5c00a-b61d-4502-95d0-2110349f8bbf",
+          "name": "Shot A",
+          "fingerprint": "sha256:d4849d00cbc18508a0c041b65c7592362363c420bf3064cb61210cf8703685f2"
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "reference",
+          "assetId": "9fde0b4d-e710-51ec-a556-be70fd997d9e",
+          "nodeId": "12b5c801-7d9d-41eb-a538-814521e7583f",
+          "name": "Shot B",
+          "fingerprint": "sha256:d4849d00cbc18508a0c041b65c7592362363c420bf3064cb61210cf8703685f2"
+        }
+      ],
+      "assets": [
+        {
+          "id": "9fde0b4d-e710-51ec-a556-be70fd997d9e",
+          "name": "reference.png",
+          "type": "image/png",
+          "size": 82,
+          "fingerprint": "sha256:d4849d00cbc18508a0c041b65c7592362363c420bf3064cb61210cf8703685f2"
+        }
+      ],
+      "conversationId": "8c2c9ef5-e8b4-5620-b5b1-6a3bb1c98693",
+      "status": 200
+    }
+  },
+  "sha256": {
+    "before.png": "16a73ffbae364472b9413dfa46d493f191063c3dec7580166a702fdd87cfa636",
+    "before-labels.png": "6ebad85081fff2aa856b3e3c2d39bb871a1f4da5f23ab1d5fe70b43487f95dd3",
+    "after.png": "cdc5302e3edc574c9d8c919f3c7b8b65572a9afbcf427a31396cc1f5a89d4c2f",
+    "after-labels.png": "d15e10e1f21f108368234894e4e3e51bc910a4d9d0e12701bdd9e26d6f588a96",
+    "picker.png": "e51b4d4911336067b45079ec37fe2b38a7a4c403c712b3b89f5d0c92d3a76b5e",
+    "reference.png": "d4849d00cbc18508a0c041b65c7592362363c420bf3064cb61210cf8703685f2"
+  }
+}
