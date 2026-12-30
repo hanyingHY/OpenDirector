@@ -1,0 +1,93 @@
+{
+  "pr": "https://github.com/ThinkFlowLab/OpenDirector/pull/1502",
+  "base": "1d37797df44419bb813c0169b73a4b45d1bc51ca",
+  "head": "21c84ebf41e0f20bab36e22b968b7325ab0457e7",
+  "input": {
+    "portrait.mp4": "58ab6a955e4cbcd98309367e15f35efffad9e915ba299a7b51b208fecc1cf6af"
+  },
+  "runs": {
+    "head": {
+      "revision": "21c84ebf41e0f20bab36e22b968b7325ab0457e7",
+      "tree": "afb5a5d660c7f62fd4d2c4977e964533f8918c46",
+      "source_blobs": {
+        "apps/api/src/opendirector_api/localization.py": "9caf3408997a575cfd8243560ff0e11dbb46fe56",
+        "apps/web/src/features/media-tools/toolTaskText.ts": "a4384b6ca9aba362ecfb4a10ec90ee9c2decd2d9",
+        "apps/web/src/i18n/messages/en-US/errors.ts": "63f7d8300afe7be5f58c6ff83983b43ef70193bb",
+        "apps/web/src/i18n/messages/zh-CN/errors.ts": "c60a2815eb4740e5574402b95d95d7d10a88b551",
+        "packages/core/src/opendirector/application/media_tools/tool_video_recipes.py": "e766e466c60675235504c1e649e43b534328fd35",
+        "tests/python/media_tools/test_tool_tasks.py": "41e182187c7942eb8a640f8ed1d883a716e38d2a",
+        "tests/web/media-tools/toolTasks.test.ts": "1df33e0ba56ebaff1611a24a63c29f5c58c7dea5",
+        "tests/browser/creation_server.py": "9331e7def76143acb3e6fa97743b90cd95b9ac01",
+        "tests/browser/engine.mjs": "c3719f03a756b8e53d0a3493fc4385b74d5c9620",
+        "package-lock.json": "8413b6a7d15018f59eb325224f537aefa52c89a1"
+      },
+      "captured_utc": "2026-12-30T09:16:01.387340+00:00"
+    }
+  },
+  "results": {
+    "en-US-edit": {
+      "chrome": "159.0.8154.113",
+      "selection": [
+        140,
+        314,
+        56,
+        10
+      ],
+      "task": {
+        "code": "tool_video_box_unsampled",
+        "params": {
+          "label": "1"
+        }
+      },
+      "provider_requests": [
+        [
+          "GET",
+          "/v1/omni/capabilities"
+        ]
+      ],
+      "message": "Selection 1 contains no mask sample points. Move or enlarge the box and try again."
+    },
+    "zh-CN-edit": {
+      "chrome": "159.0.8154.113",
+      "selection": [
+        140,
+        314,
+        56,
+        10
+      ],
+      "task": {
+        "code": "tool_video_box_unsampled",
+        "params": {
+          "label": "1"
+        }
+      },
+      "provider_requests": [],
+      "message": "第 1 个选框内没有可重绘的采样点。请移动或放大选框后重试。"
+    },
+    "en-US-erase": {
+      "chrome": "159.0.8154.113",
+      "selection": [
+        140,
+        314,
+        56,
+        10
+      ],
+      "task": {
+        "code": "tool_video_box_unsampled",
+        "params": {
+          "label": "1"
+        }
+      },
+      "provider_requests": [],
+      "message": "Selection 1 contains no mask sample points. Move or enlarge the box and try again."
+    }
+  },
+  "screenshots_sha256": {
+    "en-US-edit-input.png": "ccbe88261019f9c832cc6af7f3174e045757d3e55d138ec6425a807af4408ffe",
+    "en-US-edit-result.png": "544923ce51b24de5bc0c44eb8e5c9769ba2b6a48f1c174a708ffcf0bc078e888",
+    "zh-CN-edit-result.png": "c318ca573c59f9f9c9848469d9912bfc98e640f7030f9eb0e5cfabbf896f8945",
+    "en-US-erase-result.png": "5e34066a8d745de5e2f55e377336df2789af791e37bf3dd7fb014f7638287df9"
+  },
+  "environment": "Windows, Chrome 159.0.8154.113, isolated project server",
+  "setup": "Synthetic portrait clip and loopback provider"
+}
