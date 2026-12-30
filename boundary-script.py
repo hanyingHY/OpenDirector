@@ -108,6 +108,8 @@ def main():
         labels = ('long', 'ntsc', 'delayed', 'vfr', 'single', 'webm24', 'silent-video', 'webm25')
         fixture = HERE / 'shared-24.webm'
         if commit == BASE:
+            if fixture.exists():
+                fixture.unlink()
             args = make_source(fixture, 'webm24')
             cases = {}
         else:
