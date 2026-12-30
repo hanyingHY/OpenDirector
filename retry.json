@@ -1,0 +1,1233 @@
+{
+  "pr": "https://github.com/ThinkFlowLab/OpenDirector/pull/1502",
+  "base": "1d37797df44419bb813c0169b73a4b45d1bc51ca",
+  "head": "21c84ebf41e0f20bab36e22b968b7325ab0457e7",
+  "input": {
+    "portrait.mp4": "58ab6a955e4cbcd98309367e15f35efffad9e915ba299a7b51b208fecc1cf6af"
+  },
+  "runs": {
+    "head": {
+      "revision": "21c84ebf41e0f20bab36e22b968b7325ab0457e7",
+      "tree": "afb5a5d660c7f62fd4d2c4977e964533f8918c46",
+      "source_blobs": {
+        "apps/api/src/opendirector_api/localization.py": "9caf3408997a575cfd8243560ff0e11dbb46fe56",
+        "apps/web/src/features/media-tools/toolTaskText.ts": "a4384b6ca9aba362ecfb4a10ec90ee9c2decd2d9",
+        "apps/web/src/i18n/messages/en-US/errors.ts": "63f7d8300afe7be5f58c6ff83983b43ef70193bb",
+        "apps/web/src/i18n/messages/zh-CN/errors.ts": "c60a2815eb4740e5574402b95d95d7d10a88b551",
+        "packages/core/src/opendirector/application/media_tools/tool_video_recipes.py": "e766e466c60675235504c1e649e43b534328fd35",
+        "tests/python/media_tools/test_tool_tasks.py": "41e182187c7942eb8a640f8ed1d883a716e38d2a",
+        "tests/web/media-tools/toolTasks.test.ts": "1df33e0ba56ebaff1611a24a63c29f5c58c7dea5",
+        "tests/browser/creation_server.py": "9331e7def76143acb3e6fa97743b90cd95b9ac01",
+        "tests/browser/engine.mjs": "c3719f03a756b8e53d0a3493fc4385b74d5c9620",
+        "package-lock.json": "8413b6a7d15018f59eb325224f537aefa52c89a1"
+      },
+      "captured_utc": "2026-12-30T10:58:19.429766+00:00"
+    }
+  },
+  "simulation": "The loopback service returned portrait.mp4 as a fixed response. Only the submission, transmitted masks and task lifecycle were tested.",
+  "files": {
+    "en-US-fasth3-edit.log": "09c96db885d87aa154593c0bccdef7ac22a9cf10c2d412e887957fe1585b9cb3",
+    "en-US-fasth3-erase.log": "a3e906ad7d265946e28f9f6c8567748b267d1e225c92a1f432b460ae45e5f83a",
+    "en-US-minimax_h3-edit.log": "8291d487dc4b44dcd2ef3fde1bc8adc648d69fb882182e8316cf23a14e3c9be9",
+    "en-US-minimax_h3-erase.log": "7222486f4d25e5fb8ae3648a9b783638022359eb698ca965394585cf40db6867",
+    "fasth3-edit-accepted.png": "e8e86a9984e5c34515bbac06aa1947042f95ae371e91c8869c4a5423fb4f5428",
+    "fasth3-edit-enlarged.png": "b5783b85aa7aae1de83152bf6edcab90e143069530d1d7bfefeef4a8f223328a",
+    "fasth3-edit-input.png": "2728178b7f54a97a05e99b899f6121f6d121d142e88d523cf0b2976e4d7178aa",
+    "fasth3-edit-multipart-1.bin": "ad02b4f7b8b79fcf063ecc669e0ba3b1da4d4de772c16e2cd894574d6004a74f",
+    "fasth3-edit-multipart-2.bin": "0224fbb12c6a0c688fae3ae1e65c7ebd21b418eca07b9c382669398abaa462d2",
+    "fasth3-edit-result.png": "7784e596a8e30312e3de7692363d5bf9f9eef373656cc26150100a491bca0e68",
+    "fasth3-edit.json": "ed7bcff92a30ad3ea1ebd18ef352070efe4516ff629c9b5c24d4183fe444e6ff",
+    "fasth3-erase-accepted.png": "d38c39703b0428984d582aeb032299ff848e3a54b8dbd8901cc1c44873438f8f",
+    "fasth3-erase-enlarged.png": "c9d51a199a61655f80ee96e290f0a5a0f984dc8ae75511b05852e3b3865aeba3",
+    "fasth3-erase-input.png": "f8d286fe352b31abce635eedbc5101daa61a502769c35dee2d17777e89c3d336",
+    "fasth3-erase-multipart-1.bin": "27fbe5a20a74ce40f68619ac12ece3481e6f4307f1ca91df494b9ab5aa8240f0",
+    "fasth3-erase-multipart-2.bin": "9b9674da465c00de536e84b83cd6e1831786ad4c125f9950c8e8fd4b2989aabc",
+    "fasth3-erase-result.png": "ea46cd475723e2897fc8ec000ae2a7fc61b90d29174e87a74c4d4a2b6ba4029e",
+    "fasth3-erase.json": "7afdebe5090511fed4c693ce841ef79e9fe6efe9c135e0b3d2034c4f07c2a0a3",
+    "head-api.log": "ea80d8f40fbd1f213ad5f3355799a86bf8462e6f9776beeb23b804cc144d2e19",
+    "head-web.log": "1870c9d75153d4f64dbf9418def7c3a22305d2f81a166a9c9695a1b1340f8ea2",
+    "minimax_h3-edit-accepted.png": "12498f9858254de8f0bf9cc4adce0f93dc6f132e2a2fa13c61a3faa8a18d293f",
+    "minimax_h3-edit-enlarged.png": "72ca0c2810f915df36d01bbfadd3f7c4e63dc16049d1b8e37ef480ee5dfe44a8",
+    "minimax_h3-edit-input.png": "5025b8ba8b3f68560f7c7c828f485c4922f1d756022bc807ea4b74e151e01c12",
+    "minimax_h3-edit-multipart-1.bin": "a787e586973ba1cd055b548eabcee68d41fd608e229a73f66d21601dc5d966b4",
+    "minimax_h3-edit-result.png": "8b122cb2748829a63c70d6ceb04bc8aba26234137d683b72427bce3ac53dc5a6",
+    "minimax_h3-edit.json": "9828a10833a9996f11f7fc2b5dd6ff6558fcc8d480193c725502d07f8de0090f",
+    "minimax_h3-erase-accepted.png": "97f2eb8dd62b6c304a30d7872972aa83304a2eb2e27b7dbea571fb9285655245",
+    "minimax_h3-erase-enlarged.png": "0a1cb67408f10941b74f12deca9249b9be8bad09473e153620f0862d30378583",
+    "minimax_h3-erase-input.png": "ccff6ed0c501cb7d8e9ac8f8f508ea8aa668bd078c2994d31765ef5a742b9dba",
+    "minimax_h3-erase-multipart-1.bin": "65bce6dce58a18b9779d5ef49cccc9baad493e85c748cd5039989d5e20107501",
+    "minimax_h3-erase-result.png": "e820192437cc3bd706bcfba6202a4e4b560c4f3856323fb8f7a0dcdec31dd692",
+    "minimax_h3-erase.json": "c0a9861d2bca6ab2ed81552f79e49965e6143bc1909b7d9e3507e5879434a61c",
+    "progress.json": "3560fa03622dc7b57f246266fc5e4809af56bc2319eb2ab0b5bb1adce5553394"
+  },
+  "scripts": {
+    "capture.mjs": "ba92ada513b4a7b6a4b7620d39cdceae8b59366d2c64cbc128f9516b532e88b6",
+    "run.py": "2174a7fd7f2fefa5fe2f5e2f0613e9c2c3a3fdf458ff2d7549d4e8066ad067ae"
+  },
+  "results": {
+    "minimax_h3-edit": {
+      "chrome": "159.0.8154.113",
+      "attempts": [
+        {
+          "method": "POST",
+          "url": "/api/creation/projects/50fc66d0-8ba3-448e-8f0b-95445b437999/tool-tasks",
+          "code": 202,
+          "id": "b4ccbe1d-48b4-421b-b030-177738c2dae9",
+          "source": [
+            "70066441-8cd7-5e1e-93ff-36a078b17327"
+          ],
+          "tool": "video-edit",
+          "boxes": [
+            {
+              "x": 140,
+              "y": 314,
+              "width": 56,
+              "height": 10
+            }
+          ],
+          "status": "queued",
+          "message": null
+        },
+        {
+          "method": "POST",
+          "url": "/api/creation/projects/50fc66d0-8ba3-448e-8f0b-95445b437999/tool-tasks",
+          "code": 202,
+          "id": "ad7b7a3a-2707-4016-be7f-20e72a68016b",
+          "source": [
+            "70066441-8cd7-5e1e-93ff-36a078b17327"
+          ],
+          "tool": "video-edit",
+          "boxes": [
+            {
+              "x": 140,
+              "y": 314,
+              "width": 56,
+              "height": 36
+            }
+          ],
+          "status": "queued",
+          "message": null
+        },
+        {
+          "method": "POST",
+          "url": "/api/creation/projects/50fc66d0-8ba3-448e-8f0b-95445b437999/tool-tasks/ad7b7a3a-2707-4016-be7f-20e72a68016b/placement",
+          "code": 200,
+          "id": "ad7b7a3a-2707-4016-be7f-20e72a68016b",
+          "status": "succeeded",
+          "message": null
+        }
+      ],
+      "failed": {
+        "task": {
+          "id": "b4ccbe1d-48b4-421b-b030-177738c2dae9",
+          "state": "failed",
+          "err": {
+            "code": "tool_video_box_unsampled",
+            "params": {
+              "label": "1"
+            }
+          },
+          "message": "第 1 个选框内没有可重绘的采样点。请移动或放大选框后重试。",
+          "outputs": []
+        },
+        "traffic": [
+          [
+            "GET",
+            "/v1/omni/capabilities"
+          ]
+        ]
+      },
+      "retry": {
+        "task": {
+          "id": "ad7b7a3a-2707-4016-be7f-20e72a68016b",
+          "state": "succeeded",
+          "message": null,
+          "outputs": [
+            "video"
+          ]
+        },
+        "activeCells": 20
+      },
+      "provider_requests": [
+        [
+          "GET",
+          "/v1/omni/capabilities"
+        ],
+        [
+          "GET",
+          "/v1/omni/capabilities"
+        ],
+        [
+          "POST",
+          "/v1/videos"
+        ],
+        [
+          "GET",
+          "/v1/videos/loopback1"
+        ],
+        [
+          "GET",
+          "/v1/videos/loopback1/content"
+        ]
+      ],
+      "requests": [
+        {
+          "name": "minimax_h3-edit-multipart-1.bin",
+          "contentType": "multipart/form-data; boundary=cdfe8e52076f24dd629670e8629b0292",
+          "multipartHash": "a787e586973ba1cd055b548eabcee68d41fd608e229a73f66d21601dc5d966b4",
+          "sourceHash": "afe9f77e0f096a7b9fd2e99f0337520712db623990ae3096d693051fdc2f08bc",
+          "refHash": null,
+          "sourceBytes": 16487,
+          "rows": 36,
+          "columns": 64,
+          "active": [
+            [
+              18,
+              25,
+              1
+            ],
+            [
+              18,
+              26,
+              1
+            ],
+            [
+              18,
+              27,
+              1
+            ],
+            [
+              18,
+              28,
+              1
+            ],
+            [
+              18,
+              29,
+              1
+            ],
+            [
+              18,
+              30,
+              1
+            ],
+            [
+              18,
+              31,
+              1
+            ],
+            [
+              18,
+              32,
+              1
+            ],
+            [
+              18,
+              33,
+              1
+            ],
+            [
+              18,
+              34,
+              1
+            ],
+            [
+              19,
+              25,
+              1
+            ],
+            [
+              19,
+              26,
+              1
+            ],
+            [
+              19,
+              27,
+              1
+            ],
+            [
+              19,
+              28,
+              1
+            ],
+            [
+              19,
+              29,
+              1
+            ],
+            [
+              19,
+              30,
+              1
+            ],
+            [
+              19,
+              31,
+              1
+            ],
+            [
+              19,
+              32,
+              1
+            ],
+            [
+              19,
+              33,
+              1
+            ],
+            [
+              19,
+              34,
+              1
+            ]
+          ],
+          "audio": 0,
+          "size": "352x640",
+          "fps": "24",
+          "frames": "124",
+          "model": "MiniMax-H3-mask-58310",
+          "responseHash": "58ab6a955e4cbcd98309367e15f35efffad9e915ba299a7b51b208fecc1cf6af"
+        }
+      ]
+    },
+    "minimax_h3-erase": {
+      "chrome": "159.0.8154.113",
+      "attempts": [
+        {
+          "method": "POST",
+          "url": "/api/creation/projects/e13f234d-fc76-41e1-9d3c-4f2db24b0c01/tool-tasks",
+          "code": 202,
+          "id": "e08213d4-9ec2-44f7-a469-36299fa0bb28",
+          "source": [
+            "6dc9794f-7fae-5832-95c7-7cb02916a252"
+          ],
+          "tool": "video-subtitle-erasure",
+          "boxes": [
+            {
+              "x": 140,
+              "y": 314,
+              "width": 56,
+              "height": 10
+            }
+          ],
+          "status": "queued",
+          "message": null
+        },
+        {
+          "method": "POST",
+          "url": "/api/creation/projects/e13f234d-fc76-41e1-9d3c-4f2db24b0c01/tool-tasks",
+          "code": 202,
+          "id": "1a6913a3-2461-473e-8666-01f1fd948f74",
+          "source": [
+            "6dc9794f-7fae-5832-95c7-7cb02916a252"
+          ],
+          "tool": "video-subtitle-erasure",
+          "boxes": [
+            {
+              "x": 140,
+              "y": 314,
+              "width": 56,
+              "height": 36
+            }
+          ],
+          "status": "queued",
+          "message": null
+        },
+        {
+          "method": "POST",
+          "url": "/api/creation/projects/e13f234d-fc76-41e1-9d3c-4f2db24b0c01/tool-tasks/1a6913a3-2461-473e-8666-01f1fd948f74/placement",
+          "code": 200,
+          "id": "1a6913a3-2461-473e-8666-01f1fd948f74",
+          "status": "succeeded",
+          "message": null
+        }
+      ],
+      "failed": {
+        "task": {
+          "id": "e08213d4-9ec2-44f7-a469-36299fa0bb28",
+          "state": "failed",
+          "err": {
+            "code": "tool_video_box_unsampled",
+            "params": {
+              "label": "1"
+            }
+          },
+          "message": "第 1 个选框内没有可重绘的采样点。请移动或放大选框后重试。",
+          "outputs": []
+        },
+        "traffic": [
+          [
+            "GET",
+            "/v1/omni/capabilities"
+          ]
+        ]
+      },
+      "retry": {
+        "task": {
+          "id": "1a6913a3-2461-473e-8666-01f1fd948f74",
+          "state": "succeeded",
+          "message": null,
+          "outputs": [
+            "video"
+          ]
+        },
+        "activeCells": 20
+      },
+      "provider_requests": [
+        [
+          "GET",
+          "/v1/omni/capabilities"
+        ],
+        [
+          "GET",
+          "/v1/omni/capabilities"
+        ],
+        [
+          "POST",
+          "/v1/videos"
+        ],
+        [
+          "GET",
+          "/v1/videos/loopback1"
+        ],
+        [
+          "GET",
+          "/v1/videos/loopback1/content"
+        ]
+      ],
+      "requests": [
+        {
+          "name": "minimax_h3-erase-multipart-1.bin",
+          "contentType": "multipart/form-data; boundary=4b53be4c04a11fee34ea0fb5be552197",
+          "multipartHash": "65bce6dce58a18b9779d5ef49cccc9baad493e85c748cd5039989d5e20107501",
+          "sourceHash": "afe9f77e0f096a7b9fd2e99f0337520712db623990ae3096d693051fdc2f08bc",
+          "refHash": null,
+          "sourceBytes": 16487,
+          "rows": 36,
+          "columns": 64,
+          "active": [
+            [
+              18,
+              25,
+              1
+            ],
+            [
+              18,
+              26,
+              1
+            ],
+            [
+              18,
+              27,
+              1
+            ],
+            [
+              18,
+              28,
+              1
+            ],
+            [
+              18,
+              29,
+              1
+            ],
+            [
+              18,
+              30,
+              1
+            ],
+            [
+              18,
+              31,
+              1
+            ],
+            [
+              18,
+              32,
+              1
+            ],
+            [
+              18,
+              33,
+              1
+            ],
+            [
+              18,
+              34,
+              1
+            ],
+            [
+              19,
+              25,
+              1
+            ],
+            [
+              19,
+              26,
+              1
+            ],
+            [
+              19,
+              27,
+              1
+            ],
+            [
+              19,
+              28,
+              1
+            ],
+            [
+              19,
+              29,
+              1
+            ],
+            [
+              19,
+              30,
+              1
+            ],
+            [
+              19,
+              31,
+              1
+            ],
+            [
+              19,
+              32,
+              1
+            ],
+            [
+              19,
+              33,
+              1
+            ],
+            [
+              19,
+              34,
+              1
+            ]
+          ],
+          "audio": 0,
+          "size": "352x640",
+          "fps": "24",
+          "frames": "124",
+          "model": "MiniMax-H3-mask-56172",
+          "responseHash": "58ab6a955e4cbcd98309367e15f35efffad9e915ba299a7b51b208fecc1cf6af"
+        }
+      ]
+    },
+    "fasth3-edit": {
+      "chrome": "159.0.8154.113",
+      "attempts": [
+        {
+          "method": "POST",
+          "url": "/api/creation/projects/8b371794-177d-4470-baac-ac904c3adc3b/tool-tasks",
+          "code": 202,
+          "id": "68b5981a-1bcb-46b6-8f78-96714764e0b1",
+          "source": [
+            "4d879d26-168b-5185-8e06-93a5dc2cb7ed"
+          ],
+          "tool": "video-edit",
+          "boxes": [
+            {
+              "x": 140,
+              "y": 314,
+              "width": 56,
+              "height": 10
+            }
+          ],
+          "status": "queued",
+          "message": null
+        },
+        {
+          "method": "POST",
+          "url": "/api/creation/projects/8b371794-177d-4470-baac-ac904c3adc3b/tool-tasks",
+          "code": 202,
+          "id": "1c32dd48-5535-4674-9a93-89992affa58c",
+          "source": [
+            "4d879d26-168b-5185-8e06-93a5dc2cb7ed"
+          ],
+          "tool": "video-edit",
+          "boxes": [
+            {
+              "x": 140,
+              "y": 314,
+              "width": 56,
+              "height": 36
+            }
+          ],
+          "status": "queued",
+          "message": null
+        },
+        {
+          "method": "POST",
+          "url": "/api/creation/projects/8b371794-177d-4470-baac-ac904c3adc3b/tool-tasks/1c32dd48-5535-4674-9a93-89992affa58c/placement",
+          "code": 200,
+          "id": "1c32dd48-5535-4674-9a93-89992affa58c",
+          "status": "succeeded",
+          "message": null
+        }
+      ],
+      "failed": {
+        "task": {
+          "id": "68b5981a-1bcb-46b6-8f78-96714764e0b1",
+          "state": "failed",
+          "err": {
+            "code": "tool_video_box_unsampled",
+            "params": {
+              "label": "1"
+            }
+          },
+          "message": "第 1 个选框内没有可重绘的采样点。请移动或放大选框后重试。",
+          "outputs": []
+        },
+        "traffic": [
+          [
+            "GET",
+            "/v1/omni/capabilities"
+          ]
+        ]
+      },
+      "retry": {
+        "task": {
+          "id": "1c32dd48-5535-4674-9a93-89992affa58c",
+          "state": "succeeded",
+          "message": null,
+          "outputs": [
+            "video"
+          ]
+        },
+        "activeCells": 20
+      },
+      "provider_requests": [
+        [
+          "GET",
+          "/v1/omni/capabilities"
+        ],
+        [
+          "GET",
+          "/v1/omni/capabilities"
+        ],
+        [
+          "POST",
+          "/v1/videos"
+        ],
+        [
+          "GET",
+          "/v1/videos/loopback1"
+        ],
+        [
+          "GET",
+          "/v1/videos/loopback1/content"
+        ],
+        [
+          "POST",
+          "/v1/videos"
+        ],
+        [
+          "GET",
+          "/v1/videos/loopback2"
+        ],
+        [
+          "GET",
+          "/v1/videos/loopback2/content"
+        ]
+      ],
+      "requests": [
+        {
+          "name": "fasth3-edit-multipart-1.bin",
+          "contentType": "multipart/form-data; boundary=2ca5b563aafc39961f5bec54d0cde357",
+          "multipartHash": "ad02b4f7b8b79fcf063ecc669e0ba3b1da4d4de772c16e2cd894574d6004a74f",
+          "sourceHash": "afe9f77e0f096a7b9fd2e99f0337520712db623990ae3096d693051fdc2f08bc",
+          "refHash": "be6fa118a1707e5ae706a86a8ee004a18931027bb50bbd97aa8f28bd3f8dd83b",
+          "sourceBytes": 16487,
+          "rows": 36,
+          "columns": 64,
+          "active": [
+            [
+              18,
+              25,
+              1
+            ],
+            [
+              18,
+              26,
+              1
+            ],
+            [
+              18,
+              27,
+              1
+            ],
+            [
+              18,
+              28,
+              1
+            ],
+            [
+              18,
+              29,
+              1
+            ],
+            [
+              18,
+              30,
+              1
+            ],
+            [
+              18,
+              31,
+              1
+            ],
+            [
+              18,
+              32,
+              1
+            ],
+            [
+              18,
+              33,
+              1
+            ],
+            [
+              18,
+              34,
+              1
+            ],
+            [
+              19,
+              25,
+              1
+            ],
+            [
+              19,
+              26,
+              1
+            ],
+            [
+              19,
+              27,
+              1
+            ],
+            [
+              19,
+              28,
+              1
+            ],
+            [
+              19,
+              29,
+              1
+            ],
+            [
+              19,
+              30,
+              1
+            ],
+            [
+              19,
+              31,
+              1
+            ],
+            [
+              19,
+              32,
+              1
+            ],
+            [
+              19,
+              33,
+              1
+            ],
+            [
+              19,
+              34,
+              1
+            ]
+          ],
+          "audio": 0,
+          "size": "352x640",
+          "fps": "24",
+          "frames": "124",
+          "model": "FastH3-mask-52802",
+          "responseHash": "58ab6a955e4cbcd98309367e15f35efffad9e915ba299a7b51b208fecc1cf6af"
+        },
+        {
+          "name": "fasth3-edit-multipart-2.bin",
+          "contentType": "multipart/form-data; boundary=05a4d3b4cf7ac94901add9e5a3ad87eb",
+          "multipartHash": "0224fbb12c6a0c688fae3ae1e65c7ebd21b418eca07b9c382669398abaa462d2",
+          "sourceHash": "afe9f77e0f096a7b9fd2e99f0337520712db623990ae3096d693051fdc2f08bc",
+          "refHash": "645702d00fff30a9ad1dc09516dd5732a7a03744cf09d4efec296da569544d3c",
+          "sourceBytes": 16487,
+          "rows": 36,
+          "columns": 64,
+          "active": [
+            [
+              18,
+              25,
+              1
+            ],
+            [
+              18,
+              26,
+              1
+            ],
+            [
+              18,
+              27,
+              1
+            ],
+            [
+              18,
+              28,
+              1
+            ],
+            [
+              18,
+              29,
+              1
+            ],
+            [
+              18,
+              30,
+              1
+            ],
+            [
+              18,
+              31,
+              1
+            ],
+            [
+              18,
+              32,
+              1
+            ],
+            [
+              18,
+              33,
+              1
+            ],
+            [
+              18,
+              34,
+              1
+            ],
+            [
+              19,
+              25,
+              1
+            ],
+            [
+              19,
+              26,
+              1
+            ],
+            [
+              19,
+              27,
+              1
+            ],
+            [
+              19,
+              28,
+              1
+            ],
+            [
+              19,
+              29,
+              1
+            ],
+            [
+              19,
+              30,
+              1
+            ],
+            [
+              19,
+              31,
+              1
+            ],
+            [
+              19,
+              32,
+              1
+            ],
+            [
+              19,
+              33,
+              1
+            ],
+            [
+              19,
+              34,
+              1
+            ]
+          ],
+          "audio": 0,
+          "size": "352x640",
+          "fps": "24",
+          "frames": "124",
+          "model": "FastH3-mask-52802",
+          "responseHash": "58ab6a955e4cbcd98309367e15f35efffad9e915ba299a7b51b208fecc1cf6af"
+        }
+      ]
+    },
+    "fasth3-erase": {
+      "chrome": "159.0.8154.113",
+      "attempts": [
+        {
+          "method": "POST",
+          "url": "/api/creation/projects/17606db9-97b1-401e-98b3-c9e59d0b7b85/tool-tasks",
+          "code": 202,
+          "id": "24581f40-a80d-489a-bd6f-0e8ae5630bb9",
+          "source": [
+            "e1a8877f-c7f3-5380-b760-81744c2e7647"
+          ],
+          "tool": "video-subtitle-erasure",
+          "boxes": [
+            {
+              "x": 140,
+              "y": 314,
+              "width": 56,
+              "height": 10
+            }
+          ],
+          "status": "queued",
+          "message": null
+        },
+        {
+          "method": "POST",
+          "url": "/api/creation/projects/17606db9-97b1-401e-98b3-c9e59d0b7b85/tool-tasks",
+          "code": 202,
+          "id": "3e85a44f-997a-4e57-bfaf-937ac09ff037",
+          "source": [
+            "e1a8877f-c7f3-5380-b760-81744c2e7647"
+          ],
+          "tool": "video-subtitle-erasure",
+          "boxes": [
+            {
+              "x": 140,
+              "y": 314,
+              "width": 56,
+              "height": 36
+            }
+          ],
+          "status": "queued",
+          "message": null
+        },
+        {
+          "method": "POST",
+          "url": "/api/creation/projects/17606db9-97b1-401e-98b3-c9e59d0b7b85/tool-tasks/3e85a44f-997a-4e57-bfaf-937ac09ff037/placement",
+          "code": 200,
+          "id": "3e85a44f-997a-4e57-bfaf-937ac09ff037",
+          "status": "succeeded",
+          "message": null
+        }
+      ],
+      "failed": {
+        "task": {
+          "id": "24581f40-a80d-489a-bd6f-0e8ae5630bb9",
+          "state": "failed",
+          "err": {
+            "code": "tool_video_box_unsampled",
+            "params": {
+              "label": "1"
+            }
+          },
+          "message": "第 1 个选框内没有可重绘的采样点。请移动或放大选框后重试。",
+          "outputs": []
+        },
+        "traffic": [
+          [
+            "GET",
+            "/v1/omni/capabilities"
+          ]
+        ]
+      },
+      "retry": {
+        "task": {
+          "id": "3e85a44f-997a-4e57-bfaf-937ac09ff037",
+          "state": "succeeded",
+          "message": null,
+          "outputs": [
+            "video"
+          ]
+        },
+        "activeCells": 20
+      },
+      "provider_requests": [
+        [
+          "GET",
+          "/v1/omni/capabilities"
+        ],
+        [
+          "GET",
+          "/v1/omni/capabilities"
+        ],
+        [
+          "POST",
+          "/v1/videos"
+        ],
+        [
+          "GET",
+          "/v1/videos/loopback1"
+        ],
+        [
+          "GET",
+          "/v1/videos/loopback1/content"
+        ],
+        [
+          "POST",
+          "/v1/videos"
+        ],
+        [
+          "GET",
+          "/v1/videos/loopback2"
+        ],
+        [
+          "GET",
+          "/v1/videos/loopback2/content"
+        ]
+      ],
+      "requests": [
+        {
+          "name": "fasth3-erase-multipart-1.bin",
+          "contentType": "multipart/form-data; boundary=1d6c8f3c7eeee0d7d3322f9011bbaef7",
+          "multipartHash": "27fbe5a20a74ce40f68619ac12ece3481e6f4307f1ca91df494b9ab5aa8240f0",
+          "sourceHash": "afe9f77e0f096a7b9fd2e99f0337520712db623990ae3096d693051fdc2f08bc",
+          "refHash": "be6fa118a1707e5ae706a86a8ee004a18931027bb50bbd97aa8f28bd3f8dd83b",
+          "sourceBytes": 16487,
+          "rows": 36,
+          "columns": 64,
+          "active": [
+            [
+              18,
+              25,
+              1
+            ],
+            [
+              18,
+              26,
+              1
+            ],
+            [
+              18,
+              27,
+              1
+            ],
+            [
+              18,
+              28,
+              1
+            ],
+            [
+              18,
+              29,
+              1
+            ],
+            [
+              18,
+              30,
+              1
+            ],
+            [
+              18,
+              31,
+              1
+            ],
+            [
+              18,
+              32,
+              1
+            ],
+            [
+              18,
+              33,
+              1
+            ],
+            [
+              18,
+              34,
+              1
+            ],
+            [
+              19,
+              25,
+              1
+            ],
+            [
+              19,
+              26,
+              1
+            ],
+            [
+              19,
+              27,
+              1
+            ],
+            [
+              19,
+              28,
+              1
+            ],
+            [
+              19,
+              29,
+              1
+            ],
+            [
+              19,
+              30,
+              1
+            ],
+            [
+              19,
+              31,
+              1
+            ],
+            [
+              19,
+              32,
+              1
+            ],
+            [
+              19,
+              33,
+              1
+            ],
+            [
+              19,
+              34,
+              1
+            ]
+          ],
+          "audio": 0,
+          "size": "352x640",
+          "fps": "24",
+          "frames": "124",
+          "model": "FastH3-mask-64953",
+          "responseHash": "58ab6a955e4cbcd98309367e15f35efffad9e915ba299a7b51b208fecc1cf6af"
+        },
+        {
+          "name": "fasth3-erase-multipart-2.bin",
+          "contentType": "multipart/form-data; boundary=e6b49562da254a3c145aee31159a0bf8",
+          "multipartHash": "9b9674da465c00de536e84b83cd6e1831786ad4c125f9950c8e8fd4b2989aabc",
+          "sourceHash": "afe9f77e0f096a7b9fd2e99f0337520712db623990ae3096d693051fdc2f08bc",
+          "refHash": "645702d00fff30a9ad1dc09516dd5732a7a03744cf09d4efec296da569544d3c",
+          "sourceBytes": 16487,
+          "rows": 36,
+          "columns": 64,
+          "active": [
+            [
+              18,
+              25,
+              1
+            ],
+            [
+              18,
+              26,
+              1
+            ],
+            [
+              18,
+              27,
+              1
+            ],
+            [
+              18,
+              28,
+              1
+            ],
+            [
+              18,
+              29,
+              1
+            ],
+            [
+              18,
+              30,
+              1
+            ],
+            [
+              18,
+              31,
+              1
+            ],
+            [
+              18,
+              32,
+              1
+            ],
+            [
+              18,
+              33,
+              1
+            ],
+            [
+              18,
+              34,
+              1
+            ],
+            [
+              19,
+              25,
+              1
+            ],
+            [
+              19,
+              26,
+              1
+            ],
+            [
+              19,
+              27,
+              1
+            ],
+            [
+              19,
+              28,
+              1
+            ],
+            [
+              19,
+              29,
+              1
+            ],
+            [
+              19,
+              30,
+              1
+            ],
+            [
+              19,
+              31,
+              1
+            ],
+            [
+              19,
+              32,
+              1
+            ],
+            [
+              19,
+              33,
+              1
+            ],
+            [
+              19,
+              34,
+              1
+            ]
+          ],
+          "audio": 0,
+          "size": "352x640",
+          "fps": "24",
+          "frames": "124",
+          "model": "FastH3-mask-64953",
+          "responseHash": "58ab6a955e4cbcd98309367e15f35efffad9e915ba299a7b51b208fecc1cf6af"
+        }
+      ]
+    }
+  }
+}
