@@ -1,0 +1,1673 @@
+{
+  "browser": "159.0.8154.113",
+  "commits": [
+    "f98b753f269fc21b8d99bbfe1bf5249ae397ec57",
+    "3c5a2fe3d07a664940337a0e5ae23b08a0e0140a"
+  ],
+  "scope": "Synthetic PNG files, real provider multipart encoding, httpx.MockTransport, no model inference",
+  "previewSha256": "329518a52de2ab84263c1c49964547dd5cc175a5ee9ca47d4b4f61a4212fd926",
+  "decoded": [
+    {
+      "file": "RGB-6336-tRNS-input.png",
+      "sha256": "fd68c122d90f446bf4715c295fdebcafcb2b42bdbcf11e5791995c1bae8dfbf9",
+      "size": [
+        6336,
+        2688
+      ],
+      "background": 0,
+      "foreground": 255
+    },
+    {
+      "file": "RGB-6336-tRNS-multipart.jpg",
+      "sha256": "e53617fac36a91d487a60fa082e64002388111746d48f8b259d57456353a35b3",
+      "size": [
+        5760,
+        2444
+      ],
+      "background": 255,
+      "foreground": 255
+    },
+    {
+      "file": "RGB-6336-tRNS-multipart.png",
+      "sha256": "94c92ac437c951172ecfaae91977e3aefcea77fc3e3d85fed704ea32528d3e2c",
+      "size": [
+        5760,
+        2444
+      ],
+      "background": 0,
+      "foreground": 255
+    },
+    {
+      "file": "L-6336-tRNS-input.png",
+      "sha256": "74f788571fb60a7fddd8d57d2f6d608901e4066f49d2b06781b1b54d9dc408cd",
+      "size": [
+        6336,
+        2688
+      ],
+      "background": 0,
+      "foreground": 255
+    },
+    {
+      "file": "L-6336-tRNS-multipart.jpg",
+      "sha256": "0fd9860486d8c284e12c5ca7499e3673262552cf036aaa651e24b83248ad748d",
+      "size": [
+        5760,
+        2444
+      ],
+      "background": 255,
+      "foreground": 255
+    },
+    {
+      "file": "L-6336-tRNS-multipart.png",
+      "sha256": "180f455cf5204ed10f990ae9aee7e62d513172b60c40768da161fca521c04373",
+      "size": [
+        5760,
+        2444
+      ],
+      "background": 0,
+      "foreground": 255
+    }
+  ],
+  "runs": [
+    {
+      "commit": "f98b753f269fc21b8d99bbfe1bf5249ae397ec57",
+      "sourceBlobs": {
+        "packages/core/src/opendirector/media/image_normalize.py": "5ec1868820a8fdb3c5aafa702b2c6a6d15ea457a",
+        "packages/core/src/opendirector/integrations/reference_inputs.py": "ca30178cfa5a50be18c7f958a0ba3f9da775a873",
+        "packages/core/src/opendirector/integrations/providers.py": "965cdeb978b407ce0439cd3fbf99b94169c49ca7",
+        "tests/python/canvas/test_reference_image_normalize.py": "39478b59e2ba74d7fe97a6fa098832917ff0cfc0"
+      },
+      "capturedUtc": "2026-12-30T11:32:54.358611+00:00",
+      "python": "3.12.12",
+      "pillow": "13.0.0",
+      "scriptSha256": "3c4de59113743d07e877881558961bdb329cbccabfbda40562080910158cb324",
+      "scope": "Synthetic PNG files, real provider multipart encoding, httpx.MockTransport, no model inference",
+      "cases": [
+        {
+          "name": "RGB-6336-tRNS",
+          "model": "MiniMax-H3-Ref2VA-BF16-Turbo8",
+          "field": "input_references",
+          "filename": "image_1.jpeg",
+          "mime": "image/jpeg",
+          "source": {
+            "file": "RGB-6336-tRNS-input.png",
+            "format": "PNG",
+            "mode": "RGB",
+            "size": [
+              6336,
+              2688
+            ],
+            "bytes": 3732351,
+            "sha256": "fd68c122d90f446bf4715c295fdebcafcb2b42bdbcf11e5791995c1bae8dfbf9",
+            "transparencyKey": [
+              0,
+              255,
+              0
+            ],
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "RGB-6336-tRNS-multipart.jpg",
+            "format": "JPEG",
+            "mode": "RGB",
+            "size": [
+              5760,
+              2444
+            ],
+            "bytes": 700885,
+            "sha256": "e53617fac36a91d487a60fa082e64002388111746d48f8b259d57456353a35b3",
+            "transparencyKey": null,
+            "alphaRange": [
+              255,
+              255
+            ],
+            "backgroundAlpha": 255,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "verbatim": false
+        },
+        {
+          "name": "RGB-6336-tRNS",
+          "model": "MiniMax-H3-Ref2VA-BF16-Turbo8",
+          "field": "guide_files",
+          "filename": "参考图.png",
+          "mime": "image/jpeg",
+          "source": {
+            "file": "RGB-6336-tRNS-input.png",
+            "format": "PNG",
+            "mode": "RGB",
+            "size": [
+              6336,
+              2688
+            ],
+            "bytes": 3732351,
+            "sha256": "fd68c122d90f446bf4715c295fdebcafcb2b42bdbcf11e5791995c1bae8dfbf9",
+            "transparencyKey": [
+              0,
+              255,
+              0
+            ],
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "RGB-6336-tRNS-multipart.jpg",
+            "format": "JPEG",
+            "mode": "RGB",
+            "size": [
+              5760,
+              2444
+            ],
+            "bytes": 700885,
+            "sha256": "e53617fac36a91d487a60fa082e64002388111746d48f8b259d57456353a35b3",
+            "transparencyKey": null,
+            "alphaRange": [
+              255,
+              255
+            ],
+            "backgroundAlpha": 255,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "verbatim": false
+        },
+        {
+          "name": "RGB-6336-tRNS",
+          "model": "FastH3-Omni",
+          "field": "input_references",
+          "filename": "参考图.png",
+          "mime": "image/jpeg",
+          "source": {
+            "file": "RGB-6336-tRNS-input.png",
+            "format": "PNG",
+            "mode": "RGB",
+            "size": [
+              6336,
+              2688
+            ],
+            "bytes": 3732351,
+            "sha256": "fd68c122d90f446bf4715c295fdebcafcb2b42bdbcf11e5791995c1bae8dfbf9",
+            "transparencyKey": [
+              0,
+              255,
+              0
+            ],
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "RGB-6336-tRNS-multipart.jpg",
+            "format": "JPEG",
+            "mode": "RGB",
+            "size": [
+              5760,
+              2444
+            ],
+            "bytes": 700885,
+            "sha256": "e53617fac36a91d487a60fa082e64002388111746d48f8b259d57456353a35b3",
+            "transparencyKey": null,
+            "alphaRange": [
+              255,
+              255
+            ],
+            "backgroundAlpha": 255,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "verbatim": false
+        },
+        {
+          "name": "RGB-6336-tRNS",
+          "model": "FastH3-Omni",
+          "field": "guide_files",
+          "filename": "参考图.png",
+          "mime": "image/jpeg",
+          "source": {
+            "file": "RGB-6336-tRNS-input.png",
+            "format": "PNG",
+            "mode": "RGB",
+            "size": [
+              6336,
+              2688
+            ],
+            "bytes": 3732351,
+            "sha256": "fd68c122d90f446bf4715c295fdebcafcb2b42bdbcf11e5791995c1bae8dfbf9",
+            "transparencyKey": [
+              0,
+              255,
+              0
+            ],
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "RGB-6336-tRNS-multipart.jpg",
+            "format": "JPEG",
+            "mode": "RGB",
+            "size": [
+              5760,
+              2444
+            ],
+            "bytes": 700885,
+            "sha256": "e53617fac36a91d487a60fa082e64002388111746d48f8b259d57456353a35b3",
+            "transparencyKey": null,
+            "alphaRange": [
+              255,
+              255
+            ],
+            "backgroundAlpha": 255,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "verbatim": false
+        },
+        {
+          "name": "L-6336-tRNS",
+          "model": "MiniMax-H3-Ref2VA-BF16-Turbo8",
+          "field": "input_references",
+          "filename": "image_1.jpeg",
+          "mime": "image/jpeg",
+          "source": {
+            "file": "L-6336-tRNS-input.png",
+            "format": "PNG",
+            "mode": "L",
+            "size": [
+              6336,
+              2688
+            ],
+            "bytes": 1247154,
+            "sha256": "74f788571fb60a7fddd8d57d2f6d608901e4066f49d2b06781b1b54d9dc408cd",
+            "transparencyKey": 0,
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "L-6336-tRNS-multipart.jpg",
+            "format": "JPEG",
+            "mode": "RGB",
+            "size": [
+              5760,
+              2444
+            ],
+            "bytes": 651472,
+            "sha256": "0fd9860486d8c284e12c5ca7499e3673262552cf036aaa651e24b83248ad748d",
+            "transparencyKey": null,
+            "alphaRange": [
+              255,
+              255
+            ],
+            "backgroundAlpha": 255,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "verbatim": false
+        },
+        {
+          "name": "L-6336-tRNS",
+          "model": "MiniMax-H3-Ref2VA-BF16-Turbo8",
+          "field": "guide_files",
+          "filename": "参考图.png",
+          "mime": "image/jpeg",
+          "source": {
+            "file": "L-6336-tRNS-input.png",
+            "format": "PNG",
+            "mode": "L",
+            "size": [
+              6336,
+              2688
+            ],
+            "bytes": 1247154,
+            "sha256": "74f788571fb60a7fddd8d57d2f6d608901e4066f49d2b06781b1b54d9dc408cd",
+            "transparencyKey": 0,
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "L-6336-tRNS-multipart.jpg",
+            "format": "JPEG",
+            "mode": "RGB",
+            "size": [
+              5760,
+              2444
+            ],
+            "bytes": 651472,
+            "sha256": "0fd9860486d8c284e12c5ca7499e3673262552cf036aaa651e24b83248ad748d",
+            "transparencyKey": null,
+            "alphaRange": [
+              255,
+              255
+            ],
+            "backgroundAlpha": 255,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "verbatim": false
+        },
+        {
+          "name": "L-6336-tRNS",
+          "model": "FastH3-Omni",
+          "field": "input_references",
+          "filename": "参考图.png",
+          "mime": "image/jpeg",
+          "source": {
+            "file": "L-6336-tRNS-input.png",
+            "format": "PNG",
+            "mode": "L",
+            "size": [
+              6336,
+              2688
+            ],
+            "bytes": 1247154,
+            "sha256": "74f788571fb60a7fddd8d57d2f6d608901e4066f49d2b06781b1b54d9dc408cd",
+            "transparencyKey": 0,
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "L-6336-tRNS-multipart.jpg",
+            "format": "JPEG",
+            "mode": "RGB",
+            "size": [
+              5760,
+              2444
+            ],
+            "bytes": 651472,
+            "sha256": "0fd9860486d8c284e12c5ca7499e3673262552cf036aaa651e24b83248ad748d",
+            "transparencyKey": null,
+            "alphaRange": [
+              255,
+              255
+            ],
+            "backgroundAlpha": 255,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "verbatim": false
+        },
+        {
+          "name": "L-6336-tRNS",
+          "model": "FastH3-Omni",
+          "field": "guide_files",
+          "filename": "参考图.png",
+          "mime": "image/jpeg",
+          "source": {
+            "file": "L-6336-tRNS-input.png",
+            "format": "PNG",
+            "mode": "L",
+            "size": [
+              6336,
+              2688
+            ],
+            "bytes": 1247154,
+            "sha256": "74f788571fb60a7fddd8d57d2f6d608901e4066f49d2b06781b1b54d9dc408cd",
+            "transparencyKey": 0,
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "L-6336-tRNS-multipart.jpg",
+            "format": "JPEG",
+            "mode": "RGB",
+            "size": [
+              5760,
+              2444
+            ],
+            "bytes": 651472,
+            "sha256": "0fd9860486d8c284e12c5ca7499e3673262552cf036aaa651e24b83248ad748d",
+            "transparencyKey": null,
+            "alphaRange": [
+              255,
+              255
+            ],
+            "backgroundAlpha": 255,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "verbatim": false
+        },
+        {
+          "name": "RGB-6336-opaque",
+          "model": "MiniMax-H3-Ref2VA-BF16-Turbo8",
+          "field": "input_references",
+          "filename": "image_1.jpeg",
+          "mime": "image/jpeg",
+          "source": {
+            "file": "RGB-6336-opaque-input.png",
+            "format": "PNG",
+            "mode": "RGB",
+            "size": [
+              6336,
+              2688
+            ],
+            "bytes": 3732333,
+            "sha256": "509cf0f8e7e59a601b15c5a0579ea6dd0db0d0152772a8fa92f57594e9e4aac1",
+            "transparencyKey": null,
+            "alphaRange": [
+              255,
+              255
+            ],
+            "backgroundAlpha": 255,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "RGB-6336-opaque-multipart.jpg",
+            "format": "JPEG",
+            "mode": "RGB",
+            "size": [
+              5760,
+              2444
+            ],
+            "bytes": 700885,
+            "sha256": "e53617fac36a91d487a60fa082e64002388111746d48f8b259d57456353a35b3",
+            "transparencyKey": null,
+            "alphaRange": [
+              255,
+              255
+            ],
+            "backgroundAlpha": 255,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "verbatim": false
+        },
+        {
+          "name": "RGB-6336-opaque",
+          "model": "MiniMax-H3-Ref2VA-BF16-Turbo8",
+          "field": "guide_files",
+          "filename": "参考图.png",
+          "mime": "image/jpeg",
+          "source": {
+            "file": "RGB-6336-opaque-input.png",
+            "format": "PNG",
+            "mode": "RGB",
+            "size": [
+              6336,
+              2688
+            ],
+            "bytes": 3732333,
+            "sha256": "509cf0f8e7e59a601b15c5a0579ea6dd0db0d0152772a8fa92f57594e9e4aac1",
+            "transparencyKey": null,
+            "alphaRange": [
+              255,
+              255
+            ],
+            "backgroundAlpha": 255,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "RGB-6336-opaque-multipart.jpg",
+            "format": "JPEG",
+            "mode": "RGB",
+            "size": [
+              5760,
+              2444
+            ],
+            "bytes": 700885,
+            "sha256": "e53617fac36a91d487a60fa082e64002388111746d48f8b259d57456353a35b3",
+            "transparencyKey": null,
+            "alphaRange": [
+              255,
+              255
+            ],
+            "backgroundAlpha": 255,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "verbatim": false
+        },
+        {
+          "name": "RGB-6336-opaque",
+          "model": "FastH3-Omni",
+          "field": "input_references",
+          "filename": "参考图.png",
+          "mime": "image/jpeg",
+          "source": {
+            "file": "RGB-6336-opaque-input.png",
+            "format": "PNG",
+            "mode": "RGB",
+            "size": [
+              6336,
+              2688
+            ],
+            "bytes": 3732333,
+            "sha256": "509cf0f8e7e59a601b15c5a0579ea6dd0db0d0152772a8fa92f57594e9e4aac1",
+            "transparencyKey": null,
+            "alphaRange": [
+              255,
+              255
+            ],
+            "backgroundAlpha": 255,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "RGB-6336-opaque-multipart.jpg",
+            "format": "JPEG",
+            "mode": "RGB",
+            "size": [
+              5760,
+              2444
+            ],
+            "bytes": 700885,
+            "sha256": "e53617fac36a91d487a60fa082e64002388111746d48f8b259d57456353a35b3",
+            "transparencyKey": null,
+            "alphaRange": [
+              255,
+              255
+            ],
+            "backgroundAlpha": 255,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "verbatim": false
+        },
+        {
+          "name": "RGB-6336-opaque",
+          "model": "FastH3-Omni",
+          "field": "guide_files",
+          "filename": "参考图.png",
+          "mime": "image/jpeg",
+          "source": {
+            "file": "RGB-6336-opaque-input.png",
+            "format": "PNG",
+            "mode": "RGB",
+            "size": [
+              6336,
+              2688
+            ],
+            "bytes": 3732333,
+            "sha256": "509cf0f8e7e59a601b15c5a0579ea6dd0db0d0152772a8fa92f57594e9e4aac1",
+            "transparencyKey": null,
+            "alphaRange": [
+              255,
+              255
+            ],
+            "backgroundAlpha": 255,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "RGB-6336-opaque-multipart.jpg",
+            "format": "JPEG",
+            "mode": "RGB",
+            "size": [
+              5760,
+              2444
+            ],
+            "bytes": 700885,
+            "sha256": "e53617fac36a91d487a60fa082e64002388111746d48f8b259d57456353a35b3",
+            "transparencyKey": null,
+            "alphaRange": [
+              255,
+              255
+            ],
+            "backgroundAlpha": 255,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "verbatim": false
+        },
+        {
+          "name": "RGB-5760-tRNS",
+          "model": "MiniMax-H3-Ref2VA-BF16-Turbo8",
+          "field": "input_references",
+          "filename": "image_1.png",
+          "mime": "image/png",
+          "source": {
+            "file": "RGB-5760-tRNS-input.png",
+            "format": "PNG",
+            "mode": "RGB",
+            "size": [
+              5760,
+              2688
+            ],
+            "bytes": 3394029,
+            "sha256": "0bee9947e6e80f0bf7e13f774635bcdb58d08447a6e9f39f3c524fb193a9319a",
+            "transparencyKey": [
+              0,
+              255,
+              0
+            ],
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "RGB-5760-tRNS-multipart.png",
+            "format": "PNG",
+            "mode": "RGB",
+            "size": [
+              5760,
+              2688
+            ],
+            "bytes": 3394029,
+            "sha256": "0bee9947e6e80f0bf7e13f774635bcdb58d08447a6e9f39f3c524fb193a9319a",
+            "transparencyKey": [
+              0,
+              255,
+              0
+            ],
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "verbatim": true
+        },
+        {
+          "name": "RGB-5760-tRNS",
+          "model": "MiniMax-H3-Ref2VA-BF16-Turbo8",
+          "field": "guide_files",
+          "filename": "参考图.png",
+          "mime": "image/png",
+          "source": {
+            "file": "RGB-5760-tRNS-input.png",
+            "format": "PNG",
+            "mode": "RGB",
+            "size": [
+              5760,
+              2688
+            ],
+            "bytes": 3394029,
+            "sha256": "0bee9947e6e80f0bf7e13f774635bcdb58d08447a6e9f39f3c524fb193a9319a",
+            "transparencyKey": [
+              0,
+              255,
+              0
+            ],
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "RGB-5760-tRNS-multipart.png",
+            "format": "PNG",
+            "mode": "RGB",
+            "size": [
+              5760,
+              2688
+            ],
+            "bytes": 3394029,
+            "sha256": "0bee9947e6e80f0bf7e13f774635bcdb58d08447a6e9f39f3c524fb193a9319a",
+            "transparencyKey": [
+              0,
+              255,
+              0
+            ],
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "verbatim": true
+        },
+        {
+          "name": "RGB-5760-tRNS",
+          "model": "FastH3-Omni",
+          "field": "input_references",
+          "filename": "参考图.png",
+          "mime": "image/png",
+          "source": {
+            "file": "RGB-5760-tRNS-input.png",
+            "format": "PNG",
+            "mode": "RGB",
+            "size": [
+              5760,
+              2688
+            ],
+            "bytes": 3394029,
+            "sha256": "0bee9947e6e80f0bf7e13f774635bcdb58d08447a6e9f39f3c524fb193a9319a",
+            "transparencyKey": [
+              0,
+              255,
+              0
+            ],
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "RGB-5760-tRNS-multipart.png",
+            "format": "PNG",
+            "mode": "RGB",
+            "size": [
+              5760,
+              2688
+            ],
+            "bytes": 3394029,
+            "sha256": "0bee9947e6e80f0bf7e13f774635bcdb58d08447a6e9f39f3c524fb193a9319a",
+            "transparencyKey": [
+              0,
+              255,
+              0
+            ],
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "verbatim": true
+        },
+        {
+          "name": "RGB-5760-tRNS",
+          "model": "FastH3-Omni",
+          "field": "guide_files",
+          "filename": "参考图.png",
+          "mime": "image/png",
+          "source": {
+            "file": "RGB-5760-tRNS-input.png",
+            "format": "PNG",
+            "mode": "RGB",
+            "size": [
+              5760,
+              2688
+            ],
+            "bytes": 3394029,
+            "sha256": "0bee9947e6e80f0bf7e13f774635bcdb58d08447a6e9f39f3c524fb193a9319a",
+            "transparencyKey": [
+              0,
+              255,
+              0
+            ],
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "RGB-5760-tRNS-multipart.png",
+            "format": "PNG",
+            "mode": "RGB",
+            "size": [
+              5760,
+              2688
+            ],
+            "bytes": 3394029,
+            "sha256": "0bee9947e6e80f0bf7e13f774635bcdb58d08447a6e9f39f3c524fb193a9319a",
+            "transparencyKey": [
+              0,
+              255,
+              0
+            ],
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "verbatim": true
+        }
+      ]
+    },
+    {
+      "commit": "3c5a2fe3d07a664940337a0e5ae23b08a0e0140a",
+      "sourceBlobs": {
+        "packages/core/src/opendirector/media/image_normalize.py": "7297ce2b87cf357a238c2e97f36ee854e9a22472",
+        "packages/core/src/opendirector/integrations/reference_inputs.py": "ca30178cfa5a50be18c7f958a0ba3f9da775a873",
+        "packages/core/src/opendirector/integrations/providers.py": "965cdeb978b407ce0439cd3fbf99b94169c49ca7",
+        "tests/python/canvas/test_reference_image_normalize.py": "3868148677b8f06881eec5cf62f9e33a69f16032"
+      },
+      "capturedUtc": "2026-12-30T11:32:54.529981+00:00",
+      "python": "3.12.12",
+      "pillow": "13.0.0",
+      "scriptSha256": "3c4de59113743d07e877881558961bdb329cbccabfbda40562080910158cb324",
+      "scope": "Synthetic PNG files, real provider multipart encoding, httpx.MockTransport, no model inference",
+      "cases": [
+        {
+          "name": "RGB-6336-tRNS",
+          "model": "MiniMax-H3-Ref2VA-BF16-Turbo8",
+          "field": "input_references",
+          "filename": "image_1.png",
+          "mime": "image/png",
+          "source": {
+            "file": "RGB-6336-tRNS-input.png",
+            "format": "PNG",
+            "mode": "RGB",
+            "size": [
+              6336,
+              2688
+            ],
+            "bytes": 3732351,
+            "sha256": "fd68c122d90f446bf4715c295fdebcafcb2b42bdbcf11e5791995c1bae8dfbf9",
+            "transparencyKey": [
+              0,
+              255,
+              0
+            ],
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "RGB-6336-tRNS-multipart.png",
+            "format": "PNG",
+            "mode": "RGBA",
+            "size": [
+              5760,
+              2444
+            ],
+            "bytes": 3509265,
+            "sha256": "94c92ac437c951172ecfaae91977e3aefcea77fc3e3d85fed704ea32528d3e2c",
+            "transparencyKey": null,
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 24252
+          },
+          "verbatim": false
+        },
+        {
+          "name": "RGB-6336-tRNS",
+          "model": "MiniMax-H3-Ref2VA-BF16-Turbo8",
+          "field": "guide_files",
+          "filename": "参考图.png",
+          "mime": "image/png",
+          "source": {
+            "file": "RGB-6336-tRNS-input.png",
+            "format": "PNG",
+            "mode": "RGB",
+            "size": [
+              6336,
+              2688
+            ],
+            "bytes": 3732351,
+            "sha256": "fd68c122d90f446bf4715c295fdebcafcb2b42bdbcf11e5791995c1bae8dfbf9",
+            "transparencyKey": [
+              0,
+              255,
+              0
+            ],
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "RGB-6336-tRNS-multipart.png",
+            "format": "PNG",
+            "mode": "RGBA",
+            "size": [
+              5760,
+              2444
+            ],
+            "bytes": 3509265,
+            "sha256": "94c92ac437c951172ecfaae91977e3aefcea77fc3e3d85fed704ea32528d3e2c",
+            "transparencyKey": null,
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 24252
+          },
+          "verbatim": false
+        },
+        {
+          "name": "RGB-6336-tRNS",
+          "model": "FastH3-Omni",
+          "field": "input_references",
+          "filename": "参考图.png",
+          "mime": "image/png",
+          "source": {
+            "file": "RGB-6336-tRNS-input.png",
+            "format": "PNG",
+            "mode": "RGB",
+            "size": [
+              6336,
+              2688
+            ],
+            "bytes": 3732351,
+            "sha256": "fd68c122d90f446bf4715c295fdebcafcb2b42bdbcf11e5791995c1bae8dfbf9",
+            "transparencyKey": [
+              0,
+              255,
+              0
+            ],
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "RGB-6336-tRNS-multipart.png",
+            "format": "PNG",
+            "mode": "RGBA",
+            "size": [
+              5760,
+              2444
+            ],
+            "bytes": 3509265,
+            "sha256": "94c92ac437c951172ecfaae91977e3aefcea77fc3e3d85fed704ea32528d3e2c",
+            "transparencyKey": null,
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 24252
+          },
+          "verbatim": false
+        },
+        {
+          "name": "RGB-6336-tRNS",
+          "model": "FastH3-Omni",
+          "field": "guide_files",
+          "filename": "参考图.png",
+          "mime": "image/png",
+          "source": {
+            "file": "RGB-6336-tRNS-input.png",
+            "format": "PNG",
+            "mode": "RGB",
+            "size": [
+              6336,
+              2688
+            ],
+            "bytes": 3732351,
+            "sha256": "fd68c122d90f446bf4715c295fdebcafcb2b42bdbcf11e5791995c1bae8dfbf9",
+            "transparencyKey": [
+              0,
+              255,
+              0
+            ],
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "RGB-6336-tRNS-multipart.png",
+            "format": "PNG",
+            "mode": "RGBA",
+            "size": [
+              5760,
+              2444
+            ],
+            "bytes": 3509265,
+            "sha256": "94c92ac437c951172ecfaae91977e3aefcea77fc3e3d85fed704ea32528d3e2c",
+            "transparencyKey": null,
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 24252
+          },
+          "verbatim": false
+        },
+        {
+          "name": "L-6336-tRNS",
+          "model": "MiniMax-H3-Ref2VA-BF16-Turbo8",
+          "field": "input_references",
+          "filename": "image_1.png",
+          "mime": "image/png",
+          "source": {
+            "file": "L-6336-tRNS-input.png",
+            "format": "PNG",
+            "mode": "L",
+            "size": [
+              6336,
+              2688
+            ],
+            "bytes": 1247154,
+            "sha256": "74f788571fb60a7fddd8d57d2f6d608901e4066f49d2b06781b1b54d9dc408cd",
+            "transparencyKey": 0,
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "L-6336-tRNS-multipart.png",
+            "format": "PNG",
+            "mode": "LA",
+            "size": [
+              5760,
+              2444
+            ],
+            "bytes": 1397119,
+            "sha256": "180f455cf5204ed10f990ae9aee7e62d513172b60c40768da161fca521c04373",
+            "transparencyKey": null,
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 68973
+          },
+          "verbatim": false
+        },
+        {
+          "name": "L-6336-tRNS",
+          "model": "MiniMax-H3-Ref2VA-BF16-Turbo8",
+          "field": "guide_files",
+          "filename": "参考图.png",
+          "mime": "image/png",
+          "source": {
+            "file": "L-6336-tRNS-input.png",
+            "format": "PNG",
+            "mode": "L",
+            "size": [
+              6336,
+              2688
+            ],
+            "bytes": 1247154,
+            "sha256": "74f788571fb60a7fddd8d57d2f6d608901e4066f49d2b06781b1b54d9dc408cd",
+            "transparencyKey": 0,
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "L-6336-tRNS-multipart.png",
+            "format": "PNG",
+            "mode": "LA",
+            "size": [
+              5760,
+              2444
+            ],
+            "bytes": 1397119,
+            "sha256": "180f455cf5204ed10f990ae9aee7e62d513172b60c40768da161fca521c04373",
+            "transparencyKey": null,
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 68973
+          },
+          "verbatim": false
+        },
+        {
+          "name": "L-6336-tRNS",
+          "model": "FastH3-Omni",
+          "field": "input_references",
+          "filename": "参考图.png",
+          "mime": "image/png",
+          "source": {
+            "file": "L-6336-tRNS-input.png",
+            "format": "PNG",
+            "mode": "L",
+            "size": [
+              6336,
+              2688
+            ],
+            "bytes": 1247154,
+            "sha256": "74f788571fb60a7fddd8d57d2f6d608901e4066f49d2b06781b1b54d9dc408cd",
+            "transparencyKey": 0,
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "L-6336-tRNS-multipart.png",
+            "format": "PNG",
+            "mode": "LA",
+            "size": [
+              5760,
+              2444
+            ],
+            "bytes": 1397119,
+            "sha256": "180f455cf5204ed10f990ae9aee7e62d513172b60c40768da161fca521c04373",
+            "transparencyKey": null,
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 68973
+          },
+          "verbatim": false
+        },
+        {
+          "name": "L-6336-tRNS",
+          "model": "FastH3-Omni",
+          "field": "guide_files",
+          "filename": "参考图.png",
+          "mime": "image/png",
+          "source": {
+            "file": "L-6336-tRNS-input.png",
+            "format": "PNG",
+            "mode": "L",
+            "size": [
+              6336,
+              2688
+            ],
+            "bytes": 1247154,
+            "sha256": "74f788571fb60a7fddd8d57d2f6d608901e4066f49d2b06781b1b54d9dc408cd",
+            "transparencyKey": 0,
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "L-6336-tRNS-multipart.png",
+            "format": "PNG",
+            "mode": "LA",
+            "size": [
+              5760,
+              2444
+            ],
+            "bytes": 1397119,
+            "sha256": "180f455cf5204ed10f990ae9aee7e62d513172b60c40768da161fca521c04373",
+            "transparencyKey": null,
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 68973
+          },
+          "verbatim": false
+        },
+        {
+          "name": "RGB-6336-opaque",
+          "model": "MiniMax-H3-Ref2VA-BF16-Turbo8",
+          "field": "input_references",
+          "filename": "image_1.jpeg",
+          "mime": "image/jpeg",
+          "source": {
+            "file": "RGB-6336-opaque-input.png",
+            "format": "PNG",
+            "mode": "RGB",
+            "size": [
+              6336,
+              2688
+            ],
+            "bytes": 3732333,
+            "sha256": "509cf0f8e7e59a601b15c5a0579ea6dd0db0d0152772a8fa92f57594e9e4aac1",
+            "transparencyKey": null,
+            "alphaRange": [
+              255,
+              255
+            ],
+            "backgroundAlpha": 255,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "RGB-6336-opaque-multipart.jpg",
+            "format": "JPEG",
+            "mode": "RGB",
+            "size": [
+              5760,
+              2444
+            ],
+            "bytes": 700885,
+            "sha256": "e53617fac36a91d487a60fa082e64002388111746d48f8b259d57456353a35b3",
+            "transparencyKey": null,
+            "alphaRange": [
+              255,
+              255
+            ],
+            "backgroundAlpha": 255,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "verbatim": false
+        },
+        {
+          "name": "RGB-6336-opaque",
+          "model": "MiniMax-H3-Ref2VA-BF16-Turbo8",
+          "field": "guide_files",
+          "filename": "参考图.png",
+          "mime": "image/jpeg",
+          "source": {
+            "file": "RGB-6336-opaque-input.png",
+            "format": "PNG",
+            "mode": "RGB",
+            "size": [
+              6336,
+              2688
+            ],
+            "bytes": 3732333,
+            "sha256": "509cf0f8e7e59a601b15c5a0579ea6dd0db0d0152772a8fa92f57594e9e4aac1",
+            "transparencyKey": null,
+            "alphaRange": [
+              255,
+              255
+            ],
+            "backgroundAlpha": 255,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "RGB-6336-opaque-multipart.jpg",
+            "format": "JPEG",
+            "mode": "RGB",
+            "size": [
+              5760,
+              2444
+            ],
+            "bytes": 700885,
+            "sha256": "e53617fac36a91d487a60fa082e64002388111746d48f8b259d57456353a35b3",
+            "transparencyKey": null,
+            "alphaRange": [
+              255,
+              255
+            ],
+            "backgroundAlpha": 255,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "verbatim": false
+        },
+        {
+          "name": "RGB-6336-opaque",
+          "model": "FastH3-Omni",
+          "field": "input_references",
+          "filename": "参考图.png",
+          "mime": "image/jpeg",
+          "source": {
+            "file": "RGB-6336-opaque-input.png",
+            "format": "PNG",
+            "mode": "RGB",
+            "size": [
+              6336,
+              2688
+            ],
+            "bytes": 3732333,
+            "sha256": "509cf0f8e7e59a601b15c5a0579ea6dd0db0d0152772a8fa92f57594e9e4aac1",
+            "transparencyKey": null,
+            "alphaRange": [
+              255,
+              255
+            ],
+            "backgroundAlpha": 255,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "RGB-6336-opaque-multipart.jpg",
+            "format": "JPEG",
+            "mode": "RGB",
+            "size": [
+              5760,
+              2444
+            ],
+            "bytes": 700885,
+            "sha256": "e53617fac36a91d487a60fa082e64002388111746d48f8b259d57456353a35b3",
+            "transparencyKey": null,
+            "alphaRange": [
+              255,
+              255
+            ],
+            "backgroundAlpha": 255,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "verbatim": false
+        },
+        {
+          "name": "RGB-6336-opaque",
+          "model": "FastH3-Omni",
+          "field": "guide_files",
+          "filename": "参考图.png",
+          "mime": "image/jpeg",
+          "source": {
+            "file": "RGB-6336-opaque-input.png",
+            "format": "PNG",
+            "mode": "RGB",
+            "size": [
+              6336,
+              2688
+            ],
+            "bytes": 3732333,
+            "sha256": "509cf0f8e7e59a601b15c5a0579ea6dd0db0d0152772a8fa92f57594e9e4aac1",
+            "transparencyKey": null,
+            "alphaRange": [
+              255,
+              255
+            ],
+            "backgroundAlpha": 255,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "RGB-6336-opaque-multipart.jpg",
+            "format": "JPEG",
+            "mode": "RGB",
+            "size": [
+              5760,
+              2444
+            ],
+            "bytes": 700885,
+            "sha256": "e53617fac36a91d487a60fa082e64002388111746d48f8b259d57456353a35b3",
+            "transparencyKey": null,
+            "alphaRange": [
+              255,
+              255
+            ],
+            "backgroundAlpha": 255,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "verbatim": false
+        },
+        {
+          "name": "RGB-5760-tRNS",
+          "model": "MiniMax-H3-Ref2VA-BF16-Turbo8",
+          "field": "input_references",
+          "filename": "image_1.png",
+          "mime": "image/png",
+          "source": {
+            "file": "RGB-5760-tRNS-input.png",
+            "format": "PNG",
+            "mode": "RGB",
+            "size": [
+              5760,
+              2688
+            ],
+            "bytes": 3394029,
+            "sha256": "0bee9947e6e80f0bf7e13f774635bcdb58d08447a6e9f39f3c524fb193a9319a",
+            "transparencyKey": [
+              0,
+              255,
+              0
+            ],
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "RGB-5760-tRNS-multipart.png",
+            "format": "PNG",
+            "mode": "RGB",
+            "size": [
+              5760,
+              2688
+            ],
+            "bytes": 3394029,
+            "sha256": "0bee9947e6e80f0bf7e13f774635bcdb58d08447a6e9f39f3c524fb193a9319a",
+            "transparencyKey": [
+              0,
+              255,
+              0
+            ],
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "verbatim": true
+        },
+        {
+          "name": "RGB-5760-tRNS",
+          "model": "MiniMax-H3-Ref2VA-BF16-Turbo8",
+          "field": "guide_files",
+          "filename": "参考图.png",
+          "mime": "image/png",
+          "source": {
+            "file": "RGB-5760-tRNS-input.png",
+            "format": "PNG",
+            "mode": "RGB",
+            "size": [
+              5760,
+              2688
+            ],
+            "bytes": 3394029,
+            "sha256": "0bee9947e6e80f0bf7e13f774635bcdb58d08447a6e9f39f3c524fb193a9319a",
+            "transparencyKey": [
+              0,
+              255,
+              0
+            ],
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "RGB-5760-tRNS-multipart.png",
+            "format": "PNG",
+            "mode": "RGB",
+            "size": [
+              5760,
+              2688
+            ],
+            "bytes": 3394029,
+            "sha256": "0bee9947e6e80f0bf7e13f774635bcdb58d08447a6e9f39f3c524fb193a9319a",
+            "transparencyKey": [
+              0,
+              255,
+              0
+            ],
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "verbatim": true
+        },
+        {
+          "name": "RGB-5760-tRNS",
+          "model": "FastH3-Omni",
+          "field": "input_references",
+          "filename": "参考图.png",
+          "mime": "image/png",
+          "source": {
+            "file": "RGB-5760-tRNS-input.png",
+            "format": "PNG",
+            "mode": "RGB",
+            "size": [
+              5760,
+              2688
+            ],
+            "bytes": 3394029,
+            "sha256": "0bee9947e6e80f0bf7e13f774635bcdb58d08447a6e9f39f3c524fb193a9319a",
+            "transparencyKey": [
+              0,
+              255,
+              0
+            ],
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "RGB-5760-tRNS-multipart.png",
+            "format": "PNG",
+            "mode": "RGB",
+            "size": [
+              5760,
+              2688
+            ],
+            "bytes": 3394029,
+            "sha256": "0bee9947e6e80f0bf7e13f774635bcdb58d08447a6e9f39f3c524fb193a9319a",
+            "transparencyKey": [
+              0,
+              255,
+              0
+            ],
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "verbatim": true
+        },
+        {
+          "name": "RGB-5760-tRNS",
+          "model": "FastH3-Omni",
+          "field": "guide_files",
+          "filename": "参考图.png",
+          "mime": "image/png",
+          "source": {
+            "file": "RGB-5760-tRNS-input.png",
+            "format": "PNG",
+            "mode": "RGB",
+            "size": [
+              5760,
+              2688
+            ],
+            "bytes": 3394029,
+            "sha256": "0bee9947e6e80f0bf7e13f774635bcdb58d08447a6e9f39f3c524fb193a9319a",
+            "transparencyKey": [
+              0,
+              255,
+              0
+            ],
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "RGB-5760-tRNS-multipart.png",
+            "format": "PNG",
+            "mode": "RGB",
+            "size": [
+              5760,
+              2688
+            ],
+            "bytes": 3394029,
+            "sha256": "0bee9947e6e80f0bf7e13f774635bcdb58d08447a6e9f39f3c524fb193a9319a",
+            "transparencyKey": [
+              0,
+              255,
+              0
+            ],
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "verbatim": true
+        }
+      ]
+    }
+  ]
+}
