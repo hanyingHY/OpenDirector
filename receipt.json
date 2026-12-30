@@ -1,0 +1,54 @@
+{
+  "pr": "https://github.com/ThinkFlowLab/OpenDirector/pull/1505",
+  "base": "1d37797df44419bb813c0169b73a4b45d1bc51ca",
+  "head": "d485b37968c9ae242455b63eab8b23f168d89c9d",
+  "input": {
+    "tail.webm": "8049b16535ad7c9ce8d25c5fe9ceaac9979e0fb32eee73db640ba63aa6d1cffe"
+  },
+  "runs": {
+    "before": {
+      "revision": "1d37797df44419bb813c0169b73a4b45d1bc51ca",
+      "tree": "364ab84317b1f388c95a22d1a00e8788b9e44dd4",
+      "source_blobs": {
+        "packages/core/src/opendirector/media/probe.py": "037a1b360989c2e32d819e8639172e0b6bc86cac",
+        "tests/python/assets/test_creation_assets.py": "e99472791108b8e3700123c76630a695cb677f91",
+        "tests/browser/creation_server.py": "9331e7def76143acb3e6fa97743b90cd95b9ac01",
+        "tests/browser/engine.mjs": "c3719f03a756b8e53d0a3493fc4385b74d5c9620",
+        "package-lock.json": "8413b6a7d15018f59eb325224f537aefa52c89a1"
+      },
+      "captured_utc": "2026-12-30T09:16:18.272304+00:00"
+    },
+    "after": {
+      "revision": "d485b37968c9ae242455b63eab8b23f168d89c9d",
+      "tree": "aecfb97b425b00af37a4bdacb77385e016cf43a7",
+      "source_blobs": {
+        "packages/core/src/opendirector/media/probe.py": "cda314037f957d339c12251164ede612dc57fbc0",
+        "tests/python/assets/test_creation_assets.py": "917c85685c47cb119680564a15db1e209b2ff139",
+        "tests/browser/creation_server.py": "9331e7def76143acb3e6fa97743b90cd95b9ac01",
+        "tests/browser/engine.mjs": "c3719f03a756b8e53d0a3493fc4385b74d5c9620",
+        "package-lock.json": "8413b6a7d15018f59eb325224f537aefa52c89a1"
+      },
+      "captured_utc": "2026-12-30T09:18:55.822390+00:00"
+    }
+  },
+  "results": {
+    "before": {
+      "chrome": "159.0.8154.113",
+      "saved_duration": 0.501,
+      "source_duration": "2.75",
+      "trim": "0.50 s"
+    },
+    "after": {
+      "chrome": "159.0.8154.113",
+      "saved_duration": 2.751,
+      "source_duration": "2.75",
+      "trim": "2.75 s"
+    }
+  },
+  "screenshots_sha256": {
+    "before-trim.png": "bee4ab25e99c920302c571ef68447eef2a751b6188be49424d159e0b211db27d",
+    "after-trim.png": "3d8b967b08b5c1216ad3e84ad2a2215fc14242dfe9977730d4c4085a72d91999"
+  },
+  "environment": "Windows, Chrome 159.0.8154.113, isolated project server",
+  "setup": "Synthetic VP8 and Opus WebM with missing frame durations"
+}
