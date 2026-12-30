@@ -2,10 +2,10 @@
   "browser": "159.0.8154.113",
   "commits": [
     "f98b753f269fc21b8d99bbfe1bf5249ae397ec57",
-    "3c5a2fe3d07a664940337a0e5ae23b08a0e0140a"
+    "da7c0ec3fd98d333579af7a95abf8adf35b81e27"
   ],
   "scope": "Synthetic PNG files, real provider multipart encoding, httpx.MockTransport, no model inference",
-  "previewSha256": "329518a52de2ab84263c1c49964547dd5cc175a5ee9ca47d4b4f61a4212fd926",
+  "previewSha256": "93aa238ee18f3848f0c5d175613a8682e04f66f752ea1fdf090c3756804b62eb",
   "decoded": [
     {
       "file": "RGB-6336-tRNS-input.png",
@@ -66,6 +66,36 @@
       ],
       "background": 0,
       "foreground": 255
+    },
+    {
+      "file": "I16-6336-tRNS-input.png",
+      "sha256": "af3426c88d6e3041d9f4cb26eee06053f7b52a9557e40710824bed0d3b2782a3",
+      "size": [
+        6336,
+        2688
+      ],
+      "background": 0,
+      "foreground": 255
+    },
+    {
+      "file": "I16-6336-tRNS-multipart.jpg",
+      "sha256": "85e0834f8b94ef33d3fd160fdbb7fb6b5b86802c087646585f7e16474d8dc7f2",
+      "size": [
+        5760,
+        2444
+      ],
+      "background": 255,
+      "foreground": 255
+    },
+    {
+      "file": "I16-6336-tRNS-multipart.png",
+      "sha256": "6a47c5436fa52ee89c7ff2f6f212f01f0c20dab2f404677adfa2378407a3fc86",
+      "size": [
+        5760,
+        2444
+      ],
+      "background": 0,
+      "foreground": 255
     }
   ],
   "runs": [
@@ -77,10 +107,10 @@
         "packages/core/src/opendirector/integrations/providers.py": "965cdeb978b407ce0439cd3fbf99b94169c49ca7",
         "tests/python/canvas/test_reference_image_normalize.py": "39478b59e2ba74d7fe97a6fa098832917ff0cfc0"
       },
-      "capturedUtc": "2026-12-30T11:32:54.358611+00:00",
+      "capturedUtc": "2026-12-30T12:39:22.176176+00:00",
       "python": "3.12.12",
       "pillow": "13.0.0",
-      "scriptSha256": "3c4de59113743d07e877881558961bdb329cbccabfbda40562080910158cb324",
+      "scriptSha256": "4c1e0bdd70b779ec20dcf4d3f1cd4e14b7f913e447e08795c9876221b9226bbb",
       "scope": "Synthetic PNG files, real provider multipart encoding, httpx.MockTransport, no model inference",
       "cases": [
         {
@@ -91,6 +121,18 @@
           "mime": "image/jpeg",
           "source": {
             "file": "RGB-6336-tRNS-input.png",
+            "samplePixels": [
+              [
+                21,
+                47,
+                145
+              ],
+              [
+                21,
+                47,
+                145
+              ]
+            ],
             "format": "PNG",
             "mode": "RGB",
             "size": [
@@ -114,6 +156,18 @@
           },
           "wire": {
             "file": "RGB-6336-tRNS-multipart.jpg",
+            "samplePixels": [
+              [
+                21,
+                47,
+                144
+              ],
+              [
+                21,
+                47,
+                144
+              ]
+            ],
             "format": "JPEG",
             "mode": "RGB",
             "size": [
@@ -141,6 +195,18 @@
           "mime": "image/jpeg",
           "source": {
             "file": "RGB-6336-tRNS-input.png",
+            "samplePixels": [
+              [
+                21,
+                47,
+                145
+              ],
+              [
+                21,
+                47,
+                145
+              ]
+            ],
             "format": "PNG",
             "mode": "RGB",
             "size": [
@@ -164,6 +230,18 @@
           },
           "wire": {
             "file": "RGB-6336-tRNS-multipart.jpg",
+            "samplePixels": [
+              [
+                21,
+                47,
+                144
+              ],
+              [
+                21,
+                47,
+                144
+              ]
+            ],
             "format": "JPEG",
             "mode": "RGB",
             "size": [
@@ -191,6 +269,18 @@
           "mime": "image/jpeg",
           "source": {
             "file": "RGB-6336-tRNS-input.png",
+            "samplePixels": [
+              [
+                21,
+                47,
+                145
+              ],
+              [
+                21,
+                47,
+                145
+              ]
+            ],
             "format": "PNG",
             "mode": "RGB",
             "size": [
@@ -214,6 +304,18 @@
           },
           "wire": {
             "file": "RGB-6336-tRNS-multipart.jpg",
+            "samplePixels": [
+              [
+                21,
+                47,
+                144
+              ],
+              [
+                21,
+                47,
+                144
+              ]
+            ],
             "format": "JPEG",
             "mode": "RGB",
             "size": [
@@ -241,6 +343,18 @@
           "mime": "image/jpeg",
           "source": {
             "file": "RGB-6336-tRNS-input.png",
+            "samplePixels": [
+              [
+                21,
+                47,
+                145
+              ],
+              [
+                21,
+                47,
+                145
+              ]
+            ],
             "format": "PNG",
             "mode": "RGB",
             "size": [
@@ -264,6 +378,18 @@
           },
           "wire": {
             "file": "RGB-6336-tRNS-multipart.jpg",
+            "samplePixels": [
+              [
+                21,
+                47,
+                144
+              ],
+              [
+                21,
+                47,
+                144
+              ]
+            ],
             "format": "JPEG",
             "mode": "RGB",
             "size": [
@@ -291,6 +417,10 @@
           "mime": "image/jpeg",
           "source": {
             "file": "L-6336-tRNS-input.png",
+            "samplePixels": [
+              152,
+              152
+            ],
             "format": "PNG",
             "mode": "L",
             "size": [
@@ -310,6 +440,18 @@
           },
           "wire": {
             "file": "L-6336-tRNS-multipart.jpg",
+            "samplePixels": [
+              [
+                152,
+                152,
+                152
+              ],
+              [
+                152,
+                152,
+                152
+              ]
+            ],
             "format": "JPEG",
             "mode": "RGB",
             "size": [
@@ -337,6 +479,10 @@
           "mime": "image/jpeg",
           "source": {
             "file": "L-6336-tRNS-input.png",
+            "samplePixels": [
+              152,
+              152
+            ],
             "format": "PNG",
             "mode": "L",
             "size": [
@@ -356,6 +502,18 @@
           },
           "wire": {
             "file": "L-6336-tRNS-multipart.jpg",
+            "samplePixels": [
+              [
+                152,
+                152,
+                152
+              ],
+              [
+                152,
+                152,
+                152
+              ]
+            ],
             "format": "JPEG",
             "mode": "RGB",
             "size": [
@@ -383,6 +541,10 @@
           "mime": "image/jpeg",
           "source": {
             "file": "L-6336-tRNS-input.png",
+            "samplePixels": [
+              152,
+              152
+            ],
             "format": "PNG",
             "mode": "L",
             "size": [
@@ -402,6 +564,18 @@
           },
           "wire": {
             "file": "L-6336-tRNS-multipart.jpg",
+            "samplePixels": [
+              [
+                152,
+                152,
+                152
+              ],
+              [
+                152,
+                152,
+                152
+              ]
+            ],
             "format": "JPEG",
             "mode": "RGB",
             "size": [
@@ -429,6 +603,10 @@
           "mime": "image/jpeg",
           "source": {
             "file": "L-6336-tRNS-input.png",
+            "samplePixels": [
+              152,
+              152
+            ],
             "format": "PNG",
             "mode": "L",
             "size": [
@@ -448,6 +626,18 @@
           },
           "wire": {
             "file": "L-6336-tRNS-multipart.jpg",
+            "samplePixels": [
+              [
+                152,
+                152,
+                152
+              ],
+              [
+                152,
+                152,
+                152
+              ]
+            ],
             "format": "JPEG",
             "mode": "RGB",
             "size": [
@@ -456,6 +646,254 @@
             ],
             "bytes": 651472,
             "sha256": "0fd9860486d8c284e12c5ca7499e3673262552cf036aaa651e24b83248ad748d",
+            "transparencyKey": null,
+            "alphaRange": [
+              255,
+              255
+            ],
+            "backgroundAlpha": 255,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "verbatim": false
+        },
+        {
+          "name": "I16-6336-tRNS",
+          "model": "MiniMax-H3-Ref2VA-BF16-Turbo8",
+          "field": "input_references",
+          "filename": "image_1.jpeg",
+          "mime": "image/jpeg",
+          "source": {
+            "file": "I16-6336-tRNS-input.png",
+            "samplePixels": [
+              16448,
+              32769
+            ],
+            "format": "PNG",
+            "mode": "I;16",
+            "size": [
+              6336,
+              2688
+            ],
+            "bytes": 2489716,
+            "sha256": "af3426c88d6e3041d9f4cb26eee06053f7b52a9557e40710824bed0d3b2782a3",
+            "transparencyKey": 32768,
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "I16-6336-tRNS-multipart.jpg",
+            "samplePixels": [
+              [
+                255,
+                255,
+                255
+              ],
+              [
+                255,
+                255,
+                255
+              ]
+            ],
+            "format": "JPEG",
+            "mode": "RGB",
+            "size": [
+              5760,
+              2444
+            ],
+            "bytes": 248818,
+            "sha256": "85e0834f8b94ef33d3fd160fdbb7fb6b5b86802c087646585f7e16474d8dc7f2",
+            "transparencyKey": null,
+            "alphaRange": [
+              255,
+              255
+            ],
+            "backgroundAlpha": 255,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "verbatim": false
+        },
+        {
+          "name": "I16-6336-tRNS",
+          "model": "MiniMax-H3-Ref2VA-BF16-Turbo8",
+          "field": "guide_files",
+          "filename": "参考图.png",
+          "mime": "image/jpeg",
+          "source": {
+            "file": "I16-6336-tRNS-input.png",
+            "samplePixels": [
+              16448,
+              32769
+            ],
+            "format": "PNG",
+            "mode": "I;16",
+            "size": [
+              6336,
+              2688
+            ],
+            "bytes": 2489716,
+            "sha256": "af3426c88d6e3041d9f4cb26eee06053f7b52a9557e40710824bed0d3b2782a3",
+            "transparencyKey": 32768,
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "I16-6336-tRNS-multipart.jpg",
+            "samplePixels": [
+              [
+                255,
+                255,
+                255
+              ],
+              [
+                255,
+                255,
+                255
+              ]
+            ],
+            "format": "JPEG",
+            "mode": "RGB",
+            "size": [
+              5760,
+              2444
+            ],
+            "bytes": 248818,
+            "sha256": "85e0834f8b94ef33d3fd160fdbb7fb6b5b86802c087646585f7e16474d8dc7f2",
+            "transparencyKey": null,
+            "alphaRange": [
+              255,
+              255
+            ],
+            "backgroundAlpha": 255,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "verbatim": false
+        },
+        {
+          "name": "I16-6336-tRNS",
+          "model": "FastH3-Omni",
+          "field": "input_references",
+          "filename": "参考图.png",
+          "mime": "image/jpeg",
+          "source": {
+            "file": "I16-6336-tRNS-input.png",
+            "samplePixels": [
+              16448,
+              32769
+            ],
+            "format": "PNG",
+            "mode": "I;16",
+            "size": [
+              6336,
+              2688
+            ],
+            "bytes": 2489716,
+            "sha256": "af3426c88d6e3041d9f4cb26eee06053f7b52a9557e40710824bed0d3b2782a3",
+            "transparencyKey": 32768,
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "I16-6336-tRNS-multipart.jpg",
+            "samplePixels": [
+              [
+                255,
+                255,
+                255
+              ],
+              [
+                255,
+                255,
+                255
+              ]
+            ],
+            "format": "JPEG",
+            "mode": "RGB",
+            "size": [
+              5760,
+              2444
+            ],
+            "bytes": 248818,
+            "sha256": "85e0834f8b94ef33d3fd160fdbb7fb6b5b86802c087646585f7e16474d8dc7f2",
+            "transparencyKey": null,
+            "alphaRange": [
+              255,
+              255
+            ],
+            "backgroundAlpha": 255,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "verbatim": false
+        },
+        {
+          "name": "I16-6336-tRNS",
+          "model": "FastH3-Omni",
+          "field": "guide_files",
+          "filename": "参考图.png",
+          "mime": "image/jpeg",
+          "source": {
+            "file": "I16-6336-tRNS-input.png",
+            "samplePixels": [
+              16448,
+              32769
+            ],
+            "format": "PNG",
+            "mode": "I;16",
+            "size": [
+              6336,
+              2688
+            ],
+            "bytes": 2489716,
+            "sha256": "af3426c88d6e3041d9f4cb26eee06053f7b52a9557e40710824bed0d3b2782a3",
+            "transparencyKey": 32768,
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "I16-6336-tRNS-multipart.jpg",
+            "samplePixels": [
+              [
+                255,
+                255,
+                255
+              ],
+              [
+                255,
+                255,
+                255
+              ]
+            ],
+            "format": "JPEG",
+            "mode": "RGB",
+            "size": [
+              5760,
+              2444
+            ],
+            "bytes": 248818,
+            "sha256": "85e0834f8b94ef33d3fd160fdbb7fb6b5b86802c087646585f7e16474d8dc7f2",
             "transparencyKey": null,
             "alphaRange": [
               255,
@@ -475,6 +913,18 @@
           "mime": "image/jpeg",
           "source": {
             "file": "RGB-6336-opaque-input.png",
+            "samplePixels": [
+              [
+                21,
+                47,
+                145
+              ],
+              [
+                21,
+                47,
+                145
+              ]
+            ],
             "format": "PNG",
             "mode": "RGB",
             "size": [
@@ -494,6 +944,18 @@
           },
           "wire": {
             "file": "RGB-6336-opaque-multipart.jpg",
+            "samplePixels": [
+              [
+                21,
+                47,
+                144
+              ],
+              [
+                21,
+                47,
+                144
+              ]
+            ],
             "format": "JPEG",
             "mode": "RGB",
             "size": [
@@ -521,6 +983,18 @@
           "mime": "image/jpeg",
           "source": {
             "file": "RGB-6336-opaque-input.png",
+            "samplePixels": [
+              [
+                21,
+                47,
+                145
+              ],
+              [
+                21,
+                47,
+                145
+              ]
+            ],
             "format": "PNG",
             "mode": "RGB",
             "size": [
@@ -540,6 +1014,18 @@
           },
           "wire": {
             "file": "RGB-6336-opaque-multipart.jpg",
+            "samplePixels": [
+              [
+                21,
+                47,
+                144
+              ],
+              [
+                21,
+                47,
+                144
+              ]
+            ],
             "format": "JPEG",
             "mode": "RGB",
             "size": [
@@ -567,6 +1053,18 @@
           "mime": "image/jpeg",
           "source": {
             "file": "RGB-6336-opaque-input.png",
+            "samplePixels": [
+              [
+                21,
+                47,
+                145
+              ],
+              [
+                21,
+                47,
+                145
+              ]
+            ],
             "format": "PNG",
             "mode": "RGB",
             "size": [
@@ -586,6 +1084,18 @@
           },
           "wire": {
             "file": "RGB-6336-opaque-multipart.jpg",
+            "samplePixels": [
+              [
+                21,
+                47,
+                144
+              ],
+              [
+                21,
+                47,
+                144
+              ]
+            ],
             "format": "JPEG",
             "mode": "RGB",
             "size": [
@@ -613,6 +1123,18 @@
           "mime": "image/jpeg",
           "source": {
             "file": "RGB-6336-opaque-input.png",
+            "samplePixels": [
+              [
+                21,
+                47,
+                145
+              ],
+              [
+                21,
+                47,
+                145
+              ]
+            ],
             "format": "PNG",
             "mode": "RGB",
             "size": [
@@ -632,6 +1154,18 @@
           },
           "wire": {
             "file": "RGB-6336-opaque-multipart.jpg",
+            "samplePixels": [
+              [
+                21,
+                47,
+                144
+              ],
+              [
+                21,
+                47,
+                144
+              ]
+            ],
             "format": "JPEG",
             "mode": "RGB",
             "size": [
@@ -659,6 +1193,18 @@
           "mime": "image/png",
           "source": {
             "file": "RGB-5760-tRNS-input.png",
+            "samplePixels": [
+              [
+                21,
+                47,
+                145
+              ],
+              [
+                21,
+                47,
+                145
+              ]
+            ],
             "format": "PNG",
             "mode": "RGB",
             "size": [
@@ -682,6 +1228,18 @@
           },
           "wire": {
             "file": "RGB-5760-tRNS-multipart.png",
+            "samplePixels": [
+              [
+                21,
+                47,
+                145
+              ],
+              [
+                21,
+                47,
+                145
+              ]
+            ],
             "format": "PNG",
             "mode": "RGB",
             "size": [
@@ -713,6 +1271,18 @@
           "mime": "image/png",
           "source": {
             "file": "RGB-5760-tRNS-input.png",
+            "samplePixels": [
+              [
+                21,
+                47,
+                145
+              ],
+              [
+                21,
+                47,
+                145
+              ]
+            ],
             "format": "PNG",
             "mode": "RGB",
             "size": [
@@ -736,6 +1306,18 @@
           },
           "wire": {
             "file": "RGB-5760-tRNS-multipart.png",
+            "samplePixels": [
+              [
+                21,
+                47,
+                145
+              ],
+              [
+                21,
+                47,
+                145
+              ]
+            ],
             "format": "PNG",
             "mode": "RGB",
             "size": [
@@ -767,6 +1349,18 @@
           "mime": "image/png",
           "source": {
             "file": "RGB-5760-tRNS-input.png",
+            "samplePixels": [
+              [
+                21,
+                47,
+                145
+              ],
+              [
+                21,
+                47,
+                145
+              ]
+            ],
             "format": "PNG",
             "mode": "RGB",
             "size": [
@@ -790,6 +1384,18 @@
           },
           "wire": {
             "file": "RGB-5760-tRNS-multipart.png",
+            "samplePixels": [
+              [
+                21,
+                47,
+                145
+              ],
+              [
+                21,
+                47,
+                145
+              ]
+            ],
             "format": "PNG",
             "mode": "RGB",
             "size": [
@@ -821,6 +1427,18 @@
           "mime": "image/png",
           "source": {
             "file": "RGB-5760-tRNS-input.png",
+            "samplePixels": [
+              [
+                21,
+                47,
+                145
+              ],
+              [
+                21,
+                47,
+                145
+              ]
+            ],
             "format": "PNG",
             "mode": "RGB",
             "size": [
@@ -844,6 +1462,18 @@
           },
           "wire": {
             "file": "RGB-5760-tRNS-multipart.png",
+            "samplePixels": [
+              [
+                21,
+                47,
+                145
+              ],
+              [
+                21,
+                47,
+                145
+              ]
+            ],
             "format": "PNG",
             "mode": "RGB",
             "size": [
@@ -870,17 +1500,17 @@
       ]
     },
     {
-      "commit": "3c5a2fe3d07a664940337a0e5ae23b08a0e0140a",
+      "commit": "da7c0ec3fd98d333579af7a95abf8adf35b81e27",
       "sourceBlobs": {
-        "packages/core/src/opendirector/media/image_normalize.py": "7297ce2b87cf357a238c2e97f36ee854e9a22472",
+        "packages/core/src/opendirector/media/image_normalize.py": "9e71e576278c9a0f18af3a5a769dc205553f4957",
         "packages/core/src/opendirector/integrations/reference_inputs.py": "ca30178cfa5a50be18c7f958a0ba3f9da775a873",
         "packages/core/src/opendirector/integrations/providers.py": "965cdeb978b407ce0439cd3fbf99b94169c49ca7",
-        "tests/python/canvas/test_reference_image_normalize.py": "3868148677b8f06881eec5cf62f9e33a69f16032"
+        "tests/python/canvas/test_reference_image_normalize.py": "c6e480f9bb7ee4186f1ffeef6d621b65f3bc7d94"
       },
-      "capturedUtc": "2026-12-30T11:32:54.529981+00:00",
+      "capturedUtc": "2026-12-30T12:39:21.934425+00:00",
       "python": "3.12.12",
       "pillow": "13.0.0",
-      "scriptSha256": "3c4de59113743d07e877881558961bdb329cbccabfbda40562080910158cb324",
+      "scriptSha256": "4c1e0bdd70b779ec20dcf4d3f1cd4e14b7f913e447e08795c9876221b9226bbb",
       "scope": "Synthetic PNG files, real provider multipart encoding, httpx.MockTransport, no model inference",
       "cases": [
         {
@@ -891,6 +1521,18 @@
           "mime": "image/png",
           "source": {
             "file": "RGB-6336-tRNS-input.png",
+            "samplePixels": [
+              [
+                21,
+                47,
+                145
+              ],
+              [
+                21,
+                47,
+                145
+              ]
+            ],
             "format": "PNG",
             "mode": "RGB",
             "size": [
@@ -914,6 +1556,20 @@
           },
           "wire": {
             "file": "RGB-6336-tRNS-multipart.png",
+            "samplePixels": [
+              [
+                21,
+                47,
+                145,
+                255
+              ],
+              [
+                21,
+                47,
+                145,
+                255
+              ]
+            ],
             "format": "PNG",
             "mode": "RGBA",
             "size": [
@@ -941,6 +1597,18 @@
           "mime": "image/png",
           "source": {
             "file": "RGB-6336-tRNS-input.png",
+            "samplePixels": [
+              [
+                21,
+                47,
+                145
+              ],
+              [
+                21,
+                47,
+                145
+              ]
+            ],
             "format": "PNG",
             "mode": "RGB",
             "size": [
@@ -964,6 +1632,20 @@
           },
           "wire": {
             "file": "RGB-6336-tRNS-multipart.png",
+            "samplePixels": [
+              [
+                21,
+                47,
+                145,
+                255
+              ],
+              [
+                21,
+                47,
+                145,
+                255
+              ]
+            ],
             "format": "PNG",
             "mode": "RGBA",
             "size": [
@@ -991,6 +1673,18 @@
           "mime": "image/png",
           "source": {
             "file": "RGB-6336-tRNS-input.png",
+            "samplePixels": [
+              [
+                21,
+                47,
+                145
+              ],
+              [
+                21,
+                47,
+                145
+              ]
+            ],
             "format": "PNG",
             "mode": "RGB",
             "size": [
@@ -1014,6 +1708,20 @@
           },
           "wire": {
             "file": "RGB-6336-tRNS-multipart.png",
+            "samplePixels": [
+              [
+                21,
+                47,
+                145,
+                255
+              ],
+              [
+                21,
+                47,
+                145,
+                255
+              ]
+            ],
             "format": "PNG",
             "mode": "RGBA",
             "size": [
@@ -1041,6 +1749,18 @@
           "mime": "image/png",
           "source": {
             "file": "RGB-6336-tRNS-input.png",
+            "samplePixels": [
+              [
+                21,
+                47,
+                145
+              ],
+              [
+                21,
+                47,
+                145
+              ]
+            ],
             "format": "PNG",
             "mode": "RGB",
             "size": [
@@ -1064,6 +1784,20 @@
           },
           "wire": {
             "file": "RGB-6336-tRNS-multipart.png",
+            "samplePixels": [
+              [
+                21,
+                47,
+                145,
+                255
+              ],
+              [
+                21,
+                47,
+                145,
+                255
+              ]
+            ],
             "format": "PNG",
             "mode": "RGBA",
             "size": [
@@ -1091,6 +1825,10 @@
           "mime": "image/png",
           "source": {
             "file": "L-6336-tRNS-input.png",
+            "samplePixels": [
+              152,
+              152
+            ],
             "format": "PNG",
             "mode": "L",
             "size": [
@@ -1110,6 +1848,16 @@
           },
           "wire": {
             "file": "L-6336-tRNS-multipart.png",
+            "samplePixels": [
+              [
+                152,
+                255
+              ],
+              [
+                152,
+                255
+              ]
+            ],
             "format": "PNG",
             "mode": "LA",
             "size": [
@@ -1137,6 +1885,10 @@
           "mime": "image/png",
           "source": {
             "file": "L-6336-tRNS-input.png",
+            "samplePixels": [
+              152,
+              152
+            ],
             "format": "PNG",
             "mode": "L",
             "size": [
@@ -1156,6 +1908,16 @@
           },
           "wire": {
             "file": "L-6336-tRNS-multipart.png",
+            "samplePixels": [
+              [
+                152,
+                255
+              ],
+              [
+                152,
+                255
+              ]
+            ],
             "format": "PNG",
             "mode": "LA",
             "size": [
@@ -1183,6 +1945,10 @@
           "mime": "image/png",
           "source": {
             "file": "L-6336-tRNS-input.png",
+            "samplePixels": [
+              152,
+              152
+            ],
             "format": "PNG",
             "mode": "L",
             "size": [
@@ -1202,6 +1968,16 @@
           },
           "wire": {
             "file": "L-6336-tRNS-multipart.png",
+            "samplePixels": [
+              [
+                152,
+                255
+              ],
+              [
+                152,
+                255
+              ]
+            ],
             "format": "PNG",
             "mode": "LA",
             "size": [
@@ -1229,6 +2005,10 @@
           "mime": "image/png",
           "source": {
             "file": "L-6336-tRNS-input.png",
+            "samplePixels": [
+              152,
+              152
+            ],
             "format": "PNG",
             "mode": "L",
             "size": [
@@ -1248,6 +2028,16 @@
           },
           "wire": {
             "file": "L-6336-tRNS-multipart.png",
+            "samplePixels": [
+              [
+                152,
+                255
+              ],
+              [
+                152,
+                255
+              ]
+            ],
             "format": "PNG",
             "mode": "LA",
             "size": [
@@ -1264,6 +2054,246 @@
             "backgroundAlpha": 0,
             "foregroundAlpha": 255,
             "nonBinaryAlpha": 68973
+          },
+          "verbatim": false
+        },
+        {
+          "name": "I16-6336-tRNS",
+          "model": "MiniMax-H3-Ref2VA-BF16-Turbo8",
+          "field": "input_references",
+          "filename": "image_1.png",
+          "mime": "image/png",
+          "source": {
+            "file": "I16-6336-tRNS-input.png",
+            "samplePixels": [
+              16448,
+              32769
+            ],
+            "format": "PNG",
+            "mode": "I;16",
+            "size": [
+              6336,
+              2688
+            ],
+            "bytes": 2489716,
+            "sha256": "af3426c88d6e3041d9f4cb26eee06053f7b52a9557e40710824bed0d3b2782a3",
+            "transparencyKey": 32768,
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "I16-6336-tRNS-multipart.png",
+            "samplePixels": [
+              [
+                64,
+                255
+              ],
+              [
+                128,
+                255
+              ]
+            ],
+            "format": "PNG",
+            "mode": "LA",
+            "size": [
+              5760,
+              2444
+            ],
+            "bytes": 1308773,
+            "sha256": "6a47c5436fa52ee89c7ff2f6f212f01f0c20dab2f404677adfa2378407a3fc86",
+            "transparencyKey": null,
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 24457
+          },
+          "verbatim": false
+        },
+        {
+          "name": "I16-6336-tRNS",
+          "model": "MiniMax-H3-Ref2VA-BF16-Turbo8",
+          "field": "guide_files",
+          "filename": "参考图.png",
+          "mime": "image/png",
+          "source": {
+            "file": "I16-6336-tRNS-input.png",
+            "samplePixels": [
+              16448,
+              32769
+            ],
+            "format": "PNG",
+            "mode": "I;16",
+            "size": [
+              6336,
+              2688
+            ],
+            "bytes": 2489716,
+            "sha256": "af3426c88d6e3041d9f4cb26eee06053f7b52a9557e40710824bed0d3b2782a3",
+            "transparencyKey": 32768,
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "I16-6336-tRNS-multipart.png",
+            "samplePixels": [
+              [
+                64,
+                255
+              ],
+              [
+                128,
+                255
+              ]
+            ],
+            "format": "PNG",
+            "mode": "LA",
+            "size": [
+              5760,
+              2444
+            ],
+            "bytes": 1308773,
+            "sha256": "6a47c5436fa52ee89c7ff2f6f212f01f0c20dab2f404677adfa2378407a3fc86",
+            "transparencyKey": null,
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 24457
+          },
+          "verbatim": false
+        },
+        {
+          "name": "I16-6336-tRNS",
+          "model": "FastH3-Omni",
+          "field": "input_references",
+          "filename": "参考图.png",
+          "mime": "image/png",
+          "source": {
+            "file": "I16-6336-tRNS-input.png",
+            "samplePixels": [
+              16448,
+              32769
+            ],
+            "format": "PNG",
+            "mode": "I;16",
+            "size": [
+              6336,
+              2688
+            ],
+            "bytes": 2489716,
+            "sha256": "af3426c88d6e3041d9f4cb26eee06053f7b52a9557e40710824bed0d3b2782a3",
+            "transparencyKey": 32768,
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "I16-6336-tRNS-multipart.png",
+            "samplePixels": [
+              [
+                64,
+                255
+              ],
+              [
+                128,
+                255
+              ]
+            ],
+            "format": "PNG",
+            "mode": "LA",
+            "size": [
+              5760,
+              2444
+            ],
+            "bytes": 1308773,
+            "sha256": "6a47c5436fa52ee89c7ff2f6f212f01f0c20dab2f404677adfa2378407a3fc86",
+            "transparencyKey": null,
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 24457
+          },
+          "verbatim": false
+        },
+        {
+          "name": "I16-6336-tRNS",
+          "model": "FastH3-Omni",
+          "field": "guide_files",
+          "filename": "参考图.png",
+          "mime": "image/png",
+          "source": {
+            "file": "I16-6336-tRNS-input.png",
+            "samplePixels": [
+              16448,
+              32769
+            ],
+            "format": "PNG",
+            "mode": "I;16",
+            "size": [
+              6336,
+              2688
+            ],
+            "bytes": 2489716,
+            "sha256": "af3426c88d6e3041d9f4cb26eee06053f7b52a9557e40710824bed0d3b2782a3",
+            "transparencyKey": 32768,
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 0
+          },
+          "wire": {
+            "file": "I16-6336-tRNS-multipart.png",
+            "samplePixels": [
+              [
+                64,
+                255
+              ],
+              [
+                128,
+                255
+              ]
+            ],
+            "format": "PNG",
+            "mode": "LA",
+            "size": [
+              5760,
+              2444
+            ],
+            "bytes": 1308773,
+            "sha256": "6a47c5436fa52ee89c7ff2f6f212f01f0c20dab2f404677adfa2378407a3fc86",
+            "transparencyKey": null,
+            "alphaRange": [
+              0,
+              255
+            ],
+            "backgroundAlpha": 0,
+            "foregroundAlpha": 255,
+            "nonBinaryAlpha": 24457
           },
           "verbatim": false
         },
@@ -1275,6 +2305,18 @@
           "mime": "image/jpeg",
           "source": {
             "file": "RGB-6336-opaque-input.png",
+            "samplePixels": [
+              [
+                21,
+                47,
+                145
+              ],
+              [
+                21,
+                47,
+                145
+              ]
+            ],
             "format": "PNG",
             "mode": "RGB",
             "size": [
@@ -1294,6 +2336,18 @@
           },
           "wire": {
             "file": "RGB-6336-opaque-multipart.jpg",
+            "samplePixels": [
+              [
+                21,
+                47,
+                144
+              ],
+              [
+                21,
+                47,
+                144
+              ]
+            ],
             "format": "JPEG",
             "mode": "RGB",
             "size": [
@@ -1321,6 +2375,18 @@
           "mime": "image/jpeg",
           "source": {
             "file": "RGB-6336-opaque-input.png",
+            "samplePixels": [
+              [
+                21,
+                47,
+                145
+              ],
+              [
+                21,
+                47,
+                145
+              ]
+            ],
             "format": "PNG",
             "mode": "RGB",
             "size": [
@@ -1340,6 +2406,18 @@
           },
           "wire": {
             "file": "RGB-6336-opaque-multipart.jpg",
+            "samplePixels": [
+              [
+                21,
+                47,
+                144
+              ],
+              [
+                21,
+                47,
+                144
+              ]
+            ],
             "format": "JPEG",
             "mode": "RGB",
             "size": [
@@ -1367,6 +2445,18 @@
           "mime": "image/jpeg",
           "source": {
             "file": "RGB-6336-opaque-input.png",
+            "samplePixels": [
+              [
+                21,
+                47,
+                145
+              ],
+              [
+                21,
+                47,
+                145
+              ]
+            ],
             "format": "PNG",
             "mode": "RGB",
             "size": [
@@ -1386,6 +2476,18 @@
           },
           "wire": {
             "file": "RGB-6336-opaque-multipart.jpg",
+            "samplePixels": [
+              [
+                21,
+                47,
+                144
+              ],
+              [
+                21,
+                47,
+                144
+              ]
+            ],
             "format": "JPEG",
             "mode": "RGB",
             "size": [
@@ -1413,6 +2515,18 @@
           "mime": "image/jpeg",
           "source": {
             "file": "RGB-6336-opaque-input.png",
+            "samplePixels": [
+              [
+                21,
+                47,
+                145
+              ],
+              [
+                21,
+                47,
+                145
+              ]
+            ],
             "format": "PNG",
             "mode": "RGB",
             "size": [
@@ -1432,6 +2546,18 @@
           },
           "wire": {
             "file": "RGB-6336-opaque-multipart.jpg",
+            "samplePixels": [
+              [
+                21,
+                47,
+                144
+              ],
+              [
+                21,
+                47,
+                144
+              ]
+            ],
             "format": "JPEG",
             "mode": "RGB",
             "size": [
@@ -1459,6 +2585,18 @@
           "mime": "image/png",
           "source": {
             "file": "RGB-5760-tRNS-input.png",
+            "samplePixels": [
+              [
+                21,
+                47,
+                145
+              ],
+              [
+                21,
+                47,
+                145
+              ]
+            ],
             "format": "PNG",
             "mode": "RGB",
             "size": [
@@ -1482,6 +2620,18 @@
           },
           "wire": {
             "file": "RGB-5760-tRNS-multipart.png",
+            "samplePixels": [
+              [
+                21,
+                47,
+                145
+              ],
+              [
+                21,
+                47,
+                145
+              ]
+            ],
             "format": "PNG",
             "mode": "RGB",
             "size": [
@@ -1513,6 +2663,18 @@
           "mime": "image/png",
           "source": {
             "file": "RGB-5760-tRNS-input.png",
+            "samplePixels": [
+              [
+                21,
+                47,
+                145
+              ],
+              [
+                21,
+                47,
+                145
+              ]
+            ],
             "format": "PNG",
             "mode": "RGB",
             "size": [
@@ -1536,6 +2698,18 @@
           },
           "wire": {
             "file": "RGB-5760-tRNS-multipart.png",
+            "samplePixels": [
+              [
+                21,
+                47,
+                145
+              ],
+              [
+                21,
+                47,
+                145
+              ]
+            ],
             "format": "PNG",
             "mode": "RGB",
             "size": [
@@ -1567,6 +2741,18 @@
           "mime": "image/png",
           "source": {
             "file": "RGB-5760-tRNS-input.png",
+            "samplePixels": [
+              [
+                21,
+                47,
+                145
+              ],
+              [
+                21,
+                47,
+                145
+              ]
+            ],
             "format": "PNG",
             "mode": "RGB",
             "size": [
@@ -1590,6 +2776,18 @@
           },
           "wire": {
             "file": "RGB-5760-tRNS-multipart.png",
+            "samplePixels": [
+              [
+                21,
+                47,
+                145
+              ],
+              [
+                21,
+                47,
+                145
+              ]
+            ],
             "format": "PNG",
             "mode": "RGB",
             "size": [
@@ -1621,6 +2819,18 @@
           "mime": "image/png",
           "source": {
             "file": "RGB-5760-tRNS-input.png",
+            "samplePixels": [
+              [
+                21,
+                47,
+                145
+              ],
+              [
+                21,
+                47,
+                145
+              ]
+            ],
             "format": "PNG",
             "mode": "RGB",
             "size": [
@@ -1644,6 +2854,18 @@
           },
           "wire": {
             "file": "RGB-5760-tRNS-multipart.png",
+            "samplePixels": [
+              [
+                21,
+                47,
+                145
+              ],
+              [
+                21,
+                47,
+                145
+              ]
+            ],
             "format": "PNG",
             "mode": "RGB",
             "size": [

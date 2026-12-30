@@ -21,6 +21,19 @@ FILES = ('packages/core/src/opendirector/media/image_normalize.py',
 
 
 def sample(mode, width, transparent):
+    if mode == 'I;16':
+        key = 32768
+        side = key.to_bytes(2, 'little') * (width // 4)
+        center = (16448).to_bytes(2, 'little') * (width // 4) + (32769).to_bytes(2, 'little') * (width // 4)
+        normal = side + center + side
+        blank = side * 4
+        rng = Random(7)
+        band = b''.join(side + rng.randbytes(width) + side for _ in range(384))
+        pixels = blank * 384 + normal * 768 + band + normal * 768 + blank * 384
+        image = Image.frombytes(mode, (width, 2688), pixels)
+        stream = BytesIO()
+        image.save(stream, 'PNG', transparency=key)
+        return stream.getvalue()
     # Known, reproducible PNG fixtures. Complexity in the center band makes JPEG smaller.
     key = (0, 255, 0) if mode == 'RGB' else 0
     foreground = (21, 47, 145) if mode == 'RGB' else 152
@@ -37,13 +50,22 @@ def sample(mode, width, transparent):
 def record(folder, name, data):
     with Image.open(BytesIO(data)) as image:
         fmt = image.format
-        alpha = image.convert('RGBA').getchannel('A')
+        if image.mode == 'I;16':
+            assert image.info['transparency'] == 32768 and image.getpixel((10, 10)) == 32768
+            assert image.getpixel((image.width // 2, image.height // 3)) == 32769
+            assert image.getpixel((image.width // 3, image.height // 3)) == 16448
+            samples = [255] * 65536
+            samples[32768] = 0
+            alpha = image.convert('I').point(samples, 'L')
+        else:
+            alpha = image.convert('RGBA').getchannel('A')
+        points = [image.getpixel((x, image.height // 3)) for x in (image.width // 3, 2 * image.width // 3)]
         path = folder / (name + ('.png' if fmt == 'PNG' else '.jpg'))
         if path.exists():
             assert path.read_bytes() == data, 'Two serializers produced different files'
         else:
             path.write_bytes(data)
-        return dict(file=path.name, format=fmt, mode=image.mode, size=image.size, bytes=len(data),
+        return dict(file=path.name, samplePixels=points, format=fmt, mode=image.mode, size=image.size, bytes=len(data),
                     sha256=sha256(data).hexdigest(), transparencyKey=image.info.get('transparency'),
                     alphaRange=alpha.getextrema(), backgroundAlpha=alpha.getpixel((10, 10)),
                     foregroundAlpha=alpha.getpixel((image.width // 2, image.height // 3)),
@@ -55,9 +77,9 @@ def capture(folder, out):
     from test_reference_image_normalize import meta_for, submit_and_capture, task_for
     from opendirector.media import image_normalize
     assert Path(image_normalize.__file__).resolve() == folder / FILES[0]
-    for mode, width, transparent in [('RGB', 6336, True), ('L', 6336, True),
+    for mode, width, transparent in [('RGB', 6336, True), ('L', 6336, True), ('I;16', 6336, True),
                                      ('RGB', 6336, False), ('RGB', 5760, True)]:
-        name = f'{mode}-{width}-' + ('tRNS' if transparent else 'opaque')
+        name = f'{mode}-{width}-'.replace(';', '') + ('tRNS' if transparent else 'opaque')
         data = sample(mode, width, transparent)
         source = record(out, name + '-input', data)
         assert source['backgroundAlpha'] == (0 if transparent else 255)
