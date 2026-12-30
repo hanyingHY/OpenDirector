@@ -1,19 +1,17 @@
 {
   "base": "23dd72ef647dd2ec00561cc7624f5f93b439f112",
   "head": "d3526367945d9d74e0cba89ce2bc629bc8a450f0",
-  "evidence": "pending",
-  "files": {
-    ".git": "8d61051934cf592729bb491a0d22528de7ccf17a47c172634990acc695c7e951",
+  "sha256": {
     "after.png": "4b8d77eff31088ba56bf488aa25165b5fc0287fd2c2926dd87e5c01816132d55",
     "audio.mp3": "1b807035c2931a3a557916b93a65180ca8d904b30019d764f9fdcce04f8a6a6e",
     "baseline-receipt.json": "9b7b498b1825385cd4c11eb5bda3cb0a1e80b2163dae5156578366e97ad9e70f",
     "before.png": "5ea309b6b75d228d4d5ad949f965fb2f559bac70c42ef14537b0f718d55d9f82",
-    "evidence.json": "34b4cfa876fae330807f79979d24d3777afeac5c33acc7e172632e1eb4e4d6dc",
+    "evidence.json": "ee48d11d1aa0cb47b72f848ab1656ff2799af82e673374b6a3e9da1de9c58d13",
     "menu.png": "c5f4ea08b8d46dddbaded1ad5542455cb956fd58c3cfd441e35c525ba611c902",
-    "paired.json": "9855e80675af078730fff54672da112bf87de4075ec5014895cf5f2d3dc84e38",
-    "receipt.json": "fad83df12481efccecd34bb90dbd280614463893d4bb648024c42639cfeacd30",
+    "paired.json": "22d592baeb62e386e72ee5725506c2ddb24656888feaefb4b528f1c4c9eca305",
+    "pattern.webm": "11144b5f340edc4015613aa0f7c66b4a859ed98e1a07819da50b61ccc3d76ba6",
+    "receipt.json": "bc98093d5ed36317bcf22dfb2f5375e7fb682a14dd475a47a9388552abc7cdbc",
     "selection.png": "bc586ac903b952c5c75bc81166d9ba540d10421253e1bfcfb39c7de7d0230a0d",
     "video.webm": "3eac32591a85b6b05c1446b350e283fc85b54464bd435f7f9be468eda43fca77"
-  },
-  "recordedAt": "2026-12-31T04:34:00+08:00"
+  }
 }

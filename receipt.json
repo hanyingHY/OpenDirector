@@ -1,41 +1,55 @@
 {
   "revision": "d3526367945d9d74e0cba89ce2bc629bc8a450f0",
-  "expect": "fixed",
-  "inputSha256": "11144b5f340edc4015613aa0f7c66b4a859ed98e1a07819da50b61ccc3d76ba6",
-  "httpStatus": 202,
-  "taskStatus": "succeeded",
+  "submitted": 202,
+  "result": "succeeded",
+  "outputs": 2,
   "jobs": 0,
-  "modelCalls": 0,
   "pageErrors": 0,
   "requestErrors": 0,
-  "outputs": {
-    "audio": {
-      "mime": "audio/mpeg",
-      "file": "audio.mp3",
-      "sha256": "1b807035c2931a3a557916b93a65180ca8d904b30019d764f9fdcce04f8a6a6e",
+  "inputSha256": "11144b5f340edc4015613aa0f7c66b4a859ed98e1a07819da50b61ccc3d76ba6",
+  "downloads": {
+    "audio.mp3": {
       "size": 9884,
-      "durationSeconds": 2,
-      "sampleRate": 48000,
-      "sampleCount": 96000,
-      "width": null,
-      "height": null,
-      "readyState": null,
-      "totalFrames": null,
-      "droppedFrames": null
+      "mime": "audio/mpeg",
+      "download": 200,
+      "stream": {
+        "codec_name": "mp3",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 1,
+        "r_frame_rate": "0/0",
+        "duration": "2.000000",
+        "nb_read_frames": "85"
+      },
+      "browserSample": {
+        "channels": 1,
+        "sampleRate": 48000,
+        "sampleCount": 96000,
+        "duration": 2
+      }
     },
-    "silentVideo": {
-      "mime": "video/webm",
-      "file": "video.webm",
-      "sha256": "3eac32591a85b6b05c1446b350e283fc85b54464bd435f7f9be468eda43fca77",
+    "video.webm": {
       "size": 89312,
-      "durationSeconds": 1.999,
-      "sampleRate": null,
-      "sampleCount": null,
-      "width": 320,
-      "height": 180,
-      "readyState": 4,
-      "totalFrames": 16,
-      "droppedFrames": 0
+      "mime": "video/webm",
+      "download": 200,
+      "stream": {
+        "codec_name": "vp8",
+        "codec_type": "video",
+        "width": 320,
+        "height": 180,
+        "r_frame_rate": "24/1",
+        "nb_read_frames": "48"
+      },
+      "browserSample": {
+        "width": 320,
+        "height": 180,
+        "start": 0,
+        "end": 0.6343,
+        "duration": 1.999,
+        "readyState": 4,
+        "totalFrames": 16,
+        "droppedFrames": 0
+      }
     }
   }
 }
