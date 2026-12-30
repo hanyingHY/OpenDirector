@@ -1,0 +1,406 @@
+{
+  "base": "dbce265ca630db0e546da7bb20d38934929bc69c",
+  "head": "44af79cac16cc02f706c4d15aac8247d4abe6e63",
+  "simulation": "The local provider returned the same five-second synthetic video. The comparison covers task admission and the submitted masks.",
+  "runs": {
+    "baseline": {
+      "revision": "dbce265ca630db0e546da7bb20d38934929bc69c",
+      "tree": "3da9a9f51b1d1d2e15a7715458c4c7b43456cb57",
+      "captured_utc": "2026-12-30T13:32:52.086642+00:00",
+      "version": "159.0.8154.113",
+      "adapter": "minimax_h3",
+      "input": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "24/1",
+        "duration": "5.000000",
+        "nb_frames": "120"
+      },
+      "submission": {
+        "code": 422,
+        "tool": "video-partial-reshoot",
+        "parameters": {
+          "prompt": "Change the orange bar to blue",
+          "startMs": 1600,
+          "endMs": 2600
+        }
+      },
+      "providerRequests": [
+        [
+          "GET",
+          "/v1/omni/capabilities"
+        ]
+      ],
+      "verifiedSources": 1011,
+      "blobs": {
+        "apps/web/src/features/media-tools/VideoActionEditor.tsx": "e2acc3753ae4177a455ecd0236656117e823af22",
+        "apps/web/src/features/media-tools/videoActionRuntime.ts": "88dcf409f763a733f0979118f642a14426dfbd3c",
+        "packages/core/src/opendirector/application/media_tools/tool_tasks.py": "2f02d442b9fd21c9fc86fec83910032c69cc5695",
+        "tests/browser/creation_server.py": "9331e7def76143acb3e6fa97743b90cd95b9ac01",
+        "package-lock.json": "8413b6a7d15018f59eb325224f537aefa52c89a1",
+        "packages/core/src/opendirector/application/media_tools/tool_video_inputs.py": "0bbf852ea149fcf4980031d0f7810207163b53f8",
+        "packages/core/src/opendirector/application/media_tools/tool_video_recipes.py": "2d661f0a48c42b0b85681609d88cb9d795095d39",
+        "packages/core/src/opendirector/integrations/model_adapters.py": "c308cdf322f7229b3fbfabbbf7b252b473abe4ee",
+        "packages/core/src/opendirector/integrations/vllm_omni.py": "2565c11e048a8770d44a1855e5c70e6fd39ea9a3"
+      },
+      "fixture": "58ab6a955e4cbcd98309367e15f35efffad9e915ba299a7b51b208fecc1cf6af",
+      "message": [
+        "「Partial Reshoot」：The request is invalid. Check the required fields and their formats."
+      ]
+    },
+    "head": {
+      "revision": "44af79cac16cc02f706c4d15aac8247d4abe6e63",
+      "tree": "7a5dac9abe449847c96e9b74b225cc3067d3fe73",
+      "captured_utc": "2026-12-30T13:32:55.070551+00:00",
+      "version": "159.0.8154.113",
+      "adapter": "minimax_h3",
+      "input": {
+        "codec_name": "h264",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "24/1",
+        "duration": "5.000000",
+        "nb_frames": "120"
+      },
+      "submission": {
+        "code": 202,
+        "tool": "video-partial-reshoot",
+        "parameters": {
+          "prompt": "Change the orange bar to blue",
+          "startMs": 1600,
+          "endMs": 2600
+        },
+        "plan": {
+          "pieces": [
+            [
+              0.10000000000000009,
+              4.1
+            ]
+          ],
+          "requests": [
+            {
+              "fps": 24,
+              "num_frames": 107,
+              "size": "352x640",
+              "task": "t2va",
+              "aspect_ratio": "9:16",
+              "duration": 4.458333333333333,
+              "width": 352,
+              "height": 640
+            }
+          ]
+        }
+      },
+      "providerRequests": [
+        [
+          "GET",
+          "/v1/omni/capabilities"
+        ],
+        [
+          "POST",
+          "/v1/videos"
+        ],
+        [
+          "GET",
+          "/v1/videos/loopback1"
+        ],
+        [
+          "GET",
+          "/v1/videos/loopback1/content"
+        ]
+      ],
+      "verifiedSources": 1011,
+      "blobs": {
+        "apps/web/src/features/media-tools/VideoActionEditor.tsx": "e2acc3753ae4177a455ecd0236656117e823af22",
+        "apps/web/src/features/media-tools/videoActionRuntime.ts": "88dcf409f763a733f0979118f642a14426dfbd3c",
+        "packages/core/src/opendirector/application/media_tools/tool_tasks.py": "2f02d442b9fd21c9fc86fec83910032c69cc5695",
+        "tests/browser/creation_server.py": "9331e7def76143acb3e6fa97743b90cd95b9ac01",
+        "package-lock.json": "8413b6a7d15018f59eb325224f537aefa52c89a1",
+        "packages/core/src/opendirector/application/media_tools/tool_video_inputs.py": "eeeb3007775f11138db6268788b0f649f886d699",
+        "packages/core/src/opendirector/application/media_tools/tool_video_recipes.py": "6b424e8875ef4a1304d10e5bc434cd7b0805ead4",
+        "packages/core/src/opendirector/integrations/model_adapters.py": "c308cdf322f7229b3fbfabbbf7b252b473abe4ee",
+        "packages/core/src/opendirector/integrations/vllm_omni.py": "2565c11e048a8770d44a1855e5c70e6fd39ea9a3"
+      },
+      "fixture": "58ab6a955e4cbcd98309367e15f35efffad9e915ba299a7b51b208fecc1cf6af",
+      "taskState": "succeeded",
+      "maskedFrames": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "maskedAudioSteps": [
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99
+      ],
+      "sourceMedia": {
+        "codec_name": "h264",
+        "width": 352,
+        "height": 640,
+        "r_frame_rate": "24/1",
+        "duration": "3.958333",
+        "nb_frames": "95"
+      },
+      "sourceHash": "f0e081bf584c5d25d2603230a3d8fd8716ab588eda67bda0b921d96af5608c27",
+      "multipartHash": "8ad539c595bb00a45f0915c094f887b6d9ddea73ade6bd3dc302bfbb91166ae1",
+      "responseHash": "58ab6a955e4cbcd98309367e15f35efffad9e915ba299a7b51b208fecc1cf6af"
+    }
+  },
+  "sweep": {
+    "baseline": {
+      "VllmOmniVideo": [
+        {
+          "spanMs": 490,
+          "tested": 452,
+          "counts": {
+            "reshoot_window": 452
+          }
+        },
+        {
+          "spanMs": 499,
+          "tested": 451,
+          "counts": {
+            "reshoot_window": 451
+          }
+        },
+        {
+          "spanMs": 500,
+          "tested": 451,
+          "counts": {
+            "accepted": 383,
+            "reshoot_window": 46,
+            "edit_parameters": 22
+          }
+        },
+        {
+          "spanMs": 501,
+          "tested": 450,
+          "counts": {
+            "accepted": 444,
+            "edit_parameters": 6
+          }
+        },
+        {
+          "spanMs": 510,
+          "tested": 450,
+          "counts": {
+            "accepted": 437,
+            "edit_parameters": 13
+          }
+        },
+        {
+          "spanMs": 1000,
+          "tested": 401,
+          "counts": {
+            "accepted": 377,
+            "edit_parameters": 24
+          }
+        }
+      ],
+      "FastH3VideoEdit": [
+        {
+          "spanMs": 490,
+          "tested": 452,
+          "counts": {
+            "reshoot_window": 452
+          }
+        },
+        {
+          "spanMs": 499,
+          "tested": 451,
+          "counts": {
+            "reshoot_window": 451
+          }
+        },
+        {
+          "spanMs": 500,
+          "tested": 451,
+          "counts": {
+            "accepted": 383,
+            "reshoot_window": 46,
+            "edit_parameters": 22
+          }
+        },
+        {
+          "spanMs": 501,
+          "tested": 450,
+          "counts": {
+            "accepted": 444,
+            "edit_parameters": 6
+          }
+        },
+        {
+          "spanMs": 510,
+          "tested": 450,
+          "counts": {
+            "accepted": 437,
+            "edit_parameters": 13
+          }
+        },
+        {
+          "spanMs": 1000,
+          "tested": 401,
+          "counts": {
+            "accepted": 377,
+            "edit_parameters": 24
+          }
+        }
+      ]
+    },
+    "head": {
+      "VllmOmniVideo": [
+        {
+          "spanMs": 490,
+          "tested": 452,
+          "counts": {
+            "reshoot_window": 452
+          }
+        },
+        {
+          "spanMs": 499,
+          "tested": 451,
+          "counts": {
+            "reshoot_window": 451
+          }
+        },
+        {
+          "spanMs": 500,
+          "tested": 451,
+          "counts": {
+            "accepted": 451
+          }
+        },
+        {
+          "spanMs": 501,
+          "tested": 450,
+          "counts": {
+            "accepted": 450
+          }
+        },
+        {
+          "spanMs": 510,
+          "tested": 450,
+          "counts": {
+            "accepted": 450
+          }
+        },
+        {
+          "spanMs": 1000,
+          "tested": 401,
+          "counts": {
+            "accepted": 401
+          }
+        }
+      ],
+      "FastH3VideoEdit": [
+        {
+          "spanMs": 490,
+          "tested": 452,
+          "counts": {
+            "reshoot_window": 452
+          }
+        },
+        {
+          "spanMs": 499,
+          "tested": 451,
+          "counts": {
+            "reshoot_window": 451
+          }
+        },
+        {
+          "spanMs": 500,
+          "tested": 451,
+          "counts": {
+            "accepted": 451
+          }
+        },
+        {
+          "spanMs": 501,
+          "tested": 450,
+          "counts": {
+            "accepted": 450
+          }
+        },
+        {
+          "spanMs": 510,
+          "tested": 450,
+          "counts": {
+            "accepted": 450
+          }
+        },
+        {
+          "spanMs": 1000,
+          "tested": 401,
+          "counts": {
+            "accepted": 401
+          }
+        }
+      ]
+    },
+    "design": "5000 ms source, start at zero and step by 10 ms while the selected interval fits. Each adapter is checked separately. No generation in this sweep."
+  },
+  "files": {
+    "input.png": "6d646f4598221a07bec2858d4b43d0ee5b54aecabbd85db8dbea0c737e3f00e1",
+    "before.png": "19d64b30958cdfbc67157622598cbfcc4f4e4677b938ae2ab195e98018a68bbb",
+    "after.png": "af46f6626ff063abff18da95b2ad8314963a9827c95f81d75fd67e73c7b356df"
+  }
+}
