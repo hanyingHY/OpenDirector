@@ -1,0 +1,452 @@
+{
+  "revision": "d3526367945d9d74e0cba89ce2bc629bc8a450f0",
+  "expect": "fixed",
+  "projectId": "b8f0252d-0bd4-4200-9147-eb1c46a82b6c",
+  "browser": "159.0.8154.113",
+  "inputSha256": "11144b5f340edc4015613aa0f7c66b4a859ed98e1a07819da50b61ccc3d76ba6",
+  "commands": [
+    "asset.import",
+    "creation.batch",
+    "creation.batch"
+  ],
+  "outputs": [
+    {
+      "id": "c5fec2b2-34c4-5ec3-9c7e-aad5e9caa46a",
+      "name": "完整音轨.mp3",
+      "kind": "audio",
+      "declaredType": "audio/mpeg",
+      "contentType": "audio/mpeg",
+      "httpStatus": 200,
+      "file": "audio.mp3",
+      "sha256": "1b807035c2931a3a557916b93a65180ca8d904b30019d764f9fdcce04f8a6a6e",
+      "size": 9884,
+      "native": {
+        "sha256": "1b807035c2931a3a557916b93a65180ca8d904b30019d764f9fdcce04f8a6a6e",
+        "mime": "audio/mpeg",
+        "channels": 1,
+        "sampleRate": 48000,
+        "sampleCount": 96000,
+        "duration": 2,
+        "rms": 0.08833234468424539
+      }
+    },
+    {
+      "id": "aff990d0-592e-5c3b-946f-145066d83669",
+      "name": "无声视频.webm",
+      "kind": "video",
+      "declaredType": "video/webm",
+      "contentType": "video/webm",
+      "httpStatus": 200,
+      "file": "video.webm",
+      "sha256": "3eac32591a85b6b05c1446b350e283fc85b54464bd435f7f9be468eda43fca77",
+      "size": 89312,
+      "native": {
+        "sha256": "3eac32591a85b6b05c1446b350e283fc85b54464bd435f7f9be468eda43fca77",
+        "mime": "video/webm",
+        "canPlayType": "maybe",
+        "width": 320,
+        "height": 180,
+        "start": 0,
+        "end": 0.6343,
+        "duration": 1.999,
+        "readyState": 4,
+        "totalFrames": 16,
+        "droppedFrames": 0,
+        "error": null
+      }
+    }
+  ],
+  "pageErrors": [],
+  "requestErrors": [],
+  "submissions": [
+    {
+      "id": "d955ebc8-1adc-446e-93b8-fa945d3b053b",
+      "draft": {
+        "itemId": "529727a4-cf7e-4c6f-9041-270fa2bf92eb",
+        "itemRevision": 2,
+        "editorId": "c2487047-fd5a-4ed0-bdea-2e763b600674",
+        "editorRevision": 1
+      },
+      "canvas": {
+        "nodeId": "529727a4-cf7e-4c6f-9041-270fa2bf92eb",
+        "sourceNodeIds": [
+          "529727a4-cf7e-4c6f-9041-270fa2bf92eb"
+        ]
+      },
+      "tool": "audio-separation",
+      "sourceAssetIds": [
+        "cd7cccfc-fb3d-50c8-97b6-8067059af6b7"
+      ],
+      "boxes": [],
+      "parameters": {
+        "mode": "all",
+        "description": ""
+      }
+    }
+  ],
+  "source": {
+    "id": "cd7cccfc-fb3d-50c8-97b6-8067059af6b7",
+    "projectId": "b8f0252d-0bd4-4200-9147-eb1c46a82b6c",
+    "revision": 1,
+    "kind": "video",
+    "name": "pattern.webm",
+    "fingerprint": "sha256:11144b5f340edc4015613aa0f7c66b4a859ed98e1a07819da50b61ccc3d76ba6",
+    "path": "assets/cd7cccfc-fb3d-50c8-97b6-8067059af6b7",
+    "metadata": {
+      "mimeType": "video/webm",
+      "size": 105393,
+      "width": 320,
+      "height": 180,
+      "durationSeconds": 2.008,
+      "frameRate": 24,
+      "hasAudio": true,
+      "sampleRate": null,
+      "channels": null,
+      "videoCodec": "vp8",
+      "audioCodecs": [
+        "opus"
+      ]
+    },
+    "provenance": {
+      "source": "upload",
+      "jobId": null,
+      "toolTaskId": null,
+      "sourceItemId": null,
+      "editorDocumentId": null,
+      "editorRevision": null,
+      "sources": [],
+      "inputFingerprint": null,
+      "agentRunId": null,
+      "agentRuntime": null,
+      "modelSnapshot": null,
+      "prompt": null,
+      "importedFrom": null
+    }
+  },
+  "itemId": "529727a4-cf7e-4c6f-9041-270fa2bf92eb",
+  "httpStatus": 202,
+  "accepted": {
+    "schemaVersion": 1,
+    "id": "d955ebc8-1adc-446e-93b8-fa945d3b053b",
+    "projectId": "b8f0252d-0bd4-4200-9147-eb1c46a82b6c",
+    "tool": "audio-separation",
+    "status": "queued",
+    "phase": "排队中",
+    "sourceAssetIds": [
+      "cd7cccfc-fb3d-50c8-97b6-8067059af6b7"
+    ],
+    "maskAssetId": null,
+    "annotationAssetId": null,
+    "boxes": [],
+    "parameters": {
+      "mode": "all",
+      "description": ""
+    },
+    "modelConfigIds": {},
+    "modelSnapshots": {},
+    "requestedModelConfigIds": {},
+    "requires": [],
+    "outputs": [],
+    "error": null,
+    "createdAt": "2026-12-30T19:58:31.679065+00:00",
+    "finishedAt": null,
+    "revision": 1,
+    "workerId": "81b36864-75e7-48b9-99f2-188d9b4b8913",
+    "localState": "active",
+    "cancelRequested": false,
+    "modelCalls": [],
+    "canvas": {
+      "nodeId": "529727a4-cf7e-4c6f-9041-270fa2bf92eb",
+      "sourceNodeIds": [
+        "529727a4-cf7e-4c6f-9041-270fa2bf92eb"
+      ]
+    },
+    "sourceFingerprint": "sha256:11144b5f340edc4015613aa0f7c66b4a859ed98e1a07819da50b61ccc3d76ba6",
+    "sourceKind": "video",
+    "placement": "pending",
+    "draftSnapshot": {
+      "id": "c2487047-fd5a-4ed0-bdea-2e763b600674",
+      "projectId": "b8f0252d-0bd4-4200-9147-eb1c46a82b6c",
+      "revision": 1,
+      "schemaVersion": 1,
+      "inputConnections": [],
+      "kind": "media_edit",
+      "data": {
+        "tool": "audio-separation",
+        "sources": [
+          {
+            "assetId": "cd7cccfc-fb3d-50c8-97b6-8067059af6b7",
+            "revision": 1,
+            "fingerprint": "sha256:11144b5f340edc4015613aa0f7c66b4a859ed98e1a07819da50b61ccc3d76ba6",
+            "kind": "video"
+          }
+        ],
+        "sourceItems": [
+          "529727a4-cf7e-4c6f-9041-270fa2bf92eb"
+        ],
+        "parameters": {
+          "mode": "all",
+          "description": ""
+        },
+        "selection": null
+      }
+    },
+    "draftBinding": {
+      "editorId": "c2487047-fd5a-4ed0-bdea-2e763b600674",
+      "editorRevision": 1,
+      "itemId": "529727a4-cf7e-4c6f-9041-270fa2bf92eb",
+      "itemRevision": 2
+    },
+    "sourceAssets": [
+      {
+        "assetId": "cd7cccfc-fb3d-50c8-97b6-8067059af6b7",
+        "revision": 1,
+        "fingerprint": "sha256:11144b5f340edc4015613aa0f7c66b4a859ed98e1a07819da50b61ccc3d76ba6",
+        "kind": "video"
+      }
+    ],
+    "auxiliaryAssets": {},
+    "targetSnapshot": null,
+    "targetIntent": null
+  },
+  "task": {
+    "schemaVersion": 1,
+    "id": "d955ebc8-1adc-446e-93b8-fa945d3b053b",
+    "projectId": "b8f0252d-0bd4-4200-9147-eb1c46a82b6c",
+    "tool": "audio-separation",
+    "status": "succeeded",
+    "phase": null,
+    "sourceAssetIds": [
+      "cd7cccfc-fb3d-50c8-97b6-8067059af6b7"
+    ],
+    "maskAssetId": null,
+    "annotationAssetId": null,
+    "boxes": [],
+    "parameters": {
+      "mode": "all",
+      "description": ""
+    },
+    "modelConfigIds": {},
+    "modelSnapshots": {},
+    "requestedModelConfigIds": {},
+    "requires": [],
+    "outputs": [
+      {
+        "id": "c5fec2b2-34c4-5ec3-9c7e-aad5e9caa46a",
+        "kind": "audio",
+        "name": "完整音轨.mp3",
+        "type": "audio/mpeg",
+        "width": null,
+        "height": null,
+        "durationMs": 2000,
+        "title": "完整音轨",
+        "canvasItemId": "e4c07fb8-2126-5534-98d4-bc303bfc8dfe"
+      },
+      {
+        "id": "aff990d0-592e-5c3b-946f-145066d83669",
+        "kind": "video",
+        "name": "无声视频.webm",
+        "type": "video/webm",
+        "width": 320,
+        "height": 180,
+        "durationMs": 1999,
+        "title": "无声视频",
+        "canvasItemId": "f54b3d17-9dde-5a46-9fa6-15a956a48453"
+      }
+    ],
+    "error": null,
+    "createdAt": "2026-12-30T19:58:31.679065+00:00",
+    "finishedAt": "2026-12-30T19:58:32.651566+00:00",
+    "revision": 7,
+    "workerId": "81b36864-75e7-48b9-99f2-188d9b4b8913",
+    "localState": "stopped",
+    "cancelRequested": false,
+    "modelCalls": [],
+    "canvas": {
+      "nodeId": "529727a4-cf7e-4c6f-9041-270fa2bf92eb",
+      "sourceNodeIds": [
+        "529727a4-cf7e-4c6f-9041-270fa2bf92eb"
+      ]
+    },
+    "sourceFingerprint": "sha256:11144b5f340edc4015613aa0f7c66b4a859ed98e1a07819da50b61ccc3d76ba6",
+    "sourceKind": "video",
+    "placement": "pending",
+    "draftSnapshot": {
+      "id": "c2487047-fd5a-4ed0-bdea-2e763b600674",
+      "projectId": "b8f0252d-0bd4-4200-9147-eb1c46a82b6c",
+      "revision": 1,
+      "schemaVersion": 1,
+      "inputConnections": [],
+      "kind": "media_edit",
+      "data": {
+        "tool": "audio-separation",
+        "sources": [
+          {
+            "assetId": "cd7cccfc-fb3d-50c8-97b6-8067059af6b7",
+            "revision": 1,
+            "fingerprint": "sha256:11144b5f340edc4015613aa0f7c66b4a859ed98e1a07819da50b61ccc3d76ba6",
+            "kind": "video"
+          }
+        ],
+        "sourceItems": [
+          "529727a4-cf7e-4c6f-9041-270fa2bf92eb"
+        ],
+        "parameters": {
+          "mode": "all",
+          "description": ""
+        },
+        "selection": null
+      }
+    },
+    "draftBinding": {
+      "editorId": "c2487047-fd5a-4ed0-bdea-2e763b600674",
+      "editorRevision": 1,
+      "itemId": "529727a4-cf7e-4c6f-9041-270fa2bf92eb",
+      "itemRevision": 2
+    },
+    "sourceAssets": [
+      {
+        "assetId": "cd7cccfc-fb3d-50c8-97b6-8067059af6b7",
+        "revision": 1,
+        "fingerprint": "sha256:11144b5f340edc4015613aa0f7c66b4a859ed98e1a07819da50b61ccc3d76ba6",
+        "kind": "video"
+      }
+    ],
+    "auxiliaryAssets": {},
+    "targetSnapshot": null,
+    "targetIntent": null
+  },
+  "assetCount": 3,
+  "jobs": 0,
+  "tree": "1f7c96b1b5fdd7be1ec5afb69147bd07fa743b0f",
+  "captured_utc": "2026-12-30T19:58:37.753048+00:00",
+  "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+  "sourceCommand": [
+    "ffmpeg",
+    "-hide_banner",
+    "-nostdin",
+    "-v",
+    "error",
+    "-n",
+    "-f",
+    "lavfi",
+    "-i",
+    "testsrc2=size=320x180:rate=24:duration=2",
+    "-f",
+    "lavfi",
+    "-i",
+    "sine=frequency=440:sample_rate=48000:duration=2",
+    "-c:v",
+    "libvpx",
+    "-threads:v",
+    "1",
+    "-deadline",
+    "good",
+    "-cpu-used",
+    "3",
+    "-pix_fmt",
+    "yuv420p",
+    "-b:v",
+    "350k",
+    "-g",
+    "24",
+    "-c:a",
+    "libopus",
+    "-b:a",
+    "48k",
+    "-map_metadata",
+    "-1",
+    "-fflags",
+    "+bitexact",
+    "-flags:v",
+    "+bitexact",
+    "-flags:a",
+    "+bitexact",
+    "pattern.webm"
+  ],
+  "media": {
+    "pattern.webm": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vp8",
+          "codec_type": "video",
+          "width": 320,
+          "height": 180,
+          "r_frame_rate": "24/1",
+          "nb_read_frames": "48"
+        },
+        {
+          "codec_name": "opus",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 1,
+          "r_frame_rate": "0/0",
+          "nb_read_frames": "101"
+        }
+      ],
+      "format": {
+        "format_name": "matroska,webm",
+        "duration": "2.008000"
+      }
+    },
+    "audio.mp3": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "mp3",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 1,
+          "r_frame_rate": "0/0",
+          "duration": "2.000000",
+          "nb_read_frames": "85"
+        }
+      ],
+      "format": {
+        "format_name": "mp3",
+        "duration": "2.000000"
+      }
+    },
+    "video.webm": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vp8",
+          "codec_type": "video",
+          "width": 320,
+          "height": 180,
+          "r_frame_rate": "24/1",
+          "nb_read_frames": "48"
+        }
+      ],
+      "format": {
+        "format_name": "matroska,webm",
+        "duration": "1.999000"
+      }
+    }
+  },
+  "files": {
+    "api.log": "6869d3113c9de5343a4d1a5b0be00ea8d358921ceff509b98af4f155a69d5036",
+    "audio.mp3": "1b807035c2931a3a557916b93a65180ca8d904b30019d764f9fdcce04f8a6a6e",
+    "capture.json": "be25b1c5265406d35a88910ef9ee83c2f600a7deb0469a19c3fd387dcaf83719",
+    "menu.png": "4f381024e99ba17435a5238c1422609ca70c7626a1eb9328b58114e27a115846",
+    "pattern.webm": "11144b5f340edc4015613aa0f7c66b4a859ed98e1a07819da50b61ccc3d76ba6",
+    "project.json": "318206e6a9dd66f2786e528b34a27067c85002977eaf0a497acb9766700f67f7",
+    "result.png": "4b8d77eff31088ba56bf488aa25165b5fc0287fd2c2926dd87e5c01816132d55",
+    "selection.png": "32552d7a8be52311ce1a125a6a0974cf0457a90fd40644900dc5d19d0e208044",
+    "source-blobs.json": "65873e92b69e504de51d6c76b5c4144a21a76f3428a1ccd7fd69bd3f7c59c698",
+    "task.json": "13938abbea04d33b15ae62c3202e4e3e0fc111b600edfccabe461596bf0d4759",
+    "video.webm": "3eac32591a85b6b05c1446b350e283fc85b54464bd435f7f9be468eda43fca77",
+    "web.log": "bba557bdf5ff70ce1b0d4cdc413b6a3a309216c899d6e7baca3a07e3dd44828d"
+  },
+  "scripts": {
+    "OD14\\browser\\run.py": "d81c96d87fd5b1ff2d3b7dcaf06e74be4ed7262d3094e0362e6bc8559acd6e9c",
+    "OD14\\browser\\capture.mjs": "7f0e9ac4904594f7c541e82ff323ac6434a3d131d53e5c6387848a1caafcb161",
+    "OD13\\browser\\run.py": "ccd821f782009db6acfc13d452766026dce0d786c2bf6197db2378d0daa4dc2c",
+    "OD12\\browser\\run.py": "3c55523706f2038fd77a6f5c5479b74d68814b814173c7b3a3624b4f89956ce4"
+  }
+}
