@@ -1,0 +1,699 @@
+{
+  "base": "26de8dd9a74dcf9147c30d5855c3ac241e11fc00",
+  "head": "02684bb2246c87ce2fa1f2f4226b009ec8ba9b28",
+  "diffSha256": "9903af1636c84de6f892039c911454e347c0f0def78106a58f49b548be2feccd",
+  "browser": "159.0.8154.113",
+  "method": "Synthetic input. One second of H.264 video at 24 fps. Chrome import, Generate, placement, saved video playback. All inference calls used HTTPX doubles. Decoded hashes cover every RGB24 frame in presentation order. White box is the bounding box of luminance >= 225 (128 for mask output) on frame zero in x,y,w,h. For blockout the marked square is measured on uploads only. Audio and container lengths on Black vary separately from the picture track.",
+  "cases": [
+    {
+      "mode": "depth",
+      "base": {
+        "uploadFile": "depth-before-upload.mp4",
+        "upload": {
+          "sha256": "7e0fb00486ffa1b852d6a367e1d82b0a1e49232e27f45e3bce68040ad5c74f62",
+          "decodedSize": [
+            854,
+            480
+          ],
+          "rgb24Sha256": "a6b9e81082258e136d0d34161f511af3a4146ac68816aa0374902d4d7fe3f412",
+          "frames": 24,
+          "videoSeconds": 1,
+          "containerSeconds": 1.0,
+          "whiteBoxXYWH": [
+            86,
+            48,
+            227,
+            72
+          ],
+          "maxBoxDelta": 0
+        },
+        "resultFile": "depth-before.mp4",
+        "result": {
+          "sha256": "06ed515d03b3e93f0d3b2152413953810d7de27cd5ea9787f54eff688c4f4bcb",
+          "decodedSize": [
+            854,
+            480
+          ],
+          "rgb24Sha256": "d8ac349df6e6db9fe03341558cf19309785994113a0e019eac1cc6137b8dd9cb",
+          "frames": 24,
+          "videoSeconds": 1,
+          "containerSeconds": 1.0,
+          "whiteBoxXYWH": [
+            86,
+            48,
+            227,
+            72
+          ],
+          "maxBoxDelta": 0
+        },
+        "playback": {
+          "sha256": "06ed515d03b3e93f0d3b2152413953810d7de27cd5ea9787f54eff688c4f4bcb",
+          "width": 854,
+          "height": 480,
+          "start": 0,
+          "end": 1,
+          "duration": 1,
+          "totalFrames": 24,
+          "droppedFrames": 0,
+          "ended": true,
+          "error": null
+        }
+      },
+      "head": {
+        "uploadFile": "depth-after-upload.mp4",
+        "upload": {
+          "sha256": "2d39f856a5decf112decf4beb0d4a1c9c1b162c36ce4484bbbb3fb8458a4867d",
+          "decodedSize": [
+            480,
+            854
+          ],
+          "rgb24Sha256": "ec7ca7d54a8948f36c9f9e3cf59676f079400216e1c757a5f940c26b91ef2b4e",
+          "frames": 24,
+          "videoSeconds": 1,
+          "containerSeconds": 1.0,
+          "whiteBoxXYWH": [
+            48,
+            86,
+            128,
+            127
+          ],
+          "maxBoxDelta": 0
+        },
+        "resultFile": "depth-after.mp4",
+        "result": {
+          "sha256": "bbd155bb7b569fd53d51da8c4649b5ef9928bd90c0c261b09427dc3c64c8b21c",
+          "decodedSize": [
+            480,
+            854
+          ],
+          "rgb24Sha256": "525d87eaaf3eb246d76ee34765e61312c948167519a936a8418a91a6a71e0b13",
+          "frames": 24,
+          "videoSeconds": 1,
+          "containerSeconds": 1.0,
+          "whiteBoxXYWH": [
+            48,
+            86,
+            128,
+            127
+          ],
+          "maxBoxDelta": 0
+        },
+        "playback": {
+          "sha256": "bbd155bb7b569fd53d51da8c4649b5ef9928bd90c0c261b09427dc3c64c8b21c",
+          "width": 480,
+          "height": 854,
+          "start": 0,
+          "end": 1,
+          "duration": 1,
+          "totalFrames": 24,
+          "droppedFrames": 0,
+          "ended": true,
+          "error": null
+        }
+      }
+    },
+    {
+      "mode": "structure",
+      "base": {
+        "uploadFile": "depth-before-upload.mp4",
+        "upload": {
+          "sha256": "7e0fb00486ffa1b852d6a367e1d82b0a1e49232e27f45e3bce68040ad5c74f62",
+          "decodedSize": [
+            854,
+            480
+          ],
+          "rgb24Sha256": "a6b9e81082258e136d0d34161f511af3a4146ac68816aa0374902d4d7fe3f412",
+          "frames": 24,
+          "videoSeconds": 1,
+          "containerSeconds": 1.0,
+          "whiteBoxXYWH": [
+            86,
+            48,
+            227,
+            72
+          ],
+          "maxBoxDelta": 0
+        },
+        "resultFile": "structure-before.mp4",
+        "result": {
+          "sha256": "35ea33a4c3e008e8be6d3c778b51779f2c20a41aacb7f2767c81e2dfe75ab20c",
+          "decodedSize": [
+            854,
+            480
+          ],
+          "rgb24Sha256": "c2b09ca2d10856c10c69c6e07920152ca5832b47ad60295442bb8b813d5a6084",
+          "frames": 24,
+          "videoSeconds": 1,
+          "containerSeconds": 1.0
+        },
+        "playback": {
+          "sha256": "35ea33a4c3e008e8be6d3c778b51779f2c20a41aacb7f2767c81e2dfe75ab20c",
+          "width": 854,
+          "height": 480,
+          "start": 0,
+          "end": 1,
+          "duration": 1,
+          "totalFrames": 24,
+          "droppedFrames": 0,
+          "ended": true,
+          "error": null
+        }
+      },
+      "head": {
+        "uploadFile": "depth-after-upload.mp4",
+        "upload": {
+          "sha256": "2d39f856a5decf112decf4beb0d4a1c9c1b162c36ce4484bbbb3fb8458a4867d",
+          "decodedSize": [
+            480,
+            854
+          ],
+          "rgb24Sha256": "ec7ca7d54a8948f36c9f9e3cf59676f079400216e1c757a5f940c26b91ef2b4e",
+          "frames": 24,
+          "videoSeconds": 1,
+          "containerSeconds": 1.0,
+          "whiteBoxXYWH": [
+            48,
+            86,
+            128,
+            127
+          ],
+          "maxBoxDelta": 0
+        },
+        "resultFile": "structure-after.mp4",
+        "result": {
+          "sha256": "b5ea7809d8a46f1f1b3d3570e8ffdc162bd216c4c2f89f20889ac1244a5535ff",
+          "decodedSize": [
+            480,
+            854
+          ],
+          "rgb24Sha256": "090fa90a9830877dcbb93cdc0b4008142eaf5f011a5aa74ee7d3842b16872110",
+          "frames": 24,
+          "videoSeconds": 1,
+          "containerSeconds": 1.0
+        },
+        "playback": {
+          "sha256": "b5ea7809d8a46f1f1b3d3570e8ffdc162bd216c4c2f89f20889ac1244a5535ff",
+          "width": 480,
+          "height": 854,
+          "start": 0,
+          "end": 1,
+          "duration": 1,
+          "totalFrames": 24,
+          "droppedFrames": 0,
+          "ended": true,
+          "error": null
+        }
+      }
+    },
+    {
+      "mode": "subject-depth",
+      "base": {
+        "uploadFile": "depth-before-upload.mp4",
+        "upload": {
+          "sha256": "7e0fb00486ffa1b852d6a367e1d82b0a1e49232e27f45e3bce68040ad5c74f62",
+          "decodedSize": [
+            854,
+            480
+          ],
+          "rgb24Sha256": "a6b9e81082258e136d0d34161f511af3a4146ac68816aa0374902d4d7fe3f412",
+          "frames": 24,
+          "videoSeconds": 1,
+          "containerSeconds": 1.0,
+          "whiteBoxXYWH": [
+            86,
+            48,
+            227,
+            72
+          ],
+          "maxBoxDelta": 0
+        },
+        "resultFile": "subject-depth-before.mp4",
+        "result": {
+          "sha256": "29eafdd46dc9a6b2fa9ec23810d04ef47275c7a7aaf66e56bfb904ee0d71a3ff",
+          "decodedSize": [
+            854,
+            480
+          ],
+          "rgb24Sha256": "5369ff1001000ee1e4419f3e4eca016e8bc0c810ca2e7779a3204825775ea44a",
+          "frames": 24,
+          "videoSeconds": 1,
+          "containerSeconds": 1.0
+        },
+        "playback": {
+          "sha256": "29eafdd46dc9a6b2fa9ec23810d04ef47275c7a7aaf66e56bfb904ee0d71a3ff",
+          "width": 854,
+          "height": 480,
+          "start": 0,
+          "end": 1,
+          "duration": 1,
+          "totalFrames": 24,
+          "droppedFrames": 0,
+          "ended": true,
+          "error": null
+        }
+      },
+      "head": {
+        "uploadFile": "depth-after-upload.mp4",
+        "upload": {
+          "sha256": "2d39f856a5decf112decf4beb0d4a1c9c1b162c36ce4484bbbb3fb8458a4867d",
+          "decodedSize": [
+            480,
+            854
+          ],
+          "rgb24Sha256": "ec7ca7d54a8948f36c9f9e3cf59676f079400216e1c757a5f940c26b91ef2b4e",
+          "frames": 24,
+          "videoSeconds": 1,
+          "containerSeconds": 1.0,
+          "whiteBoxXYWH": [
+            48,
+            86,
+            128,
+            127
+          ],
+          "maxBoxDelta": 0
+        },
+        "resultFile": "subject-depth-after.mp4",
+        "result": {
+          "sha256": "aea7970c9866225ee7401cd66762aa48688342bf997726f6e65a529ea48eae69",
+          "decodedSize": [
+            480,
+            854
+          ],
+          "rgb24Sha256": "596eb16f317833ef0939bff9f60d70e29616737ea1ae82694f8b118f8f7f36e6",
+          "frames": 24,
+          "videoSeconds": 1,
+          "containerSeconds": 1.0
+        },
+        "playback": {
+          "sha256": "aea7970c9866225ee7401cd66762aa48688342bf997726f6e65a529ea48eae69",
+          "width": 480,
+          "height": 854,
+          "start": 0,
+          "end": 1,
+          "duration": 1,
+          "totalFrames": 24,
+          "droppedFrames": 0,
+          "ended": true,
+          "error": null
+        }
+      }
+    },
+    {
+      "mode": "mask",
+      "base": {
+        "uploadFile": "mask-before-upload.mp4",
+        "upload": {
+          "sha256": "df18fd5487106e10d9ffa6d8b975ff612aaa1c753b377a94a1fb3e9ea0e192b1",
+          "decodedSize": [
+            1280,
+            720
+          ],
+          "rgb24Sha256": "f344f3ff50e074ac630c5c509ea430e97e48da3f10aa2ec487324950d2dc03fb",
+          "frames": 24,
+          "videoSeconds": 1,
+          "containerSeconds": 1.0,
+          "whiteBoxXYWH": [
+            129,
+            72,
+            340,
+            108
+          ],
+          "maxBoxDelta": 0
+        },
+        "resultFile": "mask-before.mp4",
+        "result": {
+          "sha256": "d11e0dc7375ce47d056fc321c47a1280d72337e43f7770e0791a19111c64cb0d",
+          "decodedSize": [
+            1280,
+            720
+          ],
+          "rgb24Sha256": "e68c0306048eea8f2e5ea60d10c75a5ae7218a97a67592ad787307a03811246a",
+          "frames": 24,
+          "videoSeconds": 1,
+          "containerSeconds": 1.0,
+          "whiteBoxXYWH": [
+            129,
+            72,
+            340,
+            108
+          ],
+          "maxBoxDelta": 0
+        },
+        "playback": {
+          "sha256": "d11e0dc7375ce47d056fc321c47a1280d72337e43f7770e0791a19111c64cb0d",
+          "width": 1280,
+          "height": 720,
+          "start": 0,
+          "end": 1,
+          "duration": 1,
+          "totalFrames": 24,
+          "droppedFrames": 0,
+          "ended": true,
+          "error": null
+        }
+      },
+      "head": {
+        "uploadFile": "mask-after-upload.mp4",
+        "upload": {
+          "sha256": "04bcd0605bfe24b313c3215042363b8eb4e17cb276e3cdd67627dd8d51c9a6d5",
+          "decodedSize": [
+            720,
+            1280
+          ],
+          "rgb24Sha256": "89fa24917d1d37d5fe56ae6353ea3d39692bcb1e088058e8916fa5c1492662f7",
+          "frames": 24,
+          "videoSeconds": 1,
+          "containerSeconds": 1.0,
+          "whiteBoxXYWH": [
+            72,
+            128,
+            192,
+            192
+          ],
+          "maxBoxDelta": 0
+        },
+        "resultFile": "mask-after.mp4",
+        "result": {
+          "sha256": "484488a46580d1e7723ceddad35300fc8863489a4f5f7e7f6471cd2d439e7506",
+          "decodedSize": [
+            720,
+            1280
+          ],
+          "rgb24Sha256": "aff1baad33b009834d3b5c04d2fb9a946bfdb676030865a220cba76b64bde525",
+          "frames": 24,
+          "videoSeconds": 1,
+          "containerSeconds": 1.0,
+          "whiteBoxXYWH": [
+            72,
+            128,
+            192,
+            192
+          ],
+          "maxBoxDelta": 0
+        },
+        "playback": {
+          "sha256": "484488a46580d1e7723ceddad35300fc8863489a4f5f7e7f6471cd2d439e7506",
+          "width": 720,
+          "height": 1280,
+          "start": 0,
+          "end": 1,
+          "duration": 1,
+          "totalFrames": 24,
+          "droppedFrames": 0,
+          "ended": true,
+          "error": null
+        }
+      }
+    },
+    {
+      "mode": "black",
+      "base": {
+        "uploadFile": "black-before-upload.mp4",
+        "upload": {
+          "sha256": "7a02b9ff8c3d038efff6e04efd80b43ea24971fcea3346bba1c6fd4f7003dd97",
+          "decodedSize": [
+            1280,
+            720
+          ],
+          "rgb24Sha256": "0541b547c3ce5d4f51f41364dd8c32da13c661cdd321918f9470d631d752c8d7",
+          "frames": 24,
+          "videoSeconds": 1,
+          "containerSeconds": 1.0,
+          "aacSeconds": 0.981333,
+          "whiteBoxXYWH": [
+            477,
+            72,
+            107,
+            108
+          ],
+          "maxBoxDelta": 0
+        },
+        "resultFile": "black-before.mp4",
+        "result": {
+          "sha256": "4e36b9e9c4359c30bb86e0bfe53663329a64d8ca0cef5280561841401090f1f7",
+          "decodedSize": [
+            1280,
+            720
+          ],
+          "rgb24Sha256": "e38f4a69e5ee533dec7e728d8d71335db7cbf0d9c5a097fa48a47c6130a3c675",
+          "frames": 24,
+          "videoSeconds": 1,
+          "containerSeconds": 7.317333,
+          "aacSeconds": 7.317333,
+          "whiteBoxXYWH": [
+            478,
+            73,
+            105,
+            106
+          ],
+          "maxBoxDelta": 0
+        },
+        "playback": {
+          "sha256": "4e36b9e9c4359c30bb86e0bfe53663329a64d8ca0cef5280561841401090f1f7",
+          "width": 1280,
+          "height": 720,
+          "start": 0,
+          "end": 7.317333,
+          "duration": 7.317333,
+          "totalFrames": 24,
+          "droppedFrames": 0,
+          "ended": true,
+          "error": null
+        }
+      },
+      "head": {
+        "uploadFile": "black-after-upload.mp4",
+        "upload": {
+          "sha256": "fb768969f875237a7ca7a8b723c092efe7740f4bb602304c0300ce0396a34604",
+          "decodedSize": [
+            720,
+            1280
+          ],
+          "rgb24Sha256": "89fa24917d1d37d5fe56ae6353ea3d39692bcb1e088058e8916fa5c1492662f7",
+          "frames": 24,
+          "videoSeconds": 1,
+          "containerSeconds": 1.0,
+          "aacSeconds": 0.981333,
+          "whiteBoxXYWH": [
+            72,
+            128,
+            192,
+            192
+          ],
+          "maxBoxDelta": 0
+        },
+        "resultFile": "black-after.mp4",
+        "result": {
+          "sha256": "a272b7dd7af48b06a22acea2c5d5806f24c366db1eb1e834ff5ecb65f86f044c",
+          "decodedSize": [
+            720,
+            1280
+          ],
+          "rgb24Sha256": "38f76e48497f4b2428048a05e9597ddb818c53d3962255d7083e757544f29092",
+          "frames": 24,
+          "videoSeconds": 1,
+          "containerSeconds": 6.037333,
+          "aacSeconds": 6.037333,
+          "whiteBoxXYWH": [
+            73,
+            129,
+            190,
+            190
+          ],
+          "maxBoxDelta": 0
+        },
+        "playback": {
+          "sha256": "a272b7dd7af48b06a22acea2c5d5806f24c366db1eb1e834ff5ecb65f86f044c",
+          "width": 720,
+          "height": 1280,
+          "start": 0,
+          "end": 6.037333,
+          "duration": 6.037333,
+          "totalFrames": 24,
+          "droppedFrames": 0,
+          "ended": true,
+          "error": null
+        }
+      }
+    },
+    {
+      "mode": "blockout",
+      "base": {
+        "uploadFile": "blockout-before-upload.mp4",
+        "upload": {
+          "sha256": "68a5e7ef67490840baef46c7f920cc6c14730e3fac5160a90195afa153e16321",
+          "decodedSize": [
+            1280,
+            720
+          ],
+          "rgb24Sha256": "f344f3ff50e074ac630c5c509ea430e97e48da3f10aa2ec487324950d2dc03fb",
+          "frames": 24,
+          "videoSeconds": 1,
+          "containerSeconds": 1.0,
+          "whiteBoxXYWH": [
+            129,
+            72,
+            340,
+            108
+          ],
+          "maxBoxDelta": 0
+        },
+        "resultFile": "blockout-before.mp4",
+        "result": {
+          "sha256": "e7c2a475ce12a68192db781f1f97b2ee8135113ebf5ea1dbc1a68536ffc02401",
+          "decodedSize": [
+            1280,
+            720
+          ],
+          "rgb24Sha256": "ab391001a80e1c894b18e3fc5d3c79ab783bd72db5d745b35e109a41594b9c4e",
+          "frames": 24,
+          "videoSeconds": 1,
+          "containerSeconds": 1.0
+        },
+        "playback": {
+          "sha256": "e7c2a475ce12a68192db781f1f97b2ee8135113ebf5ea1dbc1a68536ffc02401",
+          "width": 1280,
+          "height": 720,
+          "start": 0,
+          "end": 1,
+          "duration": 1,
+          "totalFrames": 24,
+          "droppedFrames": 0,
+          "ended": true,
+          "error": null
+        },
+        "layoutSize": [
+          1280,
+          720
+        ],
+        "principalPointAllFrames": [
+          640.0,
+          360.0
+        ],
+        "layoutCardMoved": true,
+        "layoutSha256": "a8c6ce31a8d69e24124fcef8f0b957fdd4e82be1d596d0f4cbfbf0e03ac901e9"
+      },
+      "head": {
+        "uploadFile": "blockout-after-upload.mp4",
+        "upload": {
+          "sha256": "78cd9f1a3d00236560e3a66dc3c31d35a6d55410041ba1522806a5323cb3643e",
+          "decodedSize": [
+            720,
+            1280
+          ],
+          "rgb24Sha256": "89fa24917d1d37d5fe56ae6353ea3d39692bcb1e088058e8916fa5c1492662f7",
+          "frames": 24,
+          "videoSeconds": 1,
+          "containerSeconds": 1.0,
+          "whiteBoxXYWH": [
+            72,
+            128,
+            192,
+            192
+          ],
+          "maxBoxDelta": 0
+        },
+        "resultFile": "blockout-after.mp4",
+        "result": {
+          "sha256": "683dff77aeeabba7045b80807e605c2aeb30e1aaa2d7c9d42ff48273b1886dbb",
+          "decodedSize": [
+            720,
+            1280
+          ],
+          "rgb24Sha256": "1bb6eb3b7bad70f9bca79db4d58002de2139704798c5df9b2803c6ffd2ad483b",
+          "frames": 24,
+          "videoSeconds": 1,
+          "containerSeconds": 1.0
+        },
+        "playback": {
+          "sha256": "683dff77aeeabba7045b80807e605c2aeb30e1aaa2d7c9d42ff48273b1886dbb",
+          "width": 720,
+          "height": 1280,
+          "start": 0,
+          "end": 1,
+          "duration": 1,
+          "totalFrames": 24,
+          "droppedFrames": 0,
+          "ended": true,
+          "error": null
+        },
+        "layoutSize": [
+          720,
+          1280
+        ],
+        "principalPointAllFrames": [
+          360.0,
+          640.0
+        ],
+        "layoutCardMoved": false,
+        "layoutSha256": "8f2f6ec8ff3ff849976fa6a5087d8d8413d6423eba915febaa891aad1b892f2d"
+      }
+    }
+  ],
+  "pattern": {
+    "sha256": "2ac84dddae315031121859c1234e219e39e4e79d1207817f6861b8134c19f9ec",
+    "decodedSize": [
+      720,
+      1280
+    ],
+    "rgb24Sha256": "74db092a86b8db75121fe5302f82b7401bd6d2cb93e7bbaba5dd065250192897",
+    "frames": 24,
+    "videoSeconds": 1,
+    "containerSeconds": 1.0,
+    "whiteBoxXYWH": [
+      72,
+      128,
+      192,
+      192
+    ],
+    "maxBoxDelta": 0,
+    "codedSize": [
+      1280,
+      720
+    ],
+    "rotation": 90
+  },
+  "mediaSha256": {
+    "pattern.mp4": "2ac84dddae315031121859c1234e219e39e4e79d1207817f6861b8134c19f9ec",
+    "depth-before-upload.mp4": "7e0fb00486ffa1b852d6a367e1d82b0a1e49232e27f45e3bce68040ad5c74f62",
+    "depth-before.mp4": "06ed515d03b3e93f0d3b2152413953810d7de27cd5ea9787f54eff688c4f4bcb",
+    "depth-before.png": "64f602183c92f1a787fac6dc7c816af6b828b61046a3652fc205981bf1fa490f",
+    "depth-after-upload.mp4": "2d39f856a5decf112decf4beb0d4a1c9c1b162c36ce4484bbbb3fb8458a4867d",
+    "depth-after.mp4": "bbd155bb7b569fd53d51da8c4649b5ef9928bd90c0c261b09427dc3c64c8b21c",
+    "depth-after.png": "1fbea81ed1333e8b161b37a1384de4dfad407b32f6f2eea99f641b9056fff0d4",
+    "depth-setup.png": "e870519ed443c5297d79aa98b7e636169d2869c3e303641090ea1a73b661dd5f",
+    "structure-before.mp4": "35ea33a4c3e008e8be6d3c778b51779f2c20a41aacb7f2767c81e2dfe75ab20c",
+    "structure-before.png": "1e94a432a2bfa5ece08b08334c182e7953c46f4d22cf78950d0be9a96c77cb72",
+    "structure-after.mp4": "b5ea7809d8a46f1f1b3d3570e8ffdc162bd216c4c2f89f20889ac1244a5535ff",
+    "structure-after.png": "6823b918f229465e7550a9770cb86fc84dd439c20fdf893b5014714a6896a12c",
+    "structure-setup.png": "7341de6041dd00deff7207ed241f69fa5dc63ae8b4190bbae8b4827c7a6e09c0",
+    "subject-depth-before.mp4": "29eafdd46dc9a6b2fa9ec23810d04ef47275c7a7aaf66e56bfb904ee0d71a3ff",
+    "subject-depth-before.png": "946a836db83129e02a87d47672e9ced62828ebec1e764f0cf8eb7e84fc35fec8",
+    "subject-depth-after.mp4": "aea7970c9866225ee7401cd66762aa48688342bf997726f6e65a529ea48eae69",
+    "subject-depth-after.png": "1ee649686ead7a353a0ae63a8000f9ed487bfccc367005b98e24bc52bc8b618b",
+    "subject-depth-setup.png": "c51895e8470ca8dca4797f266dc6075e7c9b8d595bdc68abf95289749477cec5",
+    "mask-before-upload.mp4": "df18fd5487106e10d9ffa6d8b975ff612aaa1c753b377a94a1fb3e9ea0e192b1",
+    "mask-before.mp4": "d11e0dc7375ce47d056fc321c47a1280d72337e43f7770e0791a19111c64cb0d",
+    "mask-before.png": "645dcc7976f49ecd2525caef0f15941d16f6a9947222b1d49b90b7a9fd5be3c3",
+    "mask-after-upload.mp4": "04bcd0605bfe24b313c3215042363b8eb4e17cb276e3cdd67627dd8d51c9a6d5",
+    "mask-after.mp4": "484488a46580d1e7723ceddad35300fc8863489a4f5f7e7f6471cd2d439e7506",
+    "mask-after.png": "f744fdecf9413ef57b375df95d8af13134c7bfd6ff0ea58dec26375e8448055e",
+    "mask-setup.png": "69e5a9b4799af18f28776747d7b42665802a70dfd548c4203bfcb4877b4f87bc",
+    "black-before-upload.mp4": "7a02b9ff8c3d038efff6e04efd80b43ea24971fcea3346bba1c6fd4f7003dd97",
+    "black-before.mp4": "4e36b9e9c4359c30bb86e0bfe53663329a64d8ca0cef5280561841401090f1f7",
+    "black-before.png": "70ec7aff16079921594f68f0be3f62bd0b664e66a935cd8ed26de61365d60acc",
+    "black-after-upload.mp4": "fb768969f875237a7ca7a8b723c092efe7740f4bb602304c0300ce0396a34604",
+    "black-after.mp4": "a272b7dd7af48b06a22acea2c5d5806f24c366db1eb1e834ff5ecb65f86f044c",
+    "black-after.png": "25ec06d82613c970116831d59ba8dca3d645d13e89936d36ccd845ce6b6286a0",
+    "black-setup.png": "de98a3833fdd6d013dc87c4414825d54854b5b860401b10a1484dd448d716674",
+    "blockout-before-upload.mp4": "68a5e7ef67490840baef46c7f920cc6c14730e3fac5160a90195afa153e16321",
+    "blockout-before.mp4": "e7c2a475ce12a68192db781f1f97b2ee8135113ebf5ea1dbc1a68536ffc02401",
+    "blockout-before.png": "167f479f1ca880afc27c0b11af73d59cc1aa35c69ec0acd7ffa7f7ca6f79c378",
+    "blockout-before.json": "a8c6ce31a8d69e24124fcef8f0b957fdd4e82be1d596d0f4cbfbf0e03ac901e9",
+    "blockout-after-upload.mp4": "78cd9f1a3d00236560e3a66dc3c31d35a6d55410041ba1522806a5323cb3643e",
+    "blockout-after.mp4": "683dff77aeeabba7045b80807e605c2aeb30e1aaa2d7c9d42ff48273b1886dbb",
+    "blockout-after.png": "b2ec89062773cc7fa7b088e520721ff4ce5fcc7a7b6afb00fafa55f1d468ddd1",
+    "blockout-setup.png": "2d7d69cc098c5ad7da36d841308b8a520bd2d45995545764377380c346ca7ce2",
+    "blockout-after.json": "8f2f6ec8ff3ff849976fa6a5087d8d8413d6423eba915febaa891aad1b892f2d"
+  }
+}
