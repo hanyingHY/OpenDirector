@@ -1,0 +1,1023 @@
+{
+  "base": "23dd72ef647dd2ec00561cc7624f5f93b439f112",
+  "head": "1ce999a1682b9b4f9070860aa53587b47e24e7ec",
+  "diffSha256": "f1cf3134c9f8ee15bc39be262f3e08a2a9df4d175a2bf198439b047d6d47e233",
+  "method": "Chrome with the isolated creation server, empty model list, CPU FFmpeg. Play the downloaded output to the end and separately hover over the output node until the canvas video ends. Measure center RGB on the canvas and on FFmpeg RGB24 frames. Hash the ordered list of AAC packet timestamps, durations and payload SHA-256 values.",
+  "before": {
+    "revision": "23dd72ef647dd2ec00561cc7624f5f93b439f112",
+    "tree": "0f624dd5d08e8caaab210c3617fb6be67482ce54",
+    "captured_utc": "2026-12-31T03:32:08.887378+00:00",
+    "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+    "browser": "159.0.8154.113",
+    "sourceCommand": [
+      "ffmpeg",
+      "-nostdin",
+      "-v",
+      "error",
+      "-n",
+      "-f",
+      "lavfi",
+      "-i",
+      "color=c=blue:size=320x180:rate=8:duration=2",
+      "-f",
+      "lavfi",
+      "-i",
+      "sine=frequency=440:sample_rate=48000:duration=2",
+      "-vf",
+      "drawbox=color=red:t=fill:enable='eq(n,15)'",
+      "-c:v",
+      "libx264",
+      "-threads:v",
+      "1",
+      "-pix_fmt",
+      "yuv420p",
+      "-c:a",
+      "aac",
+      "pattern.mp4"
+    ],
+    "inputSha256": "32bb0532c80bd715ba82bb434a6a544b3364e4ccd81e203c4298e000e9707ae4",
+    "httpStatus": 202,
+    "durationMs": 2000,
+    "playback": {
+      "sha256": "21097000b4276ed9e739fa5ffe62301a59b7d4357541feb40fd99d44610bf622",
+      "width": 320,
+      "height": 180,
+      "start": 0,
+      "end": 2,
+      "duration": 2,
+      "totalFrames": 53,
+      "droppedFrames": 0,
+      "ended": true,
+      "error": null
+    },
+    "canvasEnd": {
+      "time": 2,
+      "duration": 2,
+      "ended": true,
+      "rgb": [
+        0,
+        0,
+        253
+      ]
+    },
+    "scripts": {
+      "OD15/browser/run.py": "63a9ef046890b927e19111a47eaa21d767533e0ca82c74fbe9da1b9c1d320a13",
+      "OD15/browser/capture.mjs": "0a1645671b73af18b4a1967fb8432f6dde23fbc5caf03bcff6d6777084d5334e",
+      "OD13/browser/run.py": "ccd821f782009db6acfc13d452766026dce0d786c2bf6197db2378d0daa4dc2c",
+      "OD12/browser/run.py": "3c55523706f2038fd77a6f5c5479b74d68814b814173c7b3a3624b4f89956ce4"
+    },
+    "tool": "video-frame-interpolation",
+    "parameters": {
+      "fps": 30
+    },
+    "status": "succeeded",
+    "modelCalls": [],
+    "input": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 320,
+          "height": 180,
+          "avg_frame_rate": "8/1",
+          "start_time": "0.000000",
+          "duration": "2.000000",
+          "nb_read_frames": "16"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 1,
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "duration": "2.000000",
+          "nb_read_frames": "94"
+        }
+      ],
+      "format": {
+        "duration": "2.000000"
+      },
+      "aacPacketCount": 95,
+      "aacPacketsSha256": "8813ed1a539a1c36a2eaab0fd379a16525d96ce3535b8f76d8db77edf6642993",
+      "rgb24Sha256": "3f438b1f9659bebbc273c6a9f5a8d776265592b0f261991804c9b6c5d1c02f0f",
+      "centerRgb": [
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          253,
+          0,
+          0
+        ]
+      ],
+      "redFramesZeroBased": [
+        15
+      ]
+    },
+    "output": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 320,
+          "height": 180,
+          "avg_frame_rate": "30/1",
+          "start_time": "0.000000",
+          "duration": "1.766667",
+          "nb_read_frames": "53"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 1,
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "duration": "2.000000",
+          "nb_read_frames": "94"
+        }
+      ],
+      "format": {
+        "duration": "2.000000"
+      },
+      "aacPacketCount": 95,
+      "aacPacketsSha256": "8813ed1a539a1c36a2eaab0fd379a16525d96ce3535b8f76d8db77edf6642993",
+      "rgb24Sha256": "dcc2eb1350c95a424000a96fc7e5865df23f380757fa5372a6bc5dd448f41d2b",
+      "centerRgb": [
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ]
+      ],
+      "redFramesZeroBased": []
+    },
+    "screenshotSha256": "f19c5eb1af936f9637b6c4767f15e7c788f8466c68fed99534701a12803df503"
+  },
+  "after": {
+    "revision": "1ce999a1682b9b4f9070860aa53587b47e24e7ec",
+    "tree": "33332e1795c26112787523a4f1e19c0f841df74b",
+    "captured_utc": "2026-12-31T03:32:50.770057+00:00",
+    "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+    "browser": "159.0.8154.113",
+    "sourceCommand": [
+      "ffmpeg",
+      "-nostdin",
+      "-v",
+      "error",
+      "-n",
+      "-f",
+      "lavfi",
+      "-i",
+      "color=c=blue:size=320x180:rate=8:duration=2",
+      "-f",
+      "lavfi",
+      "-i",
+      "sine=frequency=440:sample_rate=48000:duration=2",
+      "-vf",
+      "drawbox=color=red:t=fill:enable='eq(n,15)'",
+      "-c:v",
+      "libx264",
+      "-threads:v",
+      "1",
+      "-pix_fmt",
+      "yuv420p",
+      "-c:a",
+      "aac",
+      "pattern.mp4"
+    ],
+    "inputSha256": "32bb0532c80bd715ba82bb434a6a544b3364e4ccd81e203c4298e000e9707ae4",
+    "httpStatus": 202,
+    "durationMs": 2000,
+    "playback": {
+      "sha256": "e4740abf7beb09c58171b5443221297e9843ad17e403657de54fecf9c3928d28",
+      "width": 320,
+      "height": 180,
+      "start": 0,
+      "end": 2,
+      "duration": 2,
+      "totalFrames": 60,
+      "droppedFrames": 0,
+      "ended": true,
+      "error": null
+    },
+    "canvasEnd": {
+      "time": 2,
+      "duration": 2,
+      "ended": true,
+      "rgb": [
+        254,
+        0,
+        0
+      ]
+    },
+    "scripts": {
+      "OD15/browser/run.py": "63a9ef046890b927e19111a47eaa21d767533e0ca82c74fbe9da1b9c1d320a13",
+      "OD15/browser/capture.mjs": "0a1645671b73af18b4a1967fb8432f6dde23fbc5caf03bcff6d6777084d5334e",
+      "OD13/browser/run.py": "ccd821f782009db6acfc13d452766026dce0d786c2bf6197db2378d0daa4dc2c",
+      "OD12/browser/run.py": "3c55523706f2038fd77a6f5c5479b74d68814b814173c7b3a3624b4f89956ce4"
+    },
+    "tool": "video-frame-interpolation",
+    "parameters": {
+      "fps": 30
+    },
+    "status": "succeeded",
+    "modelCalls": [],
+    "input": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 320,
+          "height": 180,
+          "avg_frame_rate": "8/1",
+          "start_time": "0.000000",
+          "duration": "2.000000",
+          "nb_read_frames": "16"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 1,
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "duration": "2.000000",
+          "nb_read_frames": "94"
+        }
+      ],
+      "format": {
+        "duration": "2.000000"
+      },
+      "aacPacketCount": 95,
+      "aacPacketsSha256": "8813ed1a539a1c36a2eaab0fd379a16525d96ce3535b8f76d8db77edf6642993",
+      "rgb24Sha256": "3f438b1f9659bebbc273c6a9f5a8d776265592b0f261991804c9b6c5d1c02f0f",
+      "centerRgb": [
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          253,
+          0,
+          0
+        ]
+      ],
+      "redFramesZeroBased": [
+        15
+      ]
+    },
+    "output": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 320,
+          "height": 180,
+          "avg_frame_rate": "30/1",
+          "start_time": "0.000000",
+          "duration": "2.000000",
+          "nb_read_frames": "60"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 1,
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "duration": "2.000000",
+          "nb_read_frames": "94"
+        }
+      ],
+      "format": {
+        "duration": "2.000000"
+      },
+      "aacPacketCount": 95,
+      "aacPacketsSha256": "8813ed1a539a1c36a2eaab0fd379a16525d96ce3535b8f76d8db77edf6642993",
+      "rgb24Sha256": "c27488d09f05926f5f8108e2556970886c3bff1b100567d4aa5d210555e7ee31",
+      "centerRgb": [
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          0,
+          0,
+          254
+        ],
+        [
+          253,
+          0,
+          0
+        ],
+        [
+          253,
+          0,
+          0
+        ],
+        [
+          253,
+          0,
+          0
+        ],
+        [
+          253,
+          0,
+          0
+        ],
+        [
+          253,
+          0,
+          0
+        ]
+      ],
+      "redFramesZeroBased": [
+        55,
+        56,
+        57,
+        58,
+        59
+      ]
+    },
+    "screenshotSha256": "6c86870aa7ff447a20bc059df045fd1ca5155c78c7820a9117a39d9f29ca3c51"
+  }
+}

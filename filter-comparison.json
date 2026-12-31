@@ -1,0 +1,1177 @@
+{
+  "scope": "Windows CPU, single-thread, 96x64 FFmpeg filter checks. All fixtures generated with FFmpeg 9.0.2. FFmpeg N-109970 does not include libx264. Cross-version raw RGB24 filter checks exclude encoding. Additional MP4 checks use FFmpeg 7.1 to encode and FFprobe/FFmpeg 9.0.2 for inspection.",
+  "start": "2026-12-31T09:23:33+08:00",
+  "graph": "split[time][video];[time]fps={fps}:round=up[clock];[video]tpad=stop_mode=clone:stop=2,minterpolate=fps={fps}:mi_mode=mci:mc_mode=aobmc:vsbmc=1[motion];[motion][clock]blend=shortest=1",
+  "interpreter": "3.14.8",
+  "measureSha256": "27a8c309842e86270d59ddbaffde22e86b707c0a0bdf100c34b56868e03996d5",
+  "timingSha256": "849870215f4a9143f387598b9afaffeaf400edeadd49e3427f42ffc31c14aba3",
+  "ffmpegVersions": {
+    "ff9": {
+      "version": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+      "avfilter": "libavfilter    12.  1.102 / 12.  1.102",
+      "exeSha256": "589e50b766d251afdf181dd664d40bd94407e200b019989fd7468c7d118a28d0"
+    },
+    "ff7": {
+      "version": "ffmpeg version 7.1-essentials_build-www.gyan.dev Copyright (c) 2000-2024 the FFmpeg developers",
+      "avfilter": "libavfilter    10.  4.100 / 10.  4.100",
+      "exeSha256": "2ce797a0f88d7f067180338fb227f7b1928ea727bd9a4d7a1d022f7c52af71a3"
+    },
+    "ff6dev": {
+      "version": "ffmpeg version N-109970-g7dc0944ce2-ffmpeg-windows-build-helpers Copyright (c) 2000-2023 the FFmpeg developers",
+      "avfilter": "libavfilter     9.  4.100 /  9.  4.100",
+      "exeSha256": "f1436b67be6f288367459d6b861fea5f650b56c2dfc80c4cb11de1507c139c92"
+    }
+  },
+  "fields": {
+    "rawFrames": "unencoded filter RGB24 frame count",
+    "lastRed": "red channel at center of final RGB24 frame",
+    "hash": "sha256 of all RGB24 frames before encoding",
+    "lastDecodeTime": "showinfo duration_time of final decoded frame passed to filters (seconds)"
+  },
+  "cases": [
+    {
+      "source": {
+        "name": "24-equal",
+        "rate": "24",
+        "seconds": "2",
+        "last": 47,
+        "audio": "2",
+        "targets": [
+          30,
+          60
+        ]
+      },
+      "bytesSha256": "7c5945ff85ea78d7ec47dc0da82034371454ca7943b1a249bff686ae374fd717",
+      "rates": {
+        "30": {
+          "ff9": {
+            "rawFrames": 60,
+            "lastRed": 253,
+            "hash": "f6a3ca86f6c1b3518b91e7b7d2fbee887752a3470df7fe6c529bb32699e2ce99"
+          },
+          "ff7": {
+            "rawFrames": 60,
+            "lastRed": 253,
+            "hash": "f6a3ca86f6c1b3518b91e7b7d2fbee887752a3470df7fe6c529bb32699e2ce99",
+            "mp4": {
+              "frames": 60,
+              "lastRGB": [
+                253,
+                0,
+                0
+              ],
+              "seconds": "2.000000",
+              "audioMatched": true
+            }
+          },
+          "ff6dev": {
+            "rawFrames": 60,
+            "lastRed": 253,
+            "hash": "f6a3ca86f6c1b3518b91e7b7d2fbee887752a3470df7fe6c529bb32699e2ce99"
+          }
+        },
+        "60": {
+          "ff9": {
+            "rawFrames": 120,
+            "lastRed": 253,
+            "hash": "e623fac6fcc930e9c89f05f01d16e25fa868f5968445420010d7d0bdfb75d989"
+          },
+          "ff7": {
+            "rawFrames": 120,
+            "lastRed": 253,
+            "hash": "e623fac6fcc930e9c89f05f01d16e25fa868f5968445420010d7d0bdfb75d989",
+            "mp4": {
+              "frames": 120,
+              "lastRGB": [
+                253,
+                0,
+                0
+              ],
+              "seconds": "2.000000",
+              "audioMatched": true
+            }
+          },
+          "ff6dev": {
+            "rawFrames": 120,
+            "lastRed": 253,
+            "hash": "e623fac6fcc930e9c89f05f01d16e25fa868f5968445420010d7d0bdfb75d989"
+          }
+        }
+      }
+    },
+    {
+      "source": {
+        "name": "8-equal",
+        "rate": "8",
+        "seconds": "2",
+        "last": 15,
+        "audio": "2",
+        "targets": [
+          30,
+          60
+        ]
+      },
+      "bytesSha256": "c8d02f824a378ee2b5ed84d1c112bef76ce9384c4d0185e7eed990bfc0f8b021",
+      "rates": {
+        "30": {
+          "ff9": {
+            "rawFrames": 60,
+            "lastRed": 253,
+            "hash": "6eab3c2e0c1f98983970f66204b5cab486fbcd197d39b55b2a7b7d97e0254eb7"
+          },
+          "ff7": {
+            "rawFrames": 60,
+            "lastRed": 253,
+            "hash": "6eab3c2e0c1f98983970f66204b5cab486fbcd197d39b55b2a7b7d97e0254eb7",
+            "mp4": {
+              "frames": 60,
+              "lastRGB": [
+                253,
+                0,
+                0
+              ],
+              "seconds": "2.000000",
+              "audioMatched": true
+            }
+          },
+          "ff6dev": {
+            "rawFrames": 60,
+            "lastRed": 253,
+            "hash": "6eab3c2e0c1f98983970f66204b5cab486fbcd197d39b55b2a7b7d97e0254eb7"
+          }
+        },
+        "60": {
+          "ff9": {
+            "rawFrames": 120,
+            "lastRed": 253,
+            "hash": "fe3afc0d0dc823223064700cab6fb97cb42dabee0ca968d56f668d91bf59a17a"
+          },
+          "ff7": {
+            "rawFrames": 120,
+            "lastRed": 253,
+            "hash": "fe3afc0d0dc823223064700cab6fb97cb42dabee0ca968d56f668d91bf59a17a",
+            "mp4": {
+              "frames": 120,
+              "lastRGB": [
+                253,
+                0,
+                0
+              ],
+              "seconds": "2.000000",
+              "audioMatched": true
+            }
+          },
+          "ff6dev": {
+            "rawFrames": 120,
+            "lastRed": 253,
+            "hash": "fe3afc0d0dc823223064700cab6fb97cb42dabee0ca968d56f668d91bf59a17a"
+          }
+        }
+      }
+    },
+    {
+      "source": {
+        "name": "short-audio",
+        "rate": "24",
+        "seconds": "1",
+        "last": 23,
+        "audio": "0.5",
+        "targets": [
+          30
+        ]
+      },
+      "bytesSha256": "9a851c4e94645bc4070eca68eb54fe2aee8dc65c74d9da41290cc829810f2dbc",
+      "rates": {
+        "30": {
+          "ff9": {
+            "rawFrames": 30,
+            "lastRed": 253,
+            "hash": "e2c5ee9d0f26e21ab819abdccabecd928bd54bc4986af1e29b053d7573e3c221"
+          },
+          "ff7": {
+            "rawFrames": 30,
+            "lastRed": 253,
+            "hash": "e2c5ee9d0f26e21ab819abdccabecd928bd54bc4986af1e29b053d7573e3c221",
+            "mp4": {
+              "frames": 30,
+              "lastRGB": [
+                253,
+                0,
+                0
+              ],
+              "seconds": "1.000000",
+              "audioMatched": true
+            }
+          },
+          "ff6dev": {
+            "rawFrames": 30,
+            "lastRed": 253,
+            "hash": "e2c5ee9d0f26e21ab819abdccabecd928bd54bc4986af1e29b053d7573e3c221"
+          }
+        }
+      }
+    },
+    {
+      "source": {
+        "name": "long-audio",
+        "rate": "24",
+        "seconds": "1",
+        "last": 23,
+        "audio": "1.8",
+        "targets": [
+          30
+        ]
+      },
+      "bytesSha256": "166eaf9fcf408dfda4d632bed5eb8309c82ce046ddb1002dd760d947390e9232",
+      "rates": {
+        "30": {
+          "ff9": {
+            "rawFrames": 30,
+            "lastRed": 253,
+            "hash": "e2c5ee9d0f26e21ab819abdccabecd928bd54bc4986af1e29b053d7573e3c221"
+          },
+          "ff7": {
+            "rawFrames": 30,
+            "lastRed": 253,
+            "hash": "e2c5ee9d0f26e21ab819abdccabecd928bd54bc4986af1e29b053d7573e3c221",
+            "mp4": {
+              "frames": 30,
+              "lastRGB": [
+                253,
+                0,
+                0
+              ],
+              "seconds": "1.000000",
+              "audioMatched": true
+            }
+          },
+          "ff6dev": {
+            "rawFrames": 30,
+            "lastRed": 253,
+            "hash": "e2c5ee9d0f26e21ab819abdccabecd928bd54bc4986af1e29b053d7573e3c221"
+          }
+        }
+      }
+    },
+    {
+      "source": {
+        "name": "no-audio",
+        "rate": "24",
+        "seconds": "1",
+        "last": 23,
+        "targets": [
+          30
+        ]
+      },
+      "bytesSha256": "90c416a0736e190535ebc45eac9a14c6c2dd83687392b19c212f7b8fac4cbae9",
+      "rates": {
+        "30": {
+          "ff9": {
+            "rawFrames": 30,
+            "lastRed": 253,
+            "hash": "e2c5ee9d0f26e21ab819abdccabecd928bd54bc4986af1e29b053d7573e3c221"
+          },
+          "ff7": {
+            "rawFrames": 30,
+            "lastRed": 253,
+            "hash": "e2c5ee9d0f26e21ab819abdccabecd928bd54bc4986af1e29b053d7573e3c221",
+            "mp4": {
+              "frames": 30,
+              "lastRGB": [
+                253,
+                0,
+                0
+              ],
+              "seconds": "1.000000",
+              "audioMatched": true
+            }
+          },
+          "ff6dev": {
+            "rawFrames": 30,
+            "lastRed": 253,
+            "hash": "e2c5ee9d0f26e21ab819abdccabecd928bd54bc4986af1e29b053d7573e3c221"
+          }
+        }
+      }
+    },
+    {
+      "source": {
+        "name": "one",
+        "rate": "24",
+        "seconds": "1",
+        "last": 0,
+        "select": "trim=end_frame=1",
+        "targets": [
+          30
+        ]
+      },
+      "bytesSha256": "715fe90c2a41b86d878965c56aeb40b7de6751f5e229795f3be59444a7be833d",
+      "rates": {
+        "30": {
+          "ff9": {
+            "rawFrames": 2,
+            "lastRed": 253,
+            "hash": "ecebca3e917c3e139b90d6e763e9b2b0ca2677c7c32ee635c750372e8074442a"
+          },
+          "ff7": {
+            "rawFrames": 2,
+            "lastRed": 253,
+            "hash": "ecebca3e917c3e139b90d6e763e9b2b0ca2677c7c32ee635c750372e8074442a",
+            "mp4": {
+              "frames": 2,
+              "lastRGB": [
+                253,
+                0,
+                0
+              ],
+              "seconds": "0.066667",
+              "audioMatched": true
+            }
+          },
+          "ff6dev": {
+            "rawFrames": 2,
+            "lastRed": 253,
+            "hash": "ecebca3e917c3e139b90d6e763e9b2b0ca2677c7c32ee635c750372e8074442a"
+          }
+        }
+      }
+    },
+    {
+      "source": {
+        "name": "two",
+        "rate": "24",
+        "seconds": "1",
+        "last": 1,
+        "select": "trim=end_frame=2",
+        "audio": "0.25",
+        "targets": [
+          30
+        ]
+      },
+      "bytesSha256": "1ef226312f3433f0beb9294140587f7d34fbd612c8d01c4cdcbccde674424a26",
+      "rates": {
+        "30": {
+          "ff9": {
+            "rawFrames": 3,
+            "lastRed": 253,
+            "hash": "8dc4627998a20b18bdddda4b819ca1901ea9b4c4ae8fc63ade6195b705938883"
+          },
+          "ff7": {
+            "rawFrames": 3,
+            "lastRed": 253,
+            "hash": "8dc4627998a20b18bdddda4b819ca1901ea9b4c4ae8fc63ade6195b705938883",
+            "mp4": {
+              "frames": 3,
+              "lastRGB": [
+                253,
+                0,
+                0
+              ],
+              "seconds": "0.100000",
+              "audioMatched": true
+            }
+          },
+          "ff6dev": {
+            "rawFrames": 3,
+            "lastRed": 253,
+            "hash": "8dc4627998a20b18bdddda4b819ca1901ea9b4c4ae8fc63ade6195b705938883"
+          }
+        }
+      }
+    },
+    {
+      "source": {
+        "name": "fractional-24",
+        "rate": "24000/1001",
+        "seconds": "1",
+        "last": 23,
+        "targets": [
+          30
+        ]
+      },
+      "bytesSha256": "bcf8077c951a3d8bc37f42fb038976c64f3b07a464d8b2128a6a44fc262aac21",
+      "rates": {
+        "30": {
+          "ff9": {
+            "rawFrames": 31,
+            "lastRed": 253,
+            "hash": "66c9fd0a3e9bfde025e6a09199c26aaeae049e2c5765d7e6cd00a76fd951f9d7"
+          },
+          "ff7": {
+            "rawFrames": 31,
+            "lastRed": 253,
+            "hash": "66c9fd0a3e9bfde025e6a09199c26aaeae049e2c5765d7e6cd00a76fd951f9d7",
+            "mp4": {
+              "frames": 31,
+              "lastRGB": [
+                253,
+                0,
+                0
+              ],
+              "seconds": "1.033333",
+              "audioMatched": true
+            }
+          },
+          "ff6dev": {
+            "rawFrames": 31,
+            "lastRed": 253,
+            "hash": "66c9fd0a3e9bfde025e6a09199c26aaeae049e2c5765d7e6cd00a76fd951f9d7"
+          }
+        }
+      }
+    },
+    {
+      "source": {
+        "name": "fractional-30",
+        "rate": "30000/1001",
+        "seconds": "1",
+        "last": 29,
+        "targets": [
+          60
+        ]
+      },
+      "bytesSha256": "ff6345cf75b507f4c7d3759caf2eeb1f917b4a3fc0345c7fcc8c215c88a56f43",
+      "rates": {
+        "60": {
+          "ff9": {
+            "rawFrames": 61,
+            "lastRed": 253,
+            "hash": "6a3b67538e85648b0ffce2bba0577938a51005d16a893776aba1739a0dca2637"
+          },
+          "ff7": {
+            "rawFrames": 61,
+            "lastRed": 253,
+            "hash": "6a3b67538e85648b0ffce2bba0577938a51005d16a893776aba1739a0dca2637",
+            "mp4": {
+              "frames": 61,
+              "lastRGB": [
+                253,
+                0,
+                0
+              ],
+              "seconds": "1.016667",
+              "audioMatched": true
+            }
+          },
+          "ff6dev": {
+            "rawFrames": 61,
+            "lastRed": 253,
+            "hash": "6a3b67538e85648b0ffce2bba0577938a51005d16a893776aba1739a0dca2637"
+          }
+        }
+      }
+    },
+    {
+      "source": {
+        "name": "offset",
+        "rate": "8",
+        "seconds": "1",
+        "last": 7,
+        "audio": "1.8",
+        "select": "setpts=PTS+0.25/TB",
+        "targets": [
+          30
+        ]
+      },
+      "bytesSha256": "ebab83a8151fc38d06acc7870dab2202ca4f649da2a8620de58fbe2198b4e9c1",
+      "rates": {
+        "30": {
+          "ff9": {
+            "rawFrames": 30,
+            "lastRed": 253,
+            "hash": "f5d77a85fcfa800ad61dcdeb5e67f658f67fd5aba1a337c5610c6eb51c6aeb1e"
+          },
+          "ff7": {
+            "rawFrames": 30,
+            "lastRed": 253,
+            "hash": "f5d77a85fcfa800ad61dcdeb5e67f658f67fd5aba1a337c5610c6eb51c6aeb1e",
+            "mp4": {
+              "frames": 30,
+              "lastRGB": [
+                253,
+                0,
+                0
+              ],
+              "seconds": "1.000000",
+              "audioMatched": true
+            }
+          },
+          "ff6dev": {
+            "rawFrames": 30,
+            "lastRed": 253,
+            "hash": "f5d77a85fcfa800ad61dcdeb5e67f658f67fd5aba1a337c5610c6eb51c6aeb1e"
+          }
+        }
+      }
+    },
+    {
+      "source": {
+        "name": "vfr",
+        "rate": "10",
+        "seconds": "1",
+        "last": 3,
+        "select": "select='eq(n,0)+eq(n,1)+eq(n,4)+eq(n,8)'",
+        "audio": "1.8",
+        "bframes": 0,
+        "targets": [
+          30
+        ]
+      },
+      "bytesSha256": "7f1240ff4e3cf4421949f8dd4a9d4b966b38307e80ecfcc96406c8b16e6e74d9",
+      "rates": {
+        "30": {
+          "ff9": {
+            "rawFrames": 27,
+            "lastRed": 253,
+            "hash": "98cb369f12e8d67dd40269b2751120f1fd478f2aa926a8596e8d80c93c4bf572",
+            "lastDecodeTime": 0.1,
+            "lastPtsTime": 0.8,
+            "fpsOnlyFrames": 27
+          },
+          "ff7": {
+            "rawFrames": 27,
+            "lastRed": 253,
+            "hash": "98cb369f12e8d67dd40269b2751120f1fd478f2aa926a8596e8d80c93c4bf572",
+            "lastDecodeTime": 0.1,
+            "lastPtsTime": 0.8,
+            "fpsOnlyFrames": 27,
+            "mp4": {
+              "frames": 27,
+              "lastRGB": [
+                253,
+                0,
+                0
+              ],
+              "seconds": "0.900000",
+              "audioMatched": true
+            }
+          },
+          "ff6dev": {
+            "rawFrames": 27,
+            "lastRed": 253,
+            "hash": "98cb369f12e8d67dd40269b2751120f1fd478f2aa926a8596e8d80c93c4bf572",
+            "lastDecodeTime": 0.1,
+            "lastPtsTime": 0.8,
+            "fpsOnlyFrames": 27
+          }
+        }
+      }
+    },
+    {
+      "source": {
+        "name": "vfr-B",
+        "rate": "10",
+        "seconds": "1",
+        "last": 3,
+        "select": "select='eq(n,0)+eq(n,1)+eq(n,4)+eq(n,8)'",
+        "audio": "1.8",
+        "bframes": 3,
+        "targets": [
+          30
+        ]
+      },
+      "bytesSha256": "82de856667281eee626eb93e2848525bf5bc1ccea617cd869518211de05c1628",
+      "rates": {
+        "30": {
+          "ff9": {
+            "rawFrames": 33,
+            "lastRed": 253,
+            "hash": "f5397641636f4913b6afc34bd6b1b1b586b215cf1385c807f193bddcd09b9f2e",
+            "lastDecodeTime": 0.3,
+            "lastPtsTime": 0.8,
+            "fpsOnlyFrames": 33
+          },
+          "ff7": {
+            "rawFrames": 27,
+            "lastRed": 253,
+            "hash": "98cb369f12e8d67dd40269b2751120f1fd478f2aa926a8596e8d80c93c4bf572",
+            "lastDecodeTime": 0.1,
+            "lastPtsTime": 0.8,
+            "fpsOnlyFrames": 27,
+            "mp4": {
+              "frames": 27,
+              "lastRGB": [
+                253,
+                0,
+                0
+              ],
+              "seconds": "0.900000",
+              "audioMatched": true
+            }
+          },
+          "ff6dev": {
+            "rawFrames": 27,
+            "lastRed": 253,
+            "hash": "98cb369f12e8d67dd40269b2751120f1fd478f2aa926a8596e8d80c93c4bf572",
+            "lastDecodeTime": 0.1,
+            "lastPtsTime": 0.8,
+            "fpsOnlyFrames": 27
+          }
+        }
+      }
+    },
+    {
+      "source": {
+        "name": "webm",
+        "rate": "24",
+        "seconds": "1",
+        "last": 23,
+        "webm": true,
+        "targets": [
+          30
+        ]
+      },
+      "bytesSha256": "76d108c7bf0e3a1f62311e49baf8abd4b19367765e130e36e8b3411d7bb5e4ea",
+      "rates": {
+        "30": {
+          "ff9": {
+            "rawFrames": 30,
+            "lastRed": 253,
+            "hash": "e2c5ee9d0f26e21ab819abdccabecd928bd54bc4986af1e29b053d7573e3c221"
+          },
+          "ff7": {
+            "rawFrames": 30,
+            "lastRed": 253,
+            "hash": "e2c5ee9d0f26e21ab819abdccabecd928bd54bc4986af1e29b053d7573e3c221",
+            "mp4": {
+              "frames": 30,
+              "lastRGB": [
+                253,
+                0,
+                0
+              ],
+              "seconds": "1.000000",
+              "audioMatched": true
+            }
+          },
+          "ff6dev": {
+            "rawFrames": 30,
+            "lastRed": 253,
+            "hash": "e2c5ee9d0f26e21ab819abdccabecd928bd54bc4986af1e29b053d7573e3c221"
+          }
+        }
+      }
+    },
+    {
+      "source": {
+        "name": "moving",
+        "rate": "8",
+        "seconds": "1",
+        "last": 7,
+        "moving": true,
+        "targets": [
+          30
+        ]
+      },
+      "bytesSha256": "23de33d37c408526dbc814b037c711ca7b124aab5fe6aef10ca513f6c54d32c8",
+      "rates": {
+        "30": {
+          "ff9": {
+            "rawFrames": 30,
+            "lastRed": 253,
+            "hash": "5621020db24660573b9cb7dd2dc4fd62a94db52eb187733633059344d2552bb3"
+          },
+          "ff7": {
+            "rawFrames": 30,
+            "lastRed": 253,
+            "hash": "5621020db24660573b9cb7dd2dc4fd62a94db52eb187733633059344d2552bb3",
+            "mp4": {
+              "frames": 30,
+              "lastRGB": [
+                253,
+                0,
+                0
+              ],
+              "seconds": "1.000000",
+              "audioMatched": true
+            }
+          },
+          "ff6dev": {
+            "rawFrames": 30,
+            "lastRed": 253,
+            "hash": "5621020db24660573b9cb7dd2dc4fd62a94db52eb187733633059344d2552bb3"
+          }
+        }
+      }
+    },
+    {
+      "source": {
+        "name": "offset-1-1",
+        "rate": "24",
+        "seconds": "1",
+        "last": 0,
+        "audio": "1",
+        "select": "trim=end_frame=1,setpts=PTS+1",
+        "targets": [
+          30,
+          60
+        ]
+      },
+      "bytesSha256": "519141047165c0285bd87f2504ca3eeef0bbfed069ce29aa8a4bd45a99c1ee47",
+      "rates": {
+        "30": {
+          "ff9": {
+            "rawFrames": 2,
+            "lastRed": 253,
+            "hash": "ecebca3e917c3e139b90d6e763e9b2b0ca2677c7c32ee635c750372e8074442a"
+          },
+          "ff7": {
+            "rawFrames": 2,
+            "lastRed": 253,
+            "hash": "ecebca3e917c3e139b90d6e763e9b2b0ca2677c7c32ee635c750372e8074442a",
+            "mp4": {
+              "frames": 2,
+              "lastRGB": [
+                253,
+                0,
+                0
+              ],
+              "seconds": "0.066667",
+              "audioMatched": true
+            }
+          },
+          "ff6dev": {
+            "rawFrames": 2,
+            "lastRed": 253,
+            "hash": "ecebca3e917c3e139b90d6e763e9b2b0ca2677c7c32ee635c750372e8074442a"
+          }
+        },
+        "60": {
+          "ff9": {
+            "rawFrames": 2,
+            "lastRed": 253,
+            "hash": "ecebca3e917c3e139b90d6e763e9b2b0ca2677c7c32ee635c750372e8074442a"
+          },
+          "ff7": {
+            "rawFrames": 2,
+            "lastRed": 253,
+            "hash": "ecebca3e917c3e139b90d6e763e9b2b0ca2677c7c32ee635c750372e8074442a",
+            "mp4": {
+              "frames": 2,
+              "lastRGB": [
+                253,
+                0,
+                0
+              ],
+              "seconds": "0.033333",
+              "audioMatched": true
+            }
+          },
+          "ff6dev": {
+            "rawFrames": 2,
+            "lastRed": 253,
+            "hash": "ecebca3e917c3e139b90d6e763e9b2b0ca2677c7c32ee635c750372e8074442a"
+          }
+        }
+      }
+    },
+    {
+      "source": {
+        "name": "offset-2-1",
+        "rate": "24",
+        "seconds": "1",
+        "last": 1,
+        "audio": "1",
+        "select": "trim=end_frame=2,setpts=PTS+1",
+        "targets": [
+          30,
+          60
+        ]
+      },
+      "bytesSha256": "4f8a13a013b9d5b0b89df93688a9041b8c987fb95402377ecf1a5d99d885ad1c",
+      "rates": {
+        "30": {
+          "ff9": {
+            "rawFrames": 3,
+            "lastRed": 253,
+            "hash": "8dc4627998a20b18bdddda4b819ca1901ea9b4c4ae8fc63ade6195b705938883"
+          },
+          "ff7": {
+            "rawFrames": 3,
+            "lastRed": 253,
+            "hash": "8dc4627998a20b18bdddda4b819ca1901ea9b4c4ae8fc63ade6195b705938883",
+            "mp4": {
+              "frames": 3,
+              "lastRGB": [
+                253,
+                0,
+                0
+              ],
+              "seconds": "0.100000",
+              "audioMatched": true
+            }
+          },
+          "ff6dev": {
+            "rawFrames": 3,
+            "lastRed": 253,
+            "hash": "8dc4627998a20b18bdddda4b819ca1901ea9b4c4ae8fc63ade6195b705938883"
+          }
+        },
+        "60": {
+          "ff9": {
+            "rawFrames": 5,
+            "lastRed": 253,
+            "hash": "f48cec391dafa86060d5cedb48ce619b6daa6408b7cd9654c1b17c40a2c921ed"
+          },
+          "ff7": {
+            "rawFrames": 5,
+            "lastRed": 253,
+            "hash": "f48cec391dafa86060d5cedb48ce619b6daa6408b7cd9654c1b17c40a2c921ed",
+            "mp4": {
+              "frames": 5,
+              "lastRGB": [
+                253,
+                0,
+                0
+              ],
+              "seconds": "0.083333",
+              "audioMatched": true
+            }
+          },
+          "ff6dev": {
+            "rawFrames": 5,
+            "lastRed": 253,
+            "hash": "f48cec391dafa86060d5cedb48ce619b6daa6408b7cd9654c1b17c40a2c921ed"
+          }
+        }
+      }
+    },
+    {
+      "source": {
+        "name": "offset-5-1",
+        "rate": "24",
+        "seconds": "1",
+        "last": 4,
+        "audio": "1",
+        "select": "trim=end_frame=5,setpts=PTS+1",
+        "targets": [
+          30,
+          60
+        ]
+      },
+      "bytesSha256": "79646bbe0ecbfff2aa31b0939e059159cea6adbddc58b8b65c7064d95da83c1f",
+      "rates": {
+        "30": {
+          "ff9": {
+            "rawFrames": 7,
+            "lastRed": 253,
+            "hash": "78eebb9b9825ab3b29db42473536e9d84b933ad10edc005e8d600950f15a44ae"
+          },
+          "ff7": {
+            "rawFrames": 7,
+            "lastRed": 253,
+            "hash": "78eebb9b9825ab3b29db42473536e9d84b933ad10edc005e8d600950f15a44ae",
+            "mp4": {
+              "frames": 7,
+              "lastRGB": [
+                253,
+                0,
+                0
+              ],
+              "seconds": "0.233333",
+              "audioMatched": true
+            }
+          },
+          "ff6dev": {
+            "rawFrames": 7,
+            "lastRed": 253,
+            "hash": "78eebb9b9825ab3b29db42473536e9d84b933ad10edc005e8d600950f15a44ae"
+          }
+        },
+        "60": {
+          "ff9": {
+            "rawFrames": 12,
+            "lastRed": 253,
+            "hash": "4066d5e3b91b93192eb12a2b13a626685da0262f7b8de299f1e70dc3513fe049"
+          },
+          "ff7": {
+            "rawFrames": 12,
+            "lastRed": 253,
+            "hash": "4066d5e3b91b93192eb12a2b13a626685da0262f7b8de299f1e70dc3513fe049",
+            "mp4": {
+              "frames": 12,
+              "lastRGB": [
+                253,
+                0,
+                0
+              ],
+              "seconds": "0.200000",
+              "audioMatched": true
+            }
+          },
+          "ff6dev": {
+            "rawFrames": 12,
+            "lastRed": 253,
+            "hash": "4066d5e3b91b93192eb12a2b13a626685da0262f7b8de299f1e70dc3513fe049"
+          }
+        }
+      }
+    },
+    {
+      "source": {
+        "name": "offset-5-3",
+        "rate": "24",
+        "seconds": "1",
+        "last": 4,
+        "audio": "1",
+        "select": "trim=end_frame=5,setpts=PTS+3",
+        "targets": [
+          30,
+          60
+        ]
+      },
+      "bytesSha256": "4f52294e64efb5caa706faadf7dc85f896f306ae8286b6c1e701e2d80797bbae",
+      "rates": {
+        "30": {
+          "ff9": {
+            "rawFrames": 6,
+            "lastRed": 253,
+            "hash": "026f702cb00e13e22691b1334b5dceb45f17e9b85c61d106158e82a75c0c3892"
+          },
+          "ff7": {
+            "rawFrames": 6,
+            "lastRed": 253,
+            "hash": "026f702cb00e13e22691b1334b5dceb45f17e9b85c61d106158e82a75c0c3892",
+            "mp4": {
+              "frames": 6,
+              "lastRGB": [
+                253,
+                0,
+                0
+              ],
+              "seconds": "0.200000",
+              "audioMatched": true
+            }
+          },
+          "ff6dev": {
+            "rawFrames": 6,
+            "lastRed": 253,
+            "hash": "026f702cb00e13e22691b1334b5dceb45f17e9b85c61d106158e82a75c0c3892"
+          }
+        },
+        "60": {
+          "ff9": {
+            "rawFrames": 12,
+            "lastRed": 253,
+            "hash": "4066d5e3b91b93192eb12a2b13a626685da0262f7b8de299f1e70dc3513fe049"
+          },
+          "ff7": {
+            "rawFrames": 12,
+            "lastRed": 253,
+            "hash": "4066d5e3b91b93192eb12a2b13a626685da0262f7b8de299f1e70dc3513fe049",
+            "mp4": {
+              "frames": 12,
+              "lastRGB": [
+                253,
+                0,
+                0
+              ],
+              "seconds": "0.200000",
+              "audioMatched": true
+            }
+          },
+          "ff6dev": {
+            "rawFrames": 12,
+            "lastRed": 253,
+            "hash": "4066d5e3b91b93192eb12a2b13a626685da0262f7b8de299f1e70dc3513fe049"
+          }
+        }
+      }
+    },
+    {
+      "source": {
+        "name": "offset-7-1",
+        "rate": "24",
+        "seconds": "1",
+        "last": 6,
+        "audio": "1",
+        "select": "trim=end_frame=7,setpts=PTS+1",
+        "targets": [
+          30,
+          60
+        ]
+      },
+      "bytesSha256": "cee4276c647f3e1e055b73b000297c30a5ad24ba9c847d5acdbc87aef40f13f7",
+      "rates": {
+        "30": {
+          "ff9": {
+            "rawFrames": 9,
+            "lastRed": 253,
+            "hash": "b05d26a23daac03d4e78a123b7e48dd11ea64cb56c3002d895e84705b73bb7a7"
+          },
+          "ff7": {
+            "rawFrames": 9,
+            "lastRed": 253,
+            "hash": "b05d26a23daac03d4e78a123b7e48dd11ea64cb56c3002d895e84705b73bb7a7",
+            "mp4": {
+              "frames": 9,
+              "lastRGB": [
+                253,
+                0,
+                0
+              ],
+              "seconds": "0.300000",
+              "audioMatched": true
+            }
+          },
+          "ff6dev": {
+            "rawFrames": 9,
+            "lastRed": 253,
+            "hash": "b05d26a23daac03d4e78a123b7e48dd11ea64cb56c3002d895e84705b73bb7a7"
+          }
+        },
+        "60": {
+          "ff9": {
+            "rawFrames": 17,
+            "lastRed": 253,
+            "hash": "233199001042a5751f11e909054229fce0ce3adf3ec1b24c2581d21cd8c1313e"
+          },
+          "ff7": {
+            "rawFrames": 17,
+            "lastRed": 253,
+            "hash": "233199001042a5751f11e909054229fce0ce3adf3ec1b24c2581d21cd8c1313e",
+            "mp4": {
+              "frames": 17,
+              "lastRGB": [
+                253,
+                0,
+                0
+              ],
+              "seconds": "0.283333",
+              "audioMatched": true
+            }
+          },
+          "ff6dev": {
+            "rawFrames": 17,
+            "lastRed": 253,
+            "hash": "233199001042a5751f11e909054229fce0ce3adf3ec1b24c2581d21cd8c1313e"
+          }
+        }
+      }
+    },
+    {
+      "source": {
+        "name": "sparse-VFR",
+        "rate": "10",
+        "seconds": "1",
+        "last": 3,
+        "select": "select='eq(n,0)+eq(n,1)+eq(n,2)+eq(n,9)'",
+        "audio": "2",
+        "bframes": 3,
+        "targets": [
+          30,
+          60
+        ]
+      },
+      "bytesSha256": "60436c280ea7e8cb0b3d5dcd9b9b5fd19304addf7b0ceb4c8c255f21182eab26",
+      "rates": {
+        "30": {
+          "ff9": {
+            "rawFrames": 30,
+            "lastRed": 253,
+            "hash": "e3310e31166251850ab3405faf1ec6c8da3d230b7b34c396de1162d9bbf1af1f"
+          },
+          "ff7": {
+            "rawFrames": 30,
+            "lastRed": 253,
+            "hash": "e3310e31166251850ab3405faf1ec6c8da3d230b7b34c396de1162d9bbf1af1f",
+            "mp4": {
+              "frames": 30,
+              "lastRGB": [
+                253,
+                0,
+                0
+              ],
+              "seconds": "1.000000",
+              "audioMatched": true
+            }
+          },
+          "ff6dev": {
+            "rawFrames": 30,
+            "lastRed": 253,
+            "hash": "e3310e31166251850ab3405faf1ec6c8da3d230b7b34c396de1162d9bbf1af1f"
+          }
+        },
+        "60": {
+          "ff9": {
+            "rawFrames": 60,
+            "lastRed": 253,
+            "hash": "928552fe4c36658eea05a1a2ea8fbe37ab18ec4e5e9e41746b671241c0989727"
+          },
+          "ff7": {
+            "rawFrames": 60,
+            "lastRed": 253,
+            "hash": "928552fe4c36658eea05a1a2ea8fbe37ab18ec4e5e9e41746b671241c0989727",
+            "mp4": {
+              "frames": 60,
+              "lastRGB": [
+                253,
+                0,
+                0
+              ],
+              "seconds": "1.000000",
+              "audioMatched": true
+            }
+          },
+          "ff6dev": {
+            "rawFrames": 60,
+            "lastRed": 253,
+            "hash": "928552fe4c36658eea05a1a2ea8fbe37ab18ec4e5e9e41746b671241c0989727"
+          }
+        }
+      }
+    },
+    {
+      "source": {
+        "name": "near-30",
+        "rate": "29",
+        "seconds": "1",
+        "last": 28,
+        "moving": true,
+        "targets": [
+          30
+        ]
+      },
+      "bytesSha256": "a5dba4668c14269857441c301e2336f155500cb37eb6797dd04947218053d82e",
+      "rates": {
+        "30": {
+          "ff9": {
+            "rawFrames": 30,
+            "lastRed": 253,
+            "hash": "2cc5d81ce3cb8dfcea21498678469d0a6c5f8f711c4a8eb79cf39b7fd6c66d6a"
+          },
+          "ff7": {
+            "rawFrames": 30,
+            "lastRed": 253,
+            "hash": "2cc5d81ce3cb8dfcea21498678469d0a6c5f8f711c4a8eb79cf39b7fd6c66d6a",
+            "mp4": {
+              "frames": 30,
+              "lastRGB": [
+                253,
+                0,
+                0
+              ],
+              "seconds": "1.000000",
+              "audioMatched": true
+            }
+          },
+          "ff6dev": {
+            "rawFrames": 30,
+            "lastRed": 253,
+            "hash": "2cc5d81ce3cb8dfcea21498678469d0a6c5f8f711c4a8eb79cf39b7fd6c66d6a"
+          }
+        }
+      }
+    }
+  ],
+  "summary": {
+    "rates": 29,
+    "cases": 21,
+    "rawRed": 87,
+    "rawMatched": 28,
+    "encodedRed": 29,
+    "audioMatched": 29,
+    "encodingFrameCountMatched": 29
+  },
+  "end": "2026-12-31T09:23:49+08:00"
+}

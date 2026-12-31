@@ -1,0 +1,986 @@
+{
+  "checkedAt": "2026-12-31T11:24:11+08:00",
+  "base": "23dd72ef647dd2ec00561cc7624f5f93b439f112",
+  "head": "1ce999a1682b9b4f9070860aa53587b47e24e7ec",
+  "module": "packages/core/src/opendirector/media/processing.py",
+  "moduleSha256": "aeb6b4cf098873d8e34e01a603aaa120856a7eabdbf4aa33240dd9e6a916761b",
+  "reference": "research/media-1231/od15/ffmpeg-9.0.2.json",
+  "measureSha256": "27a8c309842e86270d59ddbaffde22e86b707c0a0bdf100c34b56868e03996d5",
+  "referenceSha256": "77e64c171ea1718e768e55fd5ed04d00160713a545ec1106ed7e0bf3cc28dda9",
+  "referenceSource": "The 14 fixture definitions and capped FFmpeg outputs from the pinned 9.0.2 filter measurement.",
+  "python": "3.12.12",
+  "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+  "ffprobe": "ffprobe version 9.0.2-full_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers",
+  "scope": "Real processing.interpolate calls on 96x64 synthetic inputs. Compare RGB24 hashes, frame spans and final markers to capped-filter references. Compare codec, start, duration, packet count and ordered AAC payload hashes to each input. VFR timing here is specific to the recorded FFmpeg build.",
+  "summary": {
+    "fixtures": 14,
+    "targetRuns": 16,
+    "finalFrameMarkers": 16,
+    "exactReferenceRgbHashes": 16,
+    "matchingAudioPacketLists": 10,
+    "silentTargets": 6
+  },
+  "cases": [
+    {
+      "fixture": {
+        "name": "24-equal",
+        "rate": "24",
+        "seconds": "2",
+        "last": 47,
+        "audio": "2",
+        "targets": [
+          30,
+          60
+        ]
+      },
+      "source": {
+        "container": "2.000000",
+        "frames": 48,
+        "audio": {
+          "codec": "aac",
+          "start": "0.000000",
+          "seconds": "2.000000",
+          "packets": 95,
+          "packetListSha256": "207e5c1cb1689e2fd4d3c0b260c54ca0b130e5ade27219f0aeb95ce42947f214"
+        },
+        "codec": "h264",
+        "fps": "24/1",
+        "streamSeconds": "2.000000",
+        "timeBase": "1/12288",
+        "firstPts": 0,
+        "lastPts": 24064,
+        "lastDuration": 512,
+        "lastRGB": [
+          253,
+          0,
+          0
+        ],
+        "rgbSha256": "9767191a3728120724524e80f67f6c50c6c6f89047974d08eff80053ad1f47dc"
+      },
+      "targets": {
+        "30": {
+          "expectedFrames": 60,
+          "sourcePacketSpan": "2",
+          "outputPacketSpan": "2",
+          "output": {
+            "container": "2.000000",
+            "frames": 60,
+            "audio": {
+              "codec": "aac",
+              "start": "0.000000",
+              "seconds": "2.000000",
+              "packets": 95,
+              "packetListSha256": "207e5c1cb1689e2fd4d3c0b260c54ca0b130e5ade27219f0aeb95ce42947f214"
+            },
+            "codec": "h264",
+            "fps": "30/1",
+            "streamSeconds": "2.000000",
+            "timeBase": "1/15360",
+            "firstPts": 0,
+            "lastPts": 30208,
+            "lastDuration": 512,
+            "lastRGB": [
+              253,
+              0,
+              0
+            ],
+            "rgbSha256": "f6a3ca86f6c1b3518b91e7b7d2fbee887752a3470df7fe6c529bb32699e2ce99"
+          },
+          "matchesIndependentCappedReference": true,
+          "audioCheck": "matching ordered packet hashes"
+        },
+        "60": {
+          "expectedFrames": 120,
+          "sourcePacketSpan": "2",
+          "outputPacketSpan": "2",
+          "output": {
+            "container": "2.000000",
+            "frames": 120,
+            "audio": {
+              "codec": "aac",
+              "start": "0.000000",
+              "seconds": "2.000000",
+              "packets": 95,
+              "packetListSha256": "207e5c1cb1689e2fd4d3c0b260c54ca0b130e5ade27219f0aeb95ce42947f214"
+            },
+            "codec": "h264",
+            "fps": "60/1",
+            "streamSeconds": "2.000000",
+            "timeBase": "1/15360",
+            "firstPts": 0,
+            "lastPts": 30464,
+            "lastDuration": 256,
+            "lastRGB": [
+              253,
+              0,
+              0
+            ],
+            "rgbSha256": "e623fac6fcc930e9c89f05f01d16e25fa868f5968445420010d7d0bdfb75d989"
+          },
+          "matchesIndependentCappedReference": true,
+          "audioCheck": "matching ordered packet hashes"
+        }
+      }
+    },
+    {
+      "fixture": {
+        "name": "8-equal",
+        "rate": "8",
+        "seconds": "2",
+        "last": 15,
+        "audio": "2",
+        "targets": [
+          30,
+          60
+        ]
+      },
+      "source": {
+        "container": "2.000000",
+        "frames": 16,
+        "audio": {
+          "codec": "aac",
+          "start": "0.000000",
+          "seconds": "2.000000",
+          "packets": 95,
+          "packetListSha256": "207e5c1cb1689e2fd4d3c0b260c54ca0b130e5ade27219f0aeb95ce42947f214"
+        },
+        "codec": "h264",
+        "fps": "8/1",
+        "streamSeconds": "2.000000",
+        "timeBase": "1/16384",
+        "firstPts": 0,
+        "lastPts": 30720,
+        "lastDuration": 2048,
+        "lastRGB": [
+          253,
+          0,
+          0
+        ],
+        "rgbSha256": "36af5be074fb48fbec16bb67e82decc678b78b8d3017a17d8baa3add851a6532"
+      },
+      "targets": {
+        "30": {
+          "expectedFrames": 60,
+          "sourcePacketSpan": "2",
+          "outputPacketSpan": "2",
+          "output": {
+            "container": "2.000000",
+            "frames": 60,
+            "audio": {
+              "codec": "aac",
+              "start": "0.000000",
+              "seconds": "2.000000",
+              "packets": 95,
+              "packetListSha256": "207e5c1cb1689e2fd4d3c0b260c54ca0b130e5ade27219f0aeb95ce42947f214"
+            },
+            "codec": "h264",
+            "fps": "30/1",
+            "streamSeconds": "2.000000",
+            "timeBase": "1/15360",
+            "firstPts": 0,
+            "lastPts": 30208,
+            "lastDuration": 512,
+            "lastRGB": [
+              253,
+              0,
+              0
+            ],
+            "rgbSha256": "6eab3c2e0c1f98983970f66204b5cab486fbcd197d39b55b2a7b7d97e0254eb7"
+          },
+          "matchesIndependentCappedReference": true,
+          "audioCheck": "matching ordered packet hashes"
+        },
+        "60": {
+          "expectedFrames": 120,
+          "sourcePacketSpan": "2",
+          "outputPacketSpan": "2",
+          "output": {
+            "container": "2.000000",
+            "frames": 120,
+            "audio": {
+              "codec": "aac",
+              "start": "0.000000",
+              "seconds": "2.000000",
+              "packets": 95,
+              "packetListSha256": "207e5c1cb1689e2fd4d3c0b260c54ca0b130e5ade27219f0aeb95ce42947f214"
+            },
+            "codec": "h264",
+            "fps": "60/1",
+            "streamSeconds": "2.000000",
+            "timeBase": "1/15360",
+            "firstPts": 0,
+            "lastPts": 30464,
+            "lastDuration": 256,
+            "lastRGB": [
+              253,
+              0,
+              0
+            ],
+            "rgbSha256": "fe3afc0d0dc823223064700cab6fb97cb42dabee0ca968d56f668d91bf59a17a"
+          },
+          "matchesIndependentCappedReference": true,
+          "audioCheck": "matching ordered packet hashes"
+        }
+      }
+    },
+    {
+      "fixture": {
+        "name": "short-audio",
+        "rate": "24",
+        "seconds": "1",
+        "last": 23,
+        "audio": "0.5",
+        "targets": [
+          30
+        ]
+      },
+      "source": {
+        "container": "1.000000",
+        "frames": 24,
+        "audio": {
+          "codec": "aac",
+          "start": "0.000000",
+          "seconds": "0.500000",
+          "packets": 25,
+          "packetListSha256": "beffd52234206c00c2cf196b1f53f9b48a0432c5d9d49412fa069063202e4bdd"
+        },
+        "codec": "h264",
+        "fps": "24/1",
+        "streamSeconds": "1.000000",
+        "timeBase": "1/12288",
+        "firstPts": 0,
+        "lastPts": 11776,
+        "lastDuration": 512,
+        "lastRGB": [
+          253,
+          0,
+          0
+        ],
+        "rgbSha256": "fc4239b5e447f11bfa044822503741d8ad5c7bb82fca38fab78780bce1f4171b"
+      },
+      "targets": {
+        "30": {
+          "expectedFrames": 30,
+          "sourcePacketSpan": "1",
+          "outputPacketSpan": "1",
+          "output": {
+            "container": "1.000000",
+            "frames": 30,
+            "audio": {
+              "codec": "aac",
+              "start": "0.000000",
+              "seconds": "0.500000",
+              "packets": 25,
+              "packetListSha256": "beffd52234206c00c2cf196b1f53f9b48a0432c5d9d49412fa069063202e4bdd"
+            },
+            "codec": "h264",
+            "fps": "30/1",
+            "streamSeconds": "1.000000",
+            "timeBase": "1/15360",
+            "firstPts": 0,
+            "lastPts": 14848,
+            "lastDuration": 512,
+            "lastRGB": [
+              253,
+              0,
+              0
+            ],
+            "rgbSha256": "e2c5ee9d0f26e21ab819abdccabecd928bd54bc4986af1e29b053d7573e3c221"
+          },
+          "matchesIndependentCappedReference": true,
+          "audioCheck": "matching ordered packet hashes"
+        }
+      }
+    },
+    {
+      "fixture": {
+        "name": "long-audio",
+        "rate": "24",
+        "seconds": "1",
+        "last": 23,
+        "audio": "1.8",
+        "targets": [
+          30
+        ]
+      },
+      "source": {
+        "container": "1.800000",
+        "frames": 24,
+        "audio": {
+          "codec": "aac",
+          "start": "0.000000",
+          "seconds": "1.800000",
+          "packets": 86,
+          "packetListSha256": "19233f4a796f5a235b0009d387d86143d1d12be8cc61153f2d3c03b720679ae0"
+        },
+        "codec": "h264",
+        "fps": "24/1",
+        "streamSeconds": "1.000000",
+        "timeBase": "1/12288",
+        "firstPts": 0,
+        "lastPts": 11776,
+        "lastDuration": 512,
+        "lastRGB": [
+          253,
+          0,
+          0
+        ],
+        "rgbSha256": "fc4239b5e447f11bfa044822503741d8ad5c7bb82fca38fab78780bce1f4171b"
+      },
+      "targets": {
+        "30": {
+          "expectedFrames": 30,
+          "sourcePacketSpan": "1",
+          "outputPacketSpan": "1",
+          "output": {
+            "container": "1.800000",
+            "frames": 30,
+            "audio": {
+              "codec": "aac",
+              "start": "0.000000",
+              "seconds": "1.800000",
+              "packets": 86,
+              "packetListSha256": "19233f4a796f5a235b0009d387d86143d1d12be8cc61153f2d3c03b720679ae0"
+            },
+            "codec": "h264",
+            "fps": "30/1",
+            "streamSeconds": "1.000000",
+            "timeBase": "1/15360",
+            "firstPts": 0,
+            "lastPts": 14848,
+            "lastDuration": 512,
+            "lastRGB": [
+              253,
+              0,
+              0
+            ],
+            "rgbSha256": "e2c5ee9d0f26e21ab819abdccabecd928bd54bc4986af1e29b053d7573e3c221"
+          },
+          "matchesIndependentCappedReference": true,
+          "audioCheck": "matching ordered packet hashes"
+        }
+      }
+    },
+    {
+      "fixture": {
+        "name": "no-audio",
+        "rate": "24",
+        "seconds": "1",
+        "last": 23,
+        "targets": [
+          30
+        ]
+      },
+      "source": {
+        "container": "1.000000",
+        "frames": 24,
+        "codec": "h264",
+        "fps": "24/1",
+        "streamSeconds": "1.000000",
+        "timeBase": "1/12288",
+        "firstPts": 0,
+        "lastPts": 11776,
+        "lastDuration": 512,
+        "lastRGB": [
+          253,
+          0,
+          0
+        ],
+        "rgbSha256": "fc4239b5e447f11bfa044822503741d8ad5c7bb82fca38fab78780bce1f4171b"
+      },
+      "targets": {
+        "30": {
+          "expectedFrames": 30,
+          "sourcePacketSpan": "1",
+          "outputPacketSpan": "1",
+          "output": {
+            "container": "1.000000",
+            "frames": 30,
+            "codec": "h264",
+            "fps": "30/1",
+            "streamSeconds": "1.000000",
+            "timeBase": "1/15360",
+            "firstPts": 0,
+            "lastPts": 14848,
+            "lastDuration": 512,
+            "lastRGB": [
+              253,
+              0,
+              0
+            ],
+            "rgbSha256": "e2c5ee9d0f26e21ab819abdccabecd928bd54bc4986af1e29b053d7573e3c221"
+          },
+          "matchesIndependentCappedReference": true,
+          "audioCheck": "no audio in either file"
+        }
+      }
+    },
+    {
+      "fixture": {
+        "name": "one",
+        "rate": "24",
+        "seconds": "1",
+        "last": 0,
+        "select": "trim=end_frame=1",
+        "targets": [
+          30
+        ]
+      },
+      "source": {
+        "container": "0.041667",
+        "frames": 1,
+        "codec": "h264",
+        "fps": "24/1",
+        "streamSeconds": "0.041667",
+        "timeBase": "1/12288",
+        "firstPts": 0,
+        "lastPts": 0,
+        "lastDuration": 512,
+        "lastRGB": [
+          253,
+          0,
+          0
+        ],
+        "rgbSha256": "8437a6c4d86098a00e524dbcbfc0a27298cc32b4e37a0cc8caa70010cf36472c"
+      },
+      "targets": {
+        "30": {
+          "expectedFrames": 2,
+          "sourcePacketSpan": "1/24",
+          "outputPacketSpan": "1/15",
+          "output": {
+            "container": "0.066667",
+            "frames": 2,
+            "codec": "h264",
+            "fps": "30/1",
+            "streamSeconds": "0.066667",
+            "timeBase": "1/15360",
+            "firstPts": 0,
+            "lastPts": 512,
+            "lastDuration": 512,
+            "lastRGB": [
+              253,
+              0,
+              0
+            ],
+            "rgbSha256": "ecebca3e917c3e139b90d6e763e9b2b0ca2677c7c32ee635c750372e8074442a"
+          },
+          "matchesIndependentCappedReference": true,
+          "audioCheck": "no audio in either file"
+        }
+      }
+    },
+    {
+      "fixture": {
+        "name": "two",
+        "rate": "24",
+        "seconds": "1",
+        "last": 1,
+        "select": "trim=end_frame=2",
+        "audio": "0.25",
+        "targets": [
+          30
+        ]
+      },
+      "source": {
+        "container": "0.250000",
+        "frames": 2,
+        "audio": {
+          "codec": "aac",
+          "start": "0.000000",
+          "seconds": "0.250000",
+          "packets": 13,
+          "packetListSha256": "01dff4a9cb2684f454509c841f819ce15288eea7b42b2a7677058502abe33dc4"
+        },
+        "codec": "h264",
+        "fps": "24/1",
+        "streamSeconds": "0.083333",
+        "timeBase": "1/12288",
+        "firstPts": 0,
+        "lastPts": 512,
+        "lastDuration": 512,
+        "lastRGB": [
+          253,
+          0,
+          0
+        ],
+        "rgbSha256": "318b928497d58ad77868ec347361dd3b723905a064acb351e957cd31602fc080"
+      },
+      "targets": {
+        "30": {
+          "expectedFrames": 3,
+          "sourcePacketSpan": "1/12",
+          "outputPacketSpan": "1/10",
+          "output": {
+            "container": "0.250000",
+            "frames": 3,
+            "audio": {
+              "codec": "aac",
+              "start": "0.000000",
+              "seconds": "0.250000",
+              "packets": 13,
+              "packetListSha256": "01dff4a9cb2684f454509c841f819ce15288eea7b42b2a7677058502abe33dc4"
+            },
+            "codec": "h264",
+            "fps": "30/1",
+            "streamSeconds": "0.100000",
+            "timeBase": "1/15360",
+            "firstPts": 0,
+            "lastPts": 1024,
+            "lastDuration": 512,
+            "lastRGB": [
+              253,
+              0,
+              0
+            ],
+            "rgbSha256": "8dc4627998a20b18bdddda4b819ca1901ea9b4c4ae8fc63ade6195b705938883"
+          },
+          "matchesIndependentCappedReference": true,
+          "audioCheck": "matching ordered packet hashes"
+        }
+      }
+    },
+    {
+      "fixture": {
+        "name": "fractional-24",
+        "rate": "24000/1001",
+        "seconds": "1",
+        "last": 23,
+        "targets": [
+          30
+        ]
+      },
+      "source": {
+        "container": "1.001000",
+        "frames": 24,
+        "codec": "h264",
+        "fps": "24000/1001",
+        "streamSeconds": "1.001000",
+        "timeBase": "1/24000",
+        "firstPts": 0,
+        "lastPts": 23023,
+        "lastDuration": 1001,
+        "lastRGB": [
+          253,
+          0,
+          0
+        ],
+        "rgbSha256": "fc4239b5e447f11bfa044822503741d8ad5c7bb82fca38fab78780bce1f4171b"
+      },
+      "targets": {
+        "30": {
+          "expectedFrames": 31,
+          "sourcePacketSpan": "1001/1000",
+          "outputPacketSpan": "31/30",
+          "output": {
+            "container": "1.033333",
+            "frames": 31,
+            "codec": "h264",
+            "fps": "30/1",
+            "streamSeconds": "1.033333",
+            "timeBase": "1/15360",
+            "firstPts": 0,
+            "lastPts": 15360,
+            "lastDuration": 512,
+            "lastRGB": [
+              253,
+              0,
+              0
+            ],
+            "rgbSha256": "66c9fd0a3e9bfde025e6a09199c26aaeae049e2c5765d7e6cd00a76fd951f9d7"
+          },
+          "matchesIndependentCappedReference": true,
+          "audioCheck": "no audio in either file"
+        }
+      }
+    },
+    {
+      "fixture": {
+        "name": "fractional-30",
+        "rate": "30000/1001",
+        "seconds": "1",
+        "last": 29,
+        "targets": [
+          60
+        ]
+      },
+      "source": {
+        "container": "1.001000",
+        "frames": 30,
+        "codec": "h264",
+        "fps": "30000/1001",
+        "streamSeconds": "1.001000",
+        "timeBase": "1/30000",
+        "firstPts": 0,
+        "lastPts": 29029,
+        "lastDuration": 1001,
+        "lastRGB": [
+          253,
+          0,
+          0
+        ],
+        "rgbSha256": "e2c5ee9d0f26e21ab819abdccabecd928bd54bc4986af1e29b053d7573e3c221"
+      },
+      "targets": {
+        "60": {
+          "expectedFrames": 61,
+          "sourcePacketSpan": "1001/1000",
+          "outputPacketSpan": "61/60",
+          "output": {
+            "container": "1.016667",
+            "frames": 61,
+            "codec": "h264",
+            "fps": "60/1",
+            "streamSeconds": "1.016667",
+            "timeBase": "1/15360",
+            "firstPts": 0,
+            "lastPts": 15360,
+            "lastDuration": 256,
+            "lastRGB": [
+              253,
+              0,
+              0
+            ],
+            "rgbSha256": "6a3b67538e85648b0ffce2bba0577938a51005d16a893776aba1739a0dca2637"
+          },
+          "matchesIndependentCappedReference": true,
+          "audioCheck": "no audio in either file"
+        }
+      }
+    },
+    {
+      "fixture": {
+        "name": "offset",
+        "rate": "8",
+        "seconds": "1",
+        "last": 7,
+        "audio": "1.8",
+        "select": "setpts=PTS+0.25/TB",
+        "targets": [
+          30
+        ]
+      },
+      "source": {
+        "container": "1.800000",
+        "frames": 8,
+        "audio": {
+          "codec": "aac",
+          "start": "0.000000",
+          "seconds": "1.800000",
+          "packets": 86,
+          "packetListSha256": "19233f4a796f5a235b0009d387d86143d1d12be8cc61153f2d3c03b720679ae0"
+        },
+        "codec": "h264",
+        "fps": "8/1",
+        "streamSeconds": "1.000000",
+        "timeBase": "1/16384",
+        "firstPts": 4096,
+        "lastPts": 18432,
+        "lastDuration": 2048,
+        "lastRGB": [
+          253,
+          0,
+          0
+        ],
+        "rgbSha256": "61d09f7039f1fbeeee6f40789cdf88f90e08df2e8418f6b506d5bb66e715b491"
+      },
+      "targets": {
+        "30": {
+          "expectedFrames": 30,
+          "sourcePacketSpan": "1",
+          "outputPacketSpan": "1",
+          "output": {
+            "container": "1.800000",
+            "frames": 30,
+            "audio": {
+              "codec": "aac",
+              "start": "0.000000",
+              "seconds": "1.800000",
+              "packets": 86,
+              "packetListSha256": "19233f4a796f5a235b0009d387d86143d1d12be8cc61153f2d3c03b720679ae0"
+            },
+            "codec": "h264",
+            "fps": "30/1",
+            "streamSeconds": "1.000000",
+            "timeBase": "1/15360",
+            "firstPts": 4096,
+            "lastPts": 18944,
+            "lastDuration": 512,
+            "lastRGB": [
+              253,
+              0,
+              0
+            ],
+            "rgbSha256": "f5d77a85fcfa800ad61dcdeb5e67f658f67fd5aba1a337c5610c6eb51c6aeb1e"
+          },
+          "matchesIndependentCappedReference": true,
+          "audioCheck": "matching ordered packet hashes"
+        }
+      }
+    },
+    {
+      "fixture": {
+        "name": "vfr",
+        "rate": "10",
+        "seconds": "1",
+        "last": 3,
+        "select": "select='eq(n,0)+eq(n,1)+eq(n,4)+eq(n,8)'",
+        "audio": "1.8",
+        "bframes": 0,
+        "targets": [
+          30
+        ]
+      },
+      "source": {
+        "container": "1.800000",
+        "frames": 4,
+        "audio": {
+          "codec": "aac",
+          "start": "0.000000",
+          "seconds": "1.800000",
+          "packets": 86,
+          "packetListSha256": "19233f4a796f5a235b0009d387d86143d1d12be8cc61153f2d3c03b720679ae0"
+        },
+        "codec": "h264",
+        "fps": "10/1",
+        "streamSeconds": "0.900000",
+        "timeBase": "1/10240",
+        "firstPts": 0,
+        "lastPts": 8192,
+        "lastDuration": 1024,
+        "lastRGB": [
+          253,
+          0,
+          0
+        ],
+        "rgbSha256": "68d2116faa2162f0205a776260099e75551c564f39d37c056c7c8d694bccb9fa"
+      },
+      "targets": {
+        "30": {
+          "expectedFrames": 27,
+          "sourcePacketSpan": "9/10",
+          "outputPacketSpan": "9/10",
+          "output": {
+            "container": "1.800000",
+            "frames": 27,
+            "audio": {
+              "codec": "aac",
+              "start": "0.000000",
+              "seconds": "1.800000",
+              "packets": 86,
+              "packetListSha256": "19233f4a796f5a235b0009d387d86143d1d12be8cc61153f2d3c03b720679ae0"
+            },
+            "codec": "h264",
+            "fps": "30/1",
+            "streamSeconds": "0.900000",
+            "timeBase": "1/15360",
+            "firstPts": 0,
+            "lastPts": 13312,
+            "lastDuration": 512,
+            "lastRGB": [
+              253,
+              0,
+              0
+            ],
+            "rgbSha256": "98cb369f12e8d67dd40269b2751120f1fd478f2aa926a8596e8d80c93c4bf572"
+          },
+          "matchesIndependentCappedReference": true,
+          "audioCheck": "matching ordered packet hashes"
+        }
+      }
+    },
+    {
+      "fixture": {
+        "name": "vfr-B",
+        "rate": "10",
+        "seconds": "1",
+        "last": 3,
+        "select": "select='eq(n,0)+eq(n,1)+eq(n,4)+eq(n,8)'",
+        "audio": "1.8",
+        "bframes": 3,
+        "targets": [
+          30
+        ]
+      },
+      "source": {
+        "container": "1.800000",
+        "frames": 4,
+        "audio": {
+          "codec": "aac",
+          "start": "0.000000",
+          "seconds": "1.800000",
+          "packets": 86,
+          "packetListSha256": "19233f4a796f5a235b0009d387d86143d1d12be8cc61153f2d3c03b720679ae0"
+        },
+        "codec": "h264",
+        "fps": "10/1",
+        "streamSeconds": "0.600000",
+        "timeBase": "1/10240",
+        "firstPts": 0,
+        "lastPts": 8192,
+        "lastDuration": 3072,
+        "lastRGB": [
+          253,
+          0,
+          0
+        ],
+        "rgbSha256": "68d2116faa2162f0205a776260099e75551c564f39d37c056c7c8d694bccb9fa"
+      },
+      "targets": {
+        "30": {
+          "expectedFrames": 33,
+          "sourcePacketSpan": "11/10",
+          "outputPacketSpan": "11/10",
+          "output": {
+            "container": "1.800000",
+            "frames": 33,
+            "audio": {
+              "codec": "aac",
+              "start": "0.000000",
+              "seconds": "1.800000",
+              "packets": 86,
+              "packetListSha256": "19233f4a796f5a235b0009d387d86143d1d12be8cc61153f2d3c03b720679ae0"
+            },
+            "codec": "h264",
+            "fps": "30/1",
+            "streamSeconds": "1.100000",
+            "timeBase": "1/15360",
+            "firstPts": 0,
+            "lastPts": 16384,
+            "lastDuration": 512,
+            "lastRGB": [
+              253,
+              0,
+              0
+            ],
+            "rgbSha256": "f5397641636f4913b6afc34bd6b1b1b586b215cf1385c807f193bddcd09b9f2e"
+          },
+          "matchesIndependentCappedReference": true,
+          "audioCheck": "matching ordered packet hashes"
+        }
+      }
+    },
+    {
+      "fixture": {
+        "name": "webm",
+        "rate": "24",
+        "seconds": "1",
+        "last": 23,
+        "webm": true,
+        "targets": [
+          30
+        ]
+      },
+      "source": {
+        "container": "1.000000",
+        "frames": 24,
+        "codec": "vp9",
+        "fps": "24/1",
+        "streamSeconds": null,
+        "timeBase": "1/1000",
+        "firstPts": 0,
+        "lastPts": 958,
+        "lastDuration": 41,
+        "lastRGB": [
+          253,
+          0,
+          0
+        ],
+        "rgbSha256": "fc4239b5e447f11bfa044822503741d8ad5c7bb82fca38fab78780bce1f4171b"
+      },
+      "targets": {
+        "30": {
+          "expectedFrames": 30,
+          "sourcePacketSpan": "999/1000",
+          "outputPacketSpan": "1",
+          "output": {
+            "container": "1.000000",
+            "frames": 30,
+            "codec": "h264",
+            "fps": "30/1",
+            "streamSeconds": "1.000000",
+            "timeBase": "1/15360",
+            "firstPts": 0,
+            "lastPts": 14848,
+            "lastDuration": 512,
+            "lastRGB": [
+              253,
+              0,
+              0
+            ],
+            "rgbSha256": "e2c5ee9d0f26e21ab819abdccabecd928bd54bc4986af1e29b053d7573e3c221"
+          },
+          "matchesIndependentCappedReference": true,
+          "audioCheck": "no audio in either file"
+        }
+      }
+    },
+    {
+      "fixture": {
+        "name": "moving",
+        "rate": "8",
+        "seconds": "1",
+        "last": 7,
+        "moving": true,
+        "targets": [
+          30
+        ]
+      },
+      "source": {
+        "container": "1.000000",
+        "frames": 8,
+        "codec": "h264",
+        "fps": "8/1",
+        "streamSeconds": "1.000000",
+        "timeBase": "1/16384",
+        "firstPts": 0,
+        "lastPts": 14336,
+        "lastDuration": 2048,
+        "lastRGB": [
+          253,
+          0,
+          0
+        ],
+        "rgbSha256": "b83e2cf12221df74868559caa12ed5b9c25e620c82196e954cb1786fec078bdf"
+      },
+      "targets": {
+        "30": {
+          "expectedFrames": 30,
+          "sourcePacketSpan": "1",
+          "outputPacketSpan": "1",
+          "output": {
+            "container": "1.000000",
+            "frames": 30,
+            "codec": "h264",
+            "fps": "30/1",
+            "streamSeconds": "1.000000",
+            "timeBase": "1/15360",
+            "firstPts": 0,
+            "lastPts": 14848,
+            "lastDuration": 512,
+            "lastRGB": [
+              253,
+              0,
+              0
+            ],
+            "rgbSha256": "f1af9759039d5e73c358c5aeff711d37d6ce52d4690fc0992cb3eab0cd9f73ef"
+          },
+          "matchesIndependentCappedReference": true,
+          "audioCheck": "no audio in either file",
+          "motion": {
+            "method": "Repeat the original filter and the observed candidate -vf on the moving fixture before encoding. Compare RGB24 over the original output span. Also decode both H.264 encodes over that span.",
+            "candidateFilter": "split[time][video];[time]fps=30:round=up[clock];[video]tpad=stop_mode=clone:stop=2,minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:vsbmc=1[motion];[motion][clock]blend=shortest=1",
+            "prefixFrames": 23,
+            "baselineFilterPrefixSha256": "1a7b724406b3ef38652d3198feba55413cc7a09cbb9e66ac781bb16301450bec",
+            "candidateFilterPrefixSha256": "1a7b724406b3ef38652d3198feba55413cc7a09cbb9e66ac781bb16301450bec",
+            "plainFpsFilterPrefixSha256": "5a824ed36e594fd1ec891d136c6142e8716e781c7c3dc9141930fa87b16a892c",
+            "decodedBaselinePrefixSha256": "e51cbcdaed489a414c6af0e1b0918cd916c58f68dfe505f02d12b4b1fedd359d",
+            "decodedCandidatePrefixSha256": "26114f610c9ffa3edbc770c029f0688f629d9519eb1c1f08a1fd8377b71cc454",
+            "decodedPrefixMeanAbsoluteChannelDifference": 1.2236045063405796
+          }
+        }
+      }
+    }
+  ],
+  "scriptSha256": "577dbb452945ad33554d50596118dcb46e3b21c06f744848aeea1f833d058229"
+}
