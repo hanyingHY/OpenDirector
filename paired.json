@@ -1,0 +1,545 @@
+{
+  "base": "538c7ccf9e6f007a17edf9f5386086d3b46ce00f",
+  "head": "dc42cf2c57fecd03dee2135b0da4f63be3530ac2",
+  "diffSha256": "6a77f8f4c29394e010f287d14bf202145210c6bdd0da7324c9e42a54bd342057",
+  "method": "Clean Git archives in isolated test projects. Real Chrome file import, Enhance & audio → Depth video → 480P → Generate, real task and VllmOmniDepth adapter. HTTPX MockTransport intercepts only /v1/videos/depth, stores the multipart video and returns a grayscale re-encode of the same frames using hue=s=0. No model inference.",
+  "markers": "White square bounds are [x, y, width, height] in auto-rotated RGB frames where PIL L >= 225. The upper-right patch first appears at frame index 12. All frame indices start at zero.",
+  "runs": {
+    "base": {
+      "revision": "538c7ccf9e6f007a17edf9f5386086d3b46ce00f",
+      "tree": "47b01500427841c2cc60b9894beeea0876f0a1b4",
+      "browser": "159.0.8154.113",
+      "captured_utc": "2026-12-31T08:34:52.567553+00:00",
+      "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+      "httpStatus": 202,
+      "finalPlacement": "placed",
+      "mock": {
+        "fixture": "The real depth adapter uses a local HTTPX mock transport. The response video is the uploaded clip re-encoded in grayscale. No depth model ran.",
+        "transport": "httpx.MockTransport",
+        "method": "POST",
+        "path": "/v1/videos/depth",
+        "fields": {
+          "model": "depth-anything/Video-Depth-Anything-Small",
+          "max_res": "-1",
+          "colormap": "grayscale"
+        },
+        "videoPart": "video",
+        "requestSha256": "7e0fb00486ffa1b852d6a367e1d82b0a1e49232e27f45e3bce68040ad5c74f62",
+        "responseSha256": "06ed515d03b3e93f0d3b2152413953810d7de27cd5ea9787f54eff688c4f4bcb",
+        "responseMetadata": {
+          "width": 854,
+          "height": 480,
+          "num_frames": 24,
+          "fps": 24.0,
+          "metric": false,
+          "depth_min": 0,
+          "depth_max": 1,
+          "depth": null
+        },
+        "conversion": [
+          "ffmpeg",
+          "-hide_banner",
+          "-nostdin",
+          "-v",
+          "error",
+          "-n",
+          "-noautorotate",
+          "-i",
+          "request.mp4",
+          "-an",
+          "-vf",
+          "hue=s=0",
+          "-c:v",
+          "libx264",
+          "-threads",
+          "1",
+          "-crf",
+          "10",
+          "-pix_fmt",
+          "yuv420p",
+          "-movflags",
+          "+faststart",
+          "response.mp4"
+        ]
+      },
+      "playback": {
+        "sha256": "06ed515d03b3e93f0d3b2152413953810d7de27cd5ea9787f54eff688c4f4bcb",
+        "width": 854,
+        "height": 480,
+        "start": 0,
+        "end": 1,
+        "duration": 1,
+        "totalFrames": 24,
+        "droppedFrames": 0,
+        "ended": true,
+        "error": null
+      },
+      "sourcePreview": {
+        "width": 720,
+        "height": 1280,
+        "displayWidth": 807,
+        "displayHeight": 453.0000305175781,
+        "currentTime": 1,
+        "ended": true,
+        "error": null,
+        "topLeft": [
+          255,
+          255,
+          255
+        ],
+        "bottomRight": [
+          255,
+          153,
+          80
+        ],
+        "center": [
+          15,
+          41,
+          74
+        ]
+      },
+      "outputPreview": {
+        "width": 854,
+        "height": 480,
+        "displayWidth": 548.9424438476562,
+        "displayHeight": 308.142333984375,
+        "currentTime": 1,
+        "ended": true,
+        "error": null,
+        "topLeft": [
+          255,
+          255,
+          255
+        ],
+        "bottomRight": [
+          170,
+          170,
+          170
+        ],
+        "center": [
+          38,
+          38,
+          38
+        ]
+      },
+      "tool": "video-depth-capture",
+      "resolution": "480P",
+      "status": "succeeded",
+      "media": {
+        "depth.mp4": {
+          "stream": {
+            "codec_name": "h264",
+            "width": 854,
+            "height": 480,
+            "sample_aspect_ratio": "1:1",
+            "avg_frame_rate": "24/1",
+            "duration": "1.000000",
+            "nb_read_frames": "24"
+          },
+          "rotation": 0,
+          "decodedSize": [
+            854,
+            480
+          ],
+          "switchOnFramesZeroBased": [
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "decodedSha256": "d8ac349df6e6db9fe03341558cf19309785994113a0e019eac1cc6137b8dd9cb",
+          "markerXYWHAll24Frames": [
+            86,
+            48,
+            227,
+            72
+          ]
+        },
+        "pattern.mp4": {
+          "stream": {
+            "codec_name": "h264",
+            "width": 1280,
+            "height": 720,
+            "sample_aspect_ratio": "1:1",
+            "avg_frame_rate": "24/1",
+            "duration": "1.000000",
+            "nb_read_frames": "24",
+            "side_data_list": [
+              {
+                "rotation": 90
+              }
+            ]
+          },
+          "rotation": 90,
+          "decodedSize": [
+            720,
+            1280
+          ],
+          "switchOnFramesZeroBased": [
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "decodedSha256": "74db092a86b8db75121fe5302f82b7401bd6d2cb93e7bbaba5dd065250192897",
+          "markerXYWHAll24Frames": [
+            72,
+            128,
+            192,
+            192
+          ]
+        },
+        "request.mp4": {
+          "stream": {
+            "codec_name": "h264",
+            "width": 854,
+            "height": 480,
+            "sample_aspect_ratio": "1:1",
+            "avg_frame_rate": "24/1",
+            "duration": "1.000000",
+            "nb_read_frames": "24"
+          },
+          "rotation": 0,
+          "decodedSize": [
+            854,
+            480
+          ],
+          "switchOnFramesZeroBased": [
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "decodedSha256": "a6b9e81082258e136d0d34161f511af3a4146ac68816aa0374902d4d7fe3f412",
+          "markerXYWHAll24Frames": [
+            86,
+            48,
+            227,
+            72
+          ]
+        }
+      },
+      "files": {
+        "canvas.png": "3a655ea3ab2b94e7a27bec3df28fdc4da9d306024cd197a65da6dd0d5c9cffe7",
+        "depth.mp4": "06ed515d03b3e93f0d3b2152413953810d7de27cd5ea9787f54eff688c4f4bcb",
+        "pattern.mp4": "2ac84dddae315031121859c1234e219e39e4e79d1207817f6861b8134c19f9ec",
+        "request.mp4": "7e0fb00486ffa1b852d6a367e1d82b0a1e49232e27f45e3bce68040ad5c74f62",
+        "selection.png": "03ebdeab3372acc53b84d209ec25db151c100a9c79b6c2dba68ae61a08900846"
+      }
+    },
+    "head": {
+      "revision": "dc42cf2c57fecd03dee2135b0da4f63be3530ac2",
+      "tree": "b41d9d171aa3eb685e241ddd0badf3f6d7eb1861",
+      "browser": "159.0.8154.113",
+      "captured_utc": "2026-12-31T08:38:10.421848+00:00",
+      "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+      "httpStatus": 202,
+      "finalPlacement": "placed",
+      "mock": {
+        "fixture": "The real depth adapter uses a local HTTPX mock transport. The response video is the uploaded clip re-encoded in grayscale. No depth model ran.",
+        "transport": "httpx.MockTransport",
+        "method": "POST",
+        "path": "/v1/videos/depth",
+        "fields": {
+          "model": "depth-anything/Video-Depth-Anything-Small",
+          "max_res": "-1",
+          "colormap": "grayscale"
+        },
+        "videoPart": "video",
+        "requestSha256": "2d39f856a5decf112decf4beb0d4a1c9c1b162c36ce4484bbbb3fb8458a4867d",
+        "responseSha256": "bbd155bb7b569fd53d51da8c4649b5ef9928bd90c0c261b09427dc3c64c8b21c",
+        "responseMetadata": {
+          "width": 480,
+          "height": 854,
+          "num_frames": 24,
+          "fps": 24.0,
+          "metric": false,
+          "depth_min": 0,
+          "depth_max": 1,
+          "depth": null
+        },
+        "conversion": [
+          "ffmpeg",
+          "-hide_banner",
+          "-nostdin",
+          "-v",
+          "error",
+          "-n",
+          "-noautorotate",
+          "-i",
+          "request.mp4",
+          "-an",
+          "-vf",
+          "hue=s=0",
+          "-c:v",
+          "libx264",
+          "-threads",
+          "1",
+          "-crf",
+          "10",
+          "-pix_fmt",
+          "yuv420p",
+          "-movflags",
+          "+faststart",
+          "response.mp4"
+        ]
+      },
+      "playback": {
+        "sha256": "bbd155bb7b569fd53d51da8c4649b5ef9928bd90c0c261b09427dc3c64c8b21c",
+        "width": 480,
+        "height": 854,
+        "start": 0,
+        "end": 1,
+        "duration": 1,
+        "totalFrames": 24,
+        "droppedFrames": 0,
+        "ended": true,
+        "error": null
+      },
+      "sourcePreview": {
+        "width": 720,
+        "height": 1280,
+        "displayWidth": 807,
+        "displayHeight": 453.0000305175781,
+        "currentTime": 1,
+        "ended": true,
+        "error": null,
+        "topLeft": [
+          255,
+          255,
+          255
+        ],
+        "bottomRight": [
+          255,
+          153,
+          80
+        ],
+        "center": [
+          15,
+          41,
+          74
+        ]
+      },
+      "outputPreview": {
+        "width": 480,
+        "height": 854,
+        "displayWidth": 385.177978515625,
+        "displayHeight": 686.1780395507812,
+        "currentTime": 1,
+        "ended": true,
+        "error": null,
+        "topLeft": [
+          255,
+          255,
+          255
+        ],
+        "bottomRight": [
+          170,
+          170,
+          170
+        ],
+        "center": [
+          38,
+          38,
+          38
+        ]
+      },
+      "tool": "video-depth-capture",
+      "resolution": "480P",
+      "status": "succeeded",
+      "media": {
+        "depth.mp4": {
+          "stream": {
+            "codec_name": "h264",
+            "width": 480,
+            "height": 854,
+            "sample_aspect_ratio": "1:1",
+            "avg_frame_rate": "24/1",
+            "duration": "1.000000",
+            "nb_read_frames": "24"
+          },
+          "rotation": 0,
+          "decodedSize": [
+            480,
+            854
+          ],
+          "switchOnFramesZeroBased": [
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "decodedSha256": "525d87eaaf3eb246d76ee34765e61312c948167519a936a8418a91a6a71e0b13",
+          "markerXYWHAll24Frames": [
+            48,
+            86,
+            128,
+            127
+          ]
+        },
+        "pattern.mp4": {
+          "stream": {
+            "codec_name": "h264",
+            "width": 1280,
+            "height": 720,
+            "sample_aspect_ratio": "1:1",
+            "avg_frame_rate": "24/1",
+            "duration": "1.000000",
+            "nb_read_frames": "24",
+            "side_data_list": [
+              {
+                "rotation": 90
+              }
+            ]
+          },
+          "rotation": 90,
+          "decodedSize": [
+            720,
+            1280
+          ],
+          "switchOnFramesZeroBased": [
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "decodedSha256": "74db092a86b8db75121fe5302f82b7401bd6d2cb93e7bbaba5dd065250192897",
+          "markerXYWHAll24Frames": [
+            72,
+            128,
+            192,
+            192
+          ]
+        },
+        "request.mp4": {
+          "stream": {
+            "codec_name": "h264",
+            "width": 480,
+            "height": 854,
+            "sample_aspect_ratio": "1:1",
+            "avg_frame_rate": "24/1",
+            "duration": "1.000000",
+            "nb_read_frames": "24"
+          },
+          "rotation": 0,
+          "decodedSize": [
+            480,
+            854
+          ],
+          "switchOnFramesZeroBased": [
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "decodedSha256": "ec7ca7d54a8948f36c9f9e3cf59676f079400216e1c757a5f940c26b91ef2b4e",
+          "markerXYWHAll24Frames": [
+            48,
+            86,
+            128,
+            127
+          ]
+        }
+      },
+      "files": {
+        "canvas.png": "a12e7c288034801e3148454ed441956b93e656ac28b3e15af9e7574a048dec4c",
+        "depth.mp4": "bbd155bb7b569fd53d51da8c4649b5ef9928bd90c0c261b09427dc3c64c8b21c",
+        "pattern.mp4": "2ac84dddae315031121859c1234e219e39e4e79d1207817f6861b8134c19f9ec",
+        "request.mp4": "2d39f856a5decf112decf4beb0d4a1c9c1b162c36ce4484bbbb3fb8458a4867d",
+        "selection.png": "6573b37e86385e10c12dea254bf2ba41c208cc9c26a3a1a190ebb09debafeb41"
+      }
+    }
+  },
+  "scripts": {
+    "OD18/browser/run.py": "ea12068b17730736e7dab08a9e7b5ca9972523418f2d83cb92a12b0ff2fc9019",
+    "OD18/browser/capture.mjs": "3645c51c904c6eb71d2e3ab27c2071aef6cf74398c1c2a57d7421a18d2b1ff5e",
+    "OD18/browser/fixture.py": "79c72f8c70d945721c9566b8ac37bf117e6505343bb7cabb6fcec9dcf67864b0",
+    "OD12/browser/run.py": "3c55523706f2038fd77a6f5c5479b74d68814b814173c7b3a3624b4f89956ce4"
+  },
+  "sourceCommands": [
+    [
+      "ffmpeg",
+      "-nostdin",
+      "-v",
+      "error",
+      "-n",
+      "-f",
+      "lavfi",
+      "-i",
+      "color=c=0x122A4A:size=720x1280:rate=24:duration=1,drawbox=x=72:y=128:w=192:h=192:color=white:t=fill,drawbox=x=72:y=360:w=576:h=16:color=0x68BDD4:t=fill,drawbox=x=72:y=432:w=96:h=544:color=0x367C99:t=fill,drawbox=x=216:y=608:w=96:h=368:color=0x48B7B5:t=fill,drawbox=x=360:y=720:w=96:h=256:color=0xE48A45:t=fill,drawbox=x=504:y=864:w=96:h=112:color=0xDB564E:t=fill,drawbox=x=432:y=1088:w=216:h=96:color=0xFB934F:t=fill,drawbox=x=504:y=128:w=144:h=192:color=0x3C7196:t=fill:enable=gte(n\\,12),transpose=clock,setsar=1",
+      "-c:v",
+      "libx264",
+      "-threads:v",
+      "1",
+      "-crf",
+      "10",
+      "-pix_fmt",
+      "yuv420p",
+      "coded.mp4"
+    ],
+    [
+      "ffmpeg",
+      "-nostdin",
+      "-v",
+      "error",
+      "-n",
+      "-display_rotation:v:0",
+      "90",
+      "-i",
+      "coded.mp4",
+      "-c",
+      "copy",
+      "-movflags",
+      "+faststart",
+      "pattern.mp4"
+    ]
+  ]
+}

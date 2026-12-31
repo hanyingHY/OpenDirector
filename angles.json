@@ -1,0 +1,222 @@
+{
+  "base": "538c7ccf9e6f007a17edf9f5386086d3b46ce00f",
+  "head": "dc42cf2c57fecd03dee2135b0da4f63be3530ac2",
+  "captured": "2026-12-31T16:36:57+08:00",
+  "diffSha256": "6a77f8f4c29394e010f287d14bf202145210c6bdd0da7324c9e42a54bd342057",
+  "baselineSha256": "535c82e9f09f663db3549ab3e20669b25b730459a362ce48df36aa6cf0743a9c",
+  "candidateSha256": "1994636c73ba77604dca513b83b9ccb4c412e988e96bc2e330fb1e602d8ec2dd",
+  "ffmpeg": "9.0.2-full_build-www.gyan.dev",
+  "method": "Local CPU. CreationUploads, asset.import, ToolTasks at 480P and the HTTPX depth fixture. The fixture saves the multipart video and returns flat gray frames. Every MP4 is silent H.264, square pixels, 24 frames at 24 fps. The first auto-oriented frame is thresholded at grayscale 128. Marker coordinates are x, y, width, height. sameUpload compares file bytes.",
+  "cases": [
+    {
+      "angle": 0,
+      "coded": [
+        160,
+        96
+      ],
+      "sha256": "eefb51934d2be5a315c116dbbf661cee5218f1bf4fa4576d8dec196e702f5e48",
+      "decoded": [
+        160,
+        96
+      ],
+      "before": [
+        160,
+        96
+      ],
+      "after": [
+        160,
+        96
+      ],
+      "marker": [
+        16,
+        16,
+        32,
+        32
+      ],
+      "oldMarker": [
+        16,
+        16,
+        32,
+        32
+      ],
+      "newMarker": [
+        16,
+        16,
+        32,
+        32
+      ],
+      "sameUpload": true,
+      "beforeSha256": "0a6231e00367cf17378b88725165f046070001efdb3c7b8656f13f44816404da",
+      "afterSha256": "0a6231e00367cf17378b88725165f046070001efdb3c7b8656f13f44816404da",
+      "frames": 24
+    },
+    {
+      "angle": 90,
+      "coded": [
+        160,
+        96
+      ],
+      "sha256": "addc44bf37a122d87d9bfefdfa874cad97943913e7ea6231114bcf026fcc96c6",
+      "decoded": [
+        96,
+        160
+      ],
+      "before": [
+        160,
+        96
+      ],
+      "after": [
+        96,
+        160
+      ],
+      "marker": [
+        16,
+        112,
+        32,
+        32
+      ],
+      "oldMarker": [
+        27,
+        67,
+        53,
+        19
+      ],
+      "newMarker": [
+        16,
+        112,
+        32,
+        32
+      ],
+      "sameUpload": false,
+      "beforeSha256": "348be093b134497d21de98664a6b95a5932acafb5f6a0f905132be611717f5b4",
+      "afterSha256": "55c2300023aa319577ff16678c59ca1518dea907930db28f80cd6557f2bd479f",
+      "frames": 24
+    },
+    {
+      "angle": -90,
+      "coded": [
+        160,
+        96
+      ],
+      "sha256": "839ba6c844de4545249488a0b6dcff75bcb1325ebe8e5a9b8aa070ab94841db3",
+      "decoded": [
+        96,
+        160
+      ],
+      "before": [
+        160,
+        96
+      ],
+      "after": [
+        96,
+        160
+      ],
+      "marker": [
+        48,
+        16,
+        32,
+        32
+      ],
+      "oldMarker": [
+        80,
+        10,
+        53,
+        19
+      ],
+      "newMarker": [
+        48,
+        16,
+        32,
+        32
+      ],
+      "sameUpload": false,
+      "beforeSha256": "8db03f9707030d35d96e04313067ee96d009a4e5882db7a52513a27860d2acb4",
+      "afterSha256": "2d10fec5f02ce1cec816d5deac0dbf52b07f5ffb92939f8e6b13f2b3041ae135",
+      "frames": 24
+    },
+    {
+      "angle": 180,
+      "coded": [
+        160,
+        96
+      ],
+      "sha256": "52a3e62f46107a9717e71e21d0a0bfa2a480817e1ac7e5afdf811a8e85b898f3",
+      "decoded": [
+        160,
+        96
+      ],
+      "before": [
+        160,
+        96
+      ],
+      "after": [
+        160,
+        96
+      ],
+      "marker": [
+        112,
+        48,
+        32,
+        32
+      ],
+      "oldMarker": [
+        112,
+        48,
+        32,
+        32
+      ],
+      "newMarker": [
+        112,
+        48,
+        32,
+        32
+      ],
+      "sameUpload": true,
+      "beforeSha256": "b19bd8ddbda229f4f8bee2c27c938d4bb7ae1cb22bfe6f6d65c9d8a971730393",
+      "afterSha256": "b19bd8ddbda229f4f8bee2c27c938d4bb7ae1cb22bfe6f6d65c9d8a971730393",
+      "frames": 24
+    }
+  ],
+  "portraitControl": {
+    "angle": 90,
+    "coded": [
+      96,
+      160
+    ],
+    "sha256": "220d4dc7a1a292b7a4aa8b42998f65c0c09c55a8c0e24577e8c7bb769c17aa05",
+    "decoded": [
+      160,
+      96
+    ],
+    "before": [
+      96,
+      160
+    ],
+    "after": [
+      160,
+      96
+    ],
+    "marker": [
+      16,
+      48,
+      32,
+      32
+    ],
+    "oldMarker": [
+      10,
+      80,
+      19,
+      53
+    ],
+    "newMarker": [
+      16,
+      48,
+      32,
+      32
+    ],
+    "sameUpload": false,
+    "beforeSha256": "aabc1c84ec9838ac63311394ff136a2a8659dfbd5f26a316e1e0b1b7b0736ea9",
+    "afterSha256": "17bc903cfcf6e6640ebc4b800e00da4a1a6d95b49d18cf8873d8a4c3397ef96c",
+    "frames": 24
+  }
+}
