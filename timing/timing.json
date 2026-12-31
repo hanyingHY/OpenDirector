@@ -1,0 +1,942 @@
+{
+  "base": "5e983941ae12c11bcfb2c0d7585ecdb029b2b95f",
+  "head": "d532cc2f7ccc395aa6842030017bfe0d6882e18d",
+  "ffmpeg": "9.0.2",
+  "method": "Synthetic 160 x 90 H.264. HTTPX tracking double segments the white half of each uploaded frame. FFprobe display timestamps and video track end in ms. FFmpeg grayscale samples at (40,45) and (120,45). Each alternate legacy composite and each control is represented by the file with identical SHA-256.",
+  "cases": [
+    {
+      "commit": "5e983941ae12c11bcfb2c0d7585ecdb029b2b95f",
+      "tree": "243b90364efb17afed8383473dc33bca37baede1",
+      "case": "before",
+      "chrome": "159.0.8154.113",
+      "captureUtc": "2026-12-31T17:04:55.488363+00:00",
+      "steps": "Isolated Chrome canvas. Imported via file chooser, selected mask and applied it to the original. After reload, hover-played each canvas preview to ended and sought its live video element to 0.600 s. Verified decoded pixels and the unmodified screenshot.",
+      "screen": "before.png",
+      "tasks": [
+        {
+          "tool": "video-matting",
+          "parameters": {
+            "background": "mask"
+          },
+          "http": 202,
+          "status": "succeeded",
+          "placement": "placed",
+          "durationMs": 800
+        },
+        {
+          "tool": "video-mask-composite",
+          "parameters": {
+            "stretch": false
+          },
+          "http": 202,
+          "status": "succeeded",
+          "placement": "placed",
+          "durationMs": 800
+        }
+      ],
+      "assets": {
+        "vfr-content": "vfr-content.mp4",
+        "request": "request.mp4",
+        "mask": "before-mask.mp4",
+        "composite": "before-composite.mp4"
+      },
+      "afterReload": {
+        "assets": 3,
+        "items": 3,
+        "generationJobs": 0
+      },
+      "canvas": {
+        "vfr-content": {
+          "width": 160,
+          "height": 90,
+          "end": 1,
+          "duration": 1,
+          "ended": true,
+          "totalFrames": 8,
+          "droppedFrames": 0,
+          "seekTime": 0.6,
+          "videoRGB": [
+            [
+              255,
+              255,
+              255
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "screenXY": [
+            [
+              330,
+              244
+            ],
+            [
+              596,
+              244
+            ]
+          ],
+          "paused": true,
+          "atScreenshot": 0.6,
+          "screenshotRGB": [
+            [
+              255,
+              255,
+              255
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "mask": {
+          "width": 160,
+          "height": 90,
+          "end": 0.8,
+          "duration": 0.8,
+          "ended": true,
+          "totalFrames": 8,
+          "droppedFrames": 0,
+          "seekTime": 0.6,
+          "videoRGB": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              255,
+              255,
+              255
+            ]
+          ],
+          "screenXY": [
+            [
+              964,
+              244
+            ],
+            [
+              1230,
+              244
+            ]
+          ],
+          "paused": true,
+          "atScreenshot": 0.6,
+          "screenshotRGB": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              255,
+              255,
+              255
+            ]
+          ]
+        },
+        "composite": {
+          "width": 160,
+          "height": 90,
+          "end": 0.8,
+          "duration": 0.8,
+          "ended": true,
+          "totalFrames": 8,
+          "droppedFrames": 0,
+          "seekTime": 0.6,
+          "videoRGB": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              255,
+              255,
+              255
+            ]
+          ],
+          "screenXY": [
+            [
+              964,
+              608
+            ],
+            [
+              1230,
+              608
+            ]
+          ],
+          "paused": true,
+          "atScreenshot": 0.6,
+          "screenshotRGB": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              255,
+              255,
+              255
+            ]
+          ]
+        }
+      },
+      "importedMaskControl": {
+        "input": "vfr-content.mp4",
+        "importedMask": "before-mask.mp4",
+        "composite": "before-composite.mp4"
+      },
+      "constantRateControl": {
+        "content": "cfr-content.mp4",
+        "tracking": "cfr-upload.mp4",
+        "matting": "cfr-mask.mp4",
+        "composite": "cfr-composite.mp4"
+      }
+    },
+    {
+      "commit": "d532cc2f7ccc395aa6842030017bfe0d6882e18d",
+      "tree": "147c35e90b2f9b554929093a9649e65a3573db33",
+      "case": "after",
+      "chrome": "159.0.8154.113",
+      "captureUtc": "2026-12-31T17:55:22.433343+00:00",
+      "steps": "Isolated Chrome canvas. Imported via file chooser, selected mask and applied it to the original. After reload, hover-played each canvas preview to ended and sought its live video element to 0.600 s. Verified decoded pixels and the unmodified screenshot.",
+      "screen": "after.png",
+      "tasks": [
+        {
+          "tool": "video-matting",
+          "parameters": {
+            "background": "mask"
+          },
+          "http": 202,
+          "status": "succeeded",
+          "placement": "placed",
+          "durationMs": 1000
+        },
+        {
+          "tool": "video-mask-composite",
+          "parameters": {
+            "stretch": false
+          },
+          "http": 202,
+          "status": "succeeded",
+          "placement": "placed",
+          "durationMs": 1000
+        }
+      ],
+      "assets": {
+        "vfr-content": "vfr-content.mp4",
+        "request": "request.mp4",
+        "mask": "after-mask.mp4",
+        "composite": "after-composite.mp4"
+      },
+      "afterReload": {
+        "assets": 3,
+        "items": 3,
+        "generationJobs": 0
+      },
+      "canvas": {
+        "vfr-content": {
+          "width": 160,
+          "height": 90,
+          "end": 1,
+          "duration": 1,
+          "ended": true,
+          "totalFrames": 8,
+          "droppedFrames": 0,
+          "seekTime": 0.6,
+          "videoRGB": [
+            [
+              255,
+              255,
+              255
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "screenXY": [
+            [
+              330,
+              244
+            ],
+            [
+              596,
+              244
+            ]
+          ],
+          "paused": true,
+          "atScreenshot": 0.6,
+          "screenshotRGB": [
+            [
+              255,
+              255,
+              255
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "mask": {
+          "width": 160,
+          "height": 90,
+          "end": 1,
+          "duration": 1,
+          "ended": true,
+          "totalFrames": 8,
+          "droppedFrames": 0,
+          "seekTime": 0.6,
+          "videoRGB": [
+            [
+              255,
+              255,
+              255
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "screenXY": [
+            [
+              964,
+              244
+            ],
+            [
+              1230,
+              244
+            ]
+          ],
+          "paused": true,
+          "atScreenshot": 0.6,
+          "screenshotRGB": [
+            [
+              255,
+              255,
+              255
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "composite": {
+          "width": 160,
+          "height": 90,
+          "end": 1,
+          "duration": 1,
+          "ended": true,
+          "totalFrames": 8,
+          "droppedFrames": 0,
+          "seekTime": 0.6,
+          "videoRGB": [
+            [
+              255,
+              255,
+              255
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "screenXY": [
+            [
+              964,
+              608
+            ],
+            [
+              1230,
+              608
+            ]
+          ],
+          "paused": true,
+          "atScreenshot": 0.6,
+          "screenshotRGB": [
+            [
+              255,
+              255,
+              255
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "importedMaskControl": {
+        "input": "vfr-content.mp4",
+        "importedMask": "before-mask.mp4",
+        "composite": "after-composite.mp4"
+      },
+      "constantRateControl": {
+        "content": "cfr-content.mp4",
+        "tracking": "cfr-upload.mp4",
+        "matting": "cfr-mask.mp4",
+        "composite": "cfr-composite.mp4"
+      }
+    }
+  ],
+  "media": {
+    "vfr-content.mp4": {
+      "ptsMs": [
+        0,
+        100,
+        200,
+        300,
+        400,
+        700,
+        800,
+        900
+      ],
+      "endMs": 1000,
+      "firstWhiteOnRightMs": 700,
+      "leftAndRightGray": [
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ]
+      ],
+      "decodedGraySha256": "04383b0f722deb4681362a18f41055445930195afc8f69afc9a25b35fd6fe97f"
+    },
+    "request.mp4": {
+      "ptsMs": [
+        0,
+        100,
+        200,
+        300,
+        400,
+        700,
+        800,
+        900
+      ],
+      "endMs": 1000,
+      "firstWhiteOnRightMs": 700,
+      "leftAndRightGray": [
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ]
+      ],
+      "decodedGraySha256": "04383b0f722deb4681362a18f41055445930195afc8f69afc9a25b35fd6fe97f"
+    },
+    "before-mask.mp4": {
+      "ptsMs": [
+        0,
+        100,
+        200,
+        300,
+        400,
+        500,
+        600,
+        700
+      ],
+      "endMs": 800,
+      "firstWhiteOnRightMs": 500,
+      "leftAndRightGray": [
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ]
+      ],
+      "decodedGraySha256": "c490b4f13b7ff5258c004f550af0b73970804d3d3811a6c5fbb20a77f2d68135"
+    },
+    "before-composite.mp4": {
+      "ptsMs": [
+        0,
+        100,
+        200,
+        300,
+        400,
+        500,
+        600,
+        700
+      ],
+      "endMs": 800,
+      "firstWhiteOnRightMs": 500,
+      "leftAndRightGray": [
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ]
+      ],
+      "decodedGraySha256": "04383b0f722deb4681362a18f41055445930195afc8f69afc9a25b35fd6fe97f"
+    },
+    "cfr-content.mp4": {
+      "ptsMs": [
+        0,
+        100,
+        200,
+        300,
+        400,
+        500,
+        600,
+        700,
+        800,
+        900
+      ],
+      "endMs": 1000,
+      "firstWhiteOnRightMs": 700,
+      "leftAndRightGray": [
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ]
+      ],
+      "decodedGraySha256": "15a03292ef832306c0667651e7428544349924643c1748d5359c2ddd5c0d6d11"
+    },
+    "cfr-upload.mp4": {
+      "ptsMs": [
+        0,
+        100,
+        200,
+        300,
+        400,
+        500,
+        600,
+        700,
+        800,
+        900
+      ],
+      "endMs": 1000,
+      "firstWhiteOnRightMs": 700,
+      "leftAndRightGray": [
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ]
+      ],
+      "decodedGraySha256": "15a03292ef832306c0667651e7428544349924643c1748d5359c2ddd5c0d6d11"
+    },
+    "cfr-mask.mp4": {
+      "ptsMs": [
+        0,
+        100,
+        200,
+        300,
+        400,
+        500,
+        600,
+        700,
+        800,
+        900
+      ],
+      "endMs": 1000,
+      "firstWhiteOnRightMs": 700,
+      "leftAndRightGray": [
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ]
+      ],
+      "decodedGraySha256": "97d90b73fc694faaefa6db9a58316a25564ce8ae03db38f12a3187926fabd4bc"
+    },
+    "cfr-composite.mp4": {
+      "ptsMs": [
+        0,
+        100,
+        200,
+        300,
+        400,
+        500,
+        600,
+        700,
+        800,
+        900
+      ],
+      "endMs": 1000,
+      "firstWhiteOnRightMs": 700,
+      "leftAndRightGray": [
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ]
+      ],
+      "decodedGraySha256": "15a03292ef832306c0667651e7428544349924643c1748d5359c2ddd5c0d6d11"
+    },
+    "after-mask.mp4": {
+      "ptsMs": [
+        0,
+        100,
+        200,
+        300,
+        400,
+        700,
+        800,
+        900
+      ],
+      "endMs": 1000,
+      "firstWhiteOnRightMs": 700,
+      "leftAndRightGray": [
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ]
+      ],
+      "decodedGraySha256": "484dec9018606ae06b86f6ee8e7b204fc80a12fd848dd7146fda80ffb1da33ea"
+    },
+    "after-composite.mp4": {
+      "ptsMs": [
+        0,
+        100,
+        200,
+        300,
+        400,
+        700,
+        800,
+        900
+      ],
+      "endMs": 1000,
+      "firstWhiteOnRightMs": 700,
+      "leftAndRightGray": [
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          255,
+          0
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ]
+      ],
+      "decodedGraySha256": "04383b0f722deb4681362a18f41055445930195afc8f69afc9a25b35fd6fe97f"
+    }
+  },
+  "sha256": {
+    "before.png": "3f416bcad2984a79bba190b070a176406be849aee513bd8a98a6d2d6b0b2952c",
+    "vfr-content.mp4": "6494af83cb58d8585099f4d50c86d650b26bda947021a8cd296456fa0bb8655e",
+    "request.mp4": "55e2d4bdf1b334a0bb01af15456835f8837c7cf95757c2eca94fce258fc02c30",
+    "before-mask.mp4": "9f78289a41fef4b7ec9946fb3ccccd3b308ca8b4dbbd91352620fc544e5a4185",
+    "before-composite.mp4": "cddc182ec6b74fd5fd692ece9cf7e796c6a85cdbc8880a36a349ef8e57903ffa",
+    "cfr-content.mp4": "5120a4419feb6a08d4bedefb782dd063a75f9bebfd17a055d5fb5c73a90203b4",
+    "cfr-upload.mp4": "32ed27efc8f4a53e14264290fc2255a534adb4aa64cd4ee99d3f6e835db42027",
+    "cfr-mask.mp4": "48b4d6f93a9b8d23bd48814350a40c553861da62f8bd7bc5beb7b706b605f314",
+    "cfr-composite.mp4": "eb2b01bd78a0743a8ddea5cd74f6e4cb6eb9e53ed3537acbd0aa40aad9ed7cf1",
+    "after.png": "e7ad0c31c289383bdb3d57872b73ddb65ef07c8c2a92d2372a327564d61c273d",
+    "after-mask.mp4": "497f6eb77a16b157140e55760f8dbfb5e280c8e7b8bf2e809a972e447a009411",
+    "after-composite.mp4": "9df7af03ec8bcd3ec3d730f4172b04d59015f6a60b4dad4d859422ea7a7cf723",
+    "matting.png": "10a5ab24b6d034f41058eadb525c66105b1f31ca3e42d0378f7a58930c70be5b",
+    "composite.png": "e05c8741416c74c6c775890a54335e63da716cc98f7b67d60a24271ba8333c93"
+  }
+}
