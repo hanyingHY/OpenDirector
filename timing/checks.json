@@ -1,0 +1,253 @@
+{
+  "base": "5e983941ae12c11bcfb2c0d7585ecdb029b2b95f",
+  "head": "2ca9eb5713e0d71f8a3a65fed6f6d1260a412205",
+  "method": "Local Python 3.12, hardware acceleration disabled. FFprobe 9.0.2 on all runs. Two red cases used just the new test module against main. The FFmpeg 7.1 and 4.2.2 runs replaced only the encoder executable. HTTPX doubles for model responses.",
+  "static": {
+    "diff": {
+      "command": "git diff --check 5e983941ae12c11bcfb2c0d7585ecdb029b2b95f...2ca9eb5713e0d71f8a3a65fed6f6d1260a412205",
+      "exit": 0,
+      "start": "2027-01-01T01:00:40+08:00",
+      "end": "2027-01-01T01:00:40+08:00",
+      "output": ""
+    },
+    "hooks": {
+      "command": "python.exe -m pre_commit run --from-ref 5e983941ae12c11bcfb2c0d7585ecdb029b2b95f --to-ref 2ca9eb5713e0d71f8a3a65fed6f6d1260a412205",
+      "exit": 0,
+      "start": "2027-01-01T01:00:40+08:00",
+      "end": "2027-01-01T01:00:50+08:00",
+      "output": "check yaml...........................................(no files to check)Skipped\ncheck json...........................................(no files to check)Skipped\ncheck toml...........................................(no files to check)Skipped\ncheck python ast.........................................................Passed\ncheck for merge conflicts................................................Passed\ndebug statements (python)................................................Passed\nfix end of files.........................................................Passed\nmixed line ending........................................................Passed\ntrim trailing whitespace.................................................Passed\nLint GitHub Actions workflow files...................(no files to check)Skipped\n"
+    },
+    "imports": {
+      "command": "lint-imports.exe",
+      "exit": 0,
+      "start": "2027-01-01T01:00:50+08:00",
+      "end": "2027-01-01T01:00:51+08:00",
+      "output": "\n---------\r\n\r\nAnalyzed 326 files, 1522 dependencies.\r\n--------------------------------------\r\n\r\nApplication does not depend on infrastructure KEPT\r\nInfrastructure does not depend on application KEPT\r\nPorts stay inside the boundary KEPT\r\nDomain stays inside the boundary KEPT\r\nShared ComfyUI services do not depend on model implementations KEPT\r\n\r\nContracts: 5 kept, 0 broken.\r\n"
+    },
+    "generated": {
+      "command": "python.exe scripts/generate_contracts.py --check",
+      "exit": 0,
+      "start": "2027-01-01T01:00:51+08:00",
+      "end": "2027-01-01T01:00:56+08:00",
+      "output": "Creation contracts verified\r\n"
+    },
+    "i18n": {
+      "base": "5e983941ae12c11bcfb2c0d7585ecdb029b2b95f",
+      "head": "2ca9eb5713e0d71f8a3a65fed6f6d1260a412205",
+      "date": "2027-01-01T01:00:41+08:00",
+      "command": "npm run check:i18n",
+      "exit": 0,
+      "output": "i18n: 5867 keys, 0 problem(s), 169 Chinese source lines (baseline 170)\nnpm notice run opendirector@0.1.11 check:i18n\nnpm notice run node scripts/check-i18n.mjs\n"
+    }
+  },
+  "pytest": {
+    "testOnlyOnBase": {
+      "started": "2027-01-01T01:00:42+08:00",
+      "finished": "2027-01-01T01:01:10+08:00",
+      "head": "5e983941ae12c11bcfb2c0d7585ecdb029b2b95f",
+      "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev",
+      "command": [
+        "python",
+        "-X",
+        "utf8",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "--tb=short",
+        "tests/python/media_tools/test_tool_tasks.py::test_mask_and_composite_keep_the_content_frame_times"
+      ],
+      "exit": 1,
+      "result": "FF                                                                       [100%]\n================================== FAILURES ===================================\n_________ test_mask_and_composite_keep_the_content_frame_times[False] _________\ntests\\python\\media_tools\\test_tool_tasks.py:1570: in test_mask_and_composite_keep_the_content_frame_times\n    mask = check_output(run(store, configs, httpx.MockTransport(tracking_server([])), project_id, session,\ntests\\python\\media_tools\\test_tool_tasks.py:1563: in check_output\n    assert processing.frame_times(result) == pytest.approx(expected, abs=0.0001)\nE   assert [0.0, 0.04166...0.208333, ...] == approx([0.0 ±...33 ± 1.0e-04])\nE     \nE     comparison failed. Mismatched elements: 4 / 24:\nE     Max absolute difference: 0.25000033333333327\nE     Max relative difference: 0.30000052000020794\nE     Index | Obtained | Expected                    \nE     20    | 0.833333 | 1.0833333333333333 ± 1.0e-04\nE     21    | 0.875    | 1.125 ± 1.0e-04             \nE     22    | 0.916667 | 1.1666666666666667 ± 1.0e-04\nE     23    | 0.958333 | 1.2083333333333333 ± 1.0e-04\n_________ test_mask_and_composite_keep_the_content_frame_times[True] __________\ntests\\python\\media_tools\\test_tool_tasks.py:1572: in test_mask_and_composite_keep_the_content_frame_times\n    check_output(run(store, configs, None, project_id, session,\ntests\\python\\media_tools\\test_tool_tasks.py:1563: in check_output\n    assert processing.frame_times(result) == pytest.approx(expected, abs=0.0001)\nE   assert [0.0, 0.04166...0.208333, ...] == approx([0.0 ±...33 ± 1.0e-04])\nE     \nE     comparison failed. Mismatched elements: 4 / 24:\nE     Max absolute difference: 0.25000033333333327\nE     Max relative difference: 0.30000052000020794\nE     Index | Obtained | Expected                    \nE     20    | 0.833333 | 1.0833333333333333 ± 1.0e-04\nE     21    | 0.875    | 1.125 ± 1.0e-04             \nE     22    | 0.916667 | 1.1666666666666667 ± 1.0e-04\nE     23    | 0.958333 | 1.2083333333333333 ± 1.0e-04\n============================== warnings summary ===============================\n<work>\\operations\\envs\\OD11\\Lib\\site-packages\\fastapi\\testclient.py:1\n  <work>\\operations\\envs\\OD11\\Lib\\site-packages\\fastapi\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED tests/python/media_tools/test_tool_tasks.py::test_mask_and_composite_keep_the_content_frame_times[False]\nFAILED tests/python/media_tools/test_tool_tasks.py::test_mask_and_composite_keep_the_content_frame_times[True]\n2 failed, 1 warning in 17.37s\n",
+      "sha256OfTestModule": "e0ccfad224cd6c0c08a071bc1a1729ec51ded2d0f89c3d2ed281e56d283a13a9"
+    },
+    "shortAudioOnBase": {
+      "started": "2027-01-01T01:01:11+08:00",
+      "finished": "2027-01-01T01:01:24+08:00",
+      "head": "5e983941ae12c11bcfb2c0d7585ecdb029b2b95f",
+      "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev",
+      "command": [
+        "python",
+        "-X",
+        "utf8",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "--tb=short",
+        "tests/python/media_tools/test_blockout.py::test_matting_keeps_every_video_frame_when_audio_ends_early"
+      ],
+      "exit": 1,
+      "result": "F                                                                        [100%]\n================================== FAILURES ===================================\n_________ test_matting_keeps_every_video_frame_when_audio_ends_early __________\ntests\\python\\media_tools\\test_blockout.py:311: in test_matting_keeps_every_video_frame_when_audio_ends_early\n    assert info['duration'] == pytest.approx(1, abs=1 / 24)\nE   assert 1.230658 == 1 ± 0.0416667\nE     \nE     comparison failed\nE     Obtained: 1.230658\nE     Expected: 1 ± 0.0416667\n=========================== short test summary info ===========================\nFAILED tests/python/media_tools/test_blockout.py::test_matting_keeps_every_video_frame_when_audio_ends_early\n1 failed in 1.77s\n",
+      "sha256OfTestModule": "7f0423a225a147b216010f0dd31f6063603252a016e8af76ed9f0d2f5aa109af"
+    },
+    "focused": {
+      "started": "2027-01-01T01:00:42+08:00",
+      "finished": "2027-01-01T01:01:18+08:00",
+      "head": "2ca9eb5713e0d71f8a3a65fed6f6d1260a412205",
+      "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev",
+      "command": [
+        "python",
+        "-X",
+        "utf8",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "--tb=short",
+        "tests/python/media_tools/test_tool_tasks.py::test_mask_and_composite_keep_the_content_frame_times",
+        "tests/python/media_tools/test_tool_tasks.py::test_variable_rate_mask_can_still_be_paired_with_depth_from_the_same_source",
+        "tests/python/media_tools/test_tool_tasks.py::test_mask_preserves_the_video_track_end_on_a_millisecond_clock",
+        "tests/python/media_tools/test_tool_tasks.py::test_video_matting_mask_is_white_on_black_for_later_steps",
+        "tests/python/media_tools/test_tool_tasks.py::test_structure_reference_runs_from_the_agent_tools_and_publishes_a_video_node",
+        "tests/python/media_tools/test_blockout.py::test_frame_sync_uses_supported_option_and_caches_success",
+        "tests/python/media_tools/test_blockout.py::test_missing_sync_capability_does_not_assume_legacy_support"
+      ],
+      "exit": 0,
+      "result": "........                                                                 [100%]\n============================== warnings summary ===============================\n..\\..\\operations\\envs\\OD11\\Lib\\site-packages\\fastapi\\testclient.py:1\n  <work>\\operations\\envs\\OD11\\Lib\\site-packages\\fastapi\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n8 passed, 1 warning in 30.25s\n",
+      "sha256OfTestModule": "e0ccfad224cd6c0c08a071bc1a1729ec51ded2d0f89c3d2ed281e56d283a13a9"
+    },
+    "ffmpeg71": {
+      "started": "2027-01-01T01:01:19+08:00",
+      "finished": "2027-01-01T01:01:39+08:00",
+      "head": "2ca9eb5713e0d71f8a3a65fed6f6d1260a412205",
+      "ffmpeg": "ffmpeg version 7.1-essentials_build-www.gyan.dev",
+      "command": [
+        "python",
+        "-X",
+        "utf8",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "--tb=short",
+        "tests/python/media_tools/test_tool_tasks.py::test_mask_and_composite_keep_the_content_frame_times",
+        "tests/python/media_tools/test_tool_tasks.py::test_variable_rate_mask_can_still_be_paired_with_depth_from_the_same_source",
+        "tests/python/media_tools/test_tool_tasks.py::test_mask_preserves_the_video_track_end_on_a_millisecond_clock"
+      ],
+      "exit": 0,
+      "result": "....                                                                     [100%]\n============================== warnings summary ===============================\n..\\..\\operations\\envs\\OD11\\Lib\\site-packages\\fastapi\\testclient.py:1\n  <work>\\operations\\envs\\OD11\\Lib\\site-packages\\fastapi\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n4 passed, 1 warning in 16.12s\n",
+      "sha256OfTestModule": "e0ccfad224cd6c0c08a071bc1a1729ec51ded2d0f89c3d2ed281e56d283a13a9"
+    },
+    "ffmpeg422": {
+      "started": "2027-01-01T01:01:41+08:00",
+      "finished": "2027-01-01T01:02:01+08:00",
+      "head": "2ca9eb5713e0d71f8a3a65fed6f6d1260a412205",
+      "ffmpeg": "ffmpeg version 4.2.2",
+      "command": [
+        "python",
+        "-X",
+        "utf8",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "--tb=short",
+        "tests/python/media_tools/test_tool_tasks.py::test_mask_and_composite_keep_the_content_frame_times",
+        "tests/python/media_tools/test_tool_tasks.py::test_variable_rate_mask_can_still_be_paired_with_depth_from_the_same_source",
+        "tests/python/media_tools/test_tool_tasks.py::test_mask_preserves_the_video_track_end_on_a_millisecond_clock"
+      ],
+      "exit": 0,
+      "result": "....                                                                     [100%]\n============================== warnings summary ===============================\n..\\..\\operations\\envs\\OD11\\Lib\\site-packages\\fastapi\\testclient.py:1\n  <work>\\operations\\envs\\OD11\\Lib\\site-packages\\fastapi\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n4 passed, 1 warning in 17.52s\n",
+      "sha256OfTestModule": "e0ccfad224cd6c0c08a071bc1a1729ec51ded2d0f89c3d2ed281e56d283a13a9"
+    },
+    "related": {
+      "started": "2027-01-01T01:00:42+08:00",
+      "finished": "2027-01-01T01:09:57+08:00",
+      "head": "2ca9eb5713e0d71f8a3a65fed6f6d1260a412205",
+      "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev",
+      "command": [
+        "python",
+        "-X",
+        "utf8",
+        "-B",
+        "-m",
+        "pytest",
+        "-p",
+        "no:cacheprovider",
+        "-q",
+        "--tb=short",
+        "tests/python/media_tools/test_tool_tasks.py",
+        "tests/python/media_tools/test_tool_task_history.py",
+        "tests/python/media_tools/test_video_blockout.py",
+        "tests/python/media_tools/test_blockout.py",
+        "tests/python/assets/test_creation_assets.py",
+        "tests/python/media_tools/test_video_compatibility.py"
+      ],
+      "exit": 1,
+      "result": "........................................................................ [ 30%]\n.............................................F.......................... [ 61%]\n.............................s..s....................................... [ 92%]\n...ssss...........                                                       [100%]\n================================== FAILURES ===================================\n_________ test_matting_keeps_every_video_frame_when_audio_ends_early __________\ntests\\python\\media_tools\\test_blockout.py:311: in test_matting_keeps_every_video_frame_when_audio_ends_early\n    assert info['duration'] == pytest.approx(1, abs=1 / 24)\nE   assert 1.230658 == 1 ± 0.0416667\nE     \nE     comparison failed\nE     Obtained: 1.230658\nE     Expected: 1 ± 0.0416667\n============================== warnings summary ===============================\n..\\..\\operations\\envs\\OD11\\Lib\\site-packages\\fastapi\\testclient.py:1\n  <work>\\operations\\envs\\OD11\\Lib\\site-packages\\fastapi\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED tests/python/media_tools/test_blockout.py::test_matting_keeps_every_video_frame_when_audio_ends_early\n1 failed, 227 passed, 6 skipped, 1 warning in 548.23s (0:09:08)\n",
+      "sha256OfTestModule": "e0ccfad224cd6c0c08a071bc1a1729ec51ded2d0f89c3d2ed281e56d283a13a9"
+    }
+  },
+  "temporaryMerge": {
+    "heads": {
+      "main": "5e983941ae12c11bcfb2c0d7585ecdb029b2b95f",
+      "OD19": "2ca9eb5713e0d71f8a3a65fed6f6d1260a412205",
+      "OD16": "6099fdc89f3d1499becdaee61e5d2f60c92af396",
+      "OD18": "9db13d6da9e6a9d2931987ebdb181ad035c3756c"
+    },
+    "baseTest": {
+      "path": "tests/python/media_tools/test_blockout.py",
+      "name": "test_matting_keeps_every_video_frame_when_audio_ends_early",
+      "sha256": "2396ee37a67313603a5475fc1c5112f2975a23279ab2c7495b5e386c090b11a6"
+    },
+    "method": "Temporary merge of this patch with #1518 and #1528. Both orders gave the same code tree. The original test module from main was copied to test_mainline_blockout.py to run the early-audio control alongside the merged tests.",
+    "tree": "766d12862f80308de1e2128bb12c93d4e36b2c7d",
+    "args": [
+      "-X",
+      "utf8",
+      "-B",
+      "-m",
+      "pytest",
+      "-p",
+      "no:cacheprovider",
+      "-v",
+      "--tb=short",
+      "--color=no",
+      "tests/python/media_tools/test_mainline_blockout.py::test_matting_keeps_every_video_frame_when_audio_ends_early",
+      "tests/python/media_tools/test_tool_tasks.py::test_mask_and_composite_keep_the_content_frame_times",
+      "tests/python/media_tools/test_tool_tasks.py::test_mask_preserves_the_video_track_end_on_a_millisecond_clock",
+      "tests/python/media_tools/test_tool_tasks.py::test_variable_rate_mask_can_still_be_paired_with_depth_from_the_same_source",
+      "tests/python/media_tools/test_blockout.py::test_matting_keeps_every_video_frame_and_matches_audio_to_picture",
+      "tests/python/media_tools/test_tool_tasks.py::test_depth_capture_preserves_the_display_orientation",
+      "tests/python/media_tools/test_tool_tasks.py::test_tracking_uses_the_display_size_of_a_rotated_clip",
+      "tests/python/media_tools/test_tool_tasks.py::test_matting_probes_the_stream_used_for_the_background",
+      "tests/python/media_tools/test_video_blockout.py::test_blockout_uses_the_display_size_of_a_rotated_clip"
+    ],
+    "started": "2027-01-01T01:00:37+08:00",
+    "finished": "2027-01-01T01:01:21+08:00",
+    "exit": 0,
+    "summary": [
+      "17 passed, 1 warning in 37.85s"
+    ],
+    "results": [
+      "tests/python/media_tools/test_mainline_blockout.py::test_matting_keeps_every_video_frame_when_audio_ends_early PASSED",
+      "tests/python/media_tools/test_tool_tasks.py::test_mask_and_composite_keep_the_content_frame_times[False] PASSED",
+      "tests/python/media_tools/test_tool_tasks.py::test_mask_and_composite_keep_the_content_frame_times[True] PASSED",
+      "tests/python/media_tools/test_tool_tasks.py::test_mask_preserves_the_video_track_end_on_a_millisecond_clock PASSED",
+      "tests/python/media_tools/test_tool_tasks.py::test_variable_rate_mask_can_still_be_paired_with_depth_from_the_same_source PASSED",
+      "tests/python/media_tools/test_blockout.py::test_matting_keeps_every_video_frame_and_matches_audio_to_picture[black-0.5] PASSED",
+      "tests/python/media_tools/test_blockout.py::test_matting_keeps_every_video_frame_and_matches_audio_to_picture[green-1.5] PASSED",
+      "tests/python/media_tools/test_blockout.py::test_matting_keeps_every_video_frame_and_matches_audio_to_picture[transparent-0.5] PASSED",
+      "tests/python/media_tools/test_blockout.py::test_matting_keeps_every_video_frame_and_matches_audio_to_picture[transparent-1.5] PASSED",
+      "tests/python/media_tools/test_tool_tasks.py::test_depth_capture_preserves_the_display_orientation PASSED",
+      "tests/python/media_tools/test_tool_tasks.py::test_tracking_uses_the_display_size_of_a_rotated_clip[video-matting-parameters0] PASSED",
+      "tests/python/media_tools/test_tool_tasks.py::test_tracking_uses_the_display_size_of_a_rotated_clip[video-matting-parameters1] PASSED",
+      "tests/python/media_tools/test_tool_tasks.py::test_tracking_uses_the_display_size_of_a_rotated_clip[video-structure-reference-parameters2] PASSED",
+      "tests/python/media_tools/test_tool_tasks.py::test_tracking_uses_the_display_size_of_a_rotated_clip[video-structure-reference-parameters3] PASSED",
+      "tests/python/media_tools/test_tool_tasks.py::test_matting_probes_the_stream_used_for_the_background[black-expected0] PASSED",
+      "tests/python/media_tools/test_tool_tasks.py::test_matting_probes_the_stream_used_for_the_background[mask-expected1] PASSED",
+      "tests/python/media_tools/test_video_blockout.py::test_blockout_uses_the_display_size_of_a_rotated_clip PASSED"
+    ]
+  }
+}
