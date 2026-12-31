@@ -1,9 +1,9 @@
 {
-  "base": "538c7ccf9e6f007a17edf9f5386086d3b46ce00f",
-  "testRevision": "dc42cf2c57fecd03dee2135b0da4f63be3530ac2",
+  "base": "26de8dd9a74dcf9147c30d5855c3ac241e11fc00",
+  "testRevision": "857ef22d4690b317709ce53cb67d6472fa54c921",
   "testSha256": "6a36c9ef14597a3aa8e826b72f137591e68ff0a954646c20234035843e56c83b",
   "productionSha256": "839392abdbb2b9abf55db345462c27774a1bd9ff521eced7c7bd69b4bfe85a5e",
   "exit": 1,
-  "log": "F                                                                        [100%]\n================================== FAILURES ===================================\n____________ test_depth_capture_preserves_the_display_orientation _____________\ntests\\python\\media_tools\\test_tool_tasks.py:1064: in test_depth_capture_preserves_the_display_orientation\n    assert (log[0]['width'], log[0]['height'], log[0]['frames']) == (96, 160, 24)\nE   assert (160, 96, 24) == (96, 160, 24)\nE     \nE     At index 0 diff: 160 != 96\nE     Use -v to get more diff\n=========================== short test summary info ===========================\nFAILED tests/python/media_tools/test_tool_tasks.py::test_depth_capture_preserves_the_display_orientation\n1 failed, 1 warning in 19.49s\n",
-  "checked": "2026-12-31T16:36:23+08:00"
+  "log": "F                                                                        [100%]\n================================== FAILURES ===================================\n____________ test_depth_capture_preserves_the_display_orientation _____________\ntests\\python\\media_tools\\test_tool_tasks.py:1064: in test_depth_capture_preserves_the_display_orientation\n    assert (log[0]['width'], log[0]['height'], log[0]['frames']) == (96, 160, 24)\nE   assert (160, 96, 24) == (96, 160, 24)\nE     \nE     At index 0 diff: 160 != 96\nE     Use -v to get more diff\n=========================== short test summary info ===========================\nFAILED tests/python/media_tools/test_tool_tasks.py::test_depth_capture_preserves_the_display_orientation\n1 failed, 1 warning in 19.61s\n",
+  "checked": "2026-12-31T16:48:50+08:00"
 }

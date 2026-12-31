@@ -1,16 +1,16 @@
 {
-  "checked": "2026-12-31T16:37:02+08:00",
-  "base": "538c7ccf9e6f007a17edf9f5386086d3b46ce00f",
-  "head": "dc42cf2c57fecd03dee2135b0da4f63be3530ac2",
+  "checked": "2026-12-31T16:49:29+08:00",
+  "base": "26de8dd9a74dcf9147c30d5855c3ac241e11fc00",
+  "head": "857ef22d4690b317709ce53cb67d6472fa54c921",
   "mattePullRequest": "https://github.com/ThinkFlowLab/OpenDirector/pull/1518",
   "matteHead": "6099fdc89f3d1499becdaee61e5d2f60c92af396",
-  "localMergeTree": "6e6ef5c6c30abe658db4949a9332be55fe46bf46",
+  "localMergeTree": "78fbd1c51796e9870531d20000c8bf443a9bffd2",
   "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
   "note": "Included repository conftest fixtures. Temporary archives of main, the candidate and a clean local merge tree with PR 1518. Kept the same original matting test file from main for all three. The last run also includes the new depth regression. No upstream branches or PRs changed.",
   "results": [
     {
       "label": "main",
-      "revision": "538c7ccf9e6f007a17edf9f5386086d3b46ce00f",
+      "revision": "26de8dd9a74dcf9147c30d5855c3ac241e11fc00",
       "productionSha256": "839392abdbb2b9abf55db345462c27774a1bd9ff521eced7c7bd69b4bfe85a5e",
       "testSha256": "2396ee37a67313603a5475fc1c5112f2975a23279ab2c7495b5e386c090b11a6",
       "cmd": "-B -m pytest -q --tb=short --disable-warnings tests/python/media_tools/test_blockout.py::test_matting_keeps_every_video_frame_when_audio_ends_early",
@@ -19,21 +19,21 @@
     },
     {
       "label": "candidate",
-      "revision": "dc42cf2c57fecd03dee2135b0da4f63be3530ac2",
+      "revision": "857ef22d4690b317709ce53cb67d6472fa54c921",
       "productionSha256": "a6999709e7866811ceb2f17132a0b264fd5f01966e66b42e91ba980eba9fd7ae",
       "testSha256": "2396ee37a67313603a5475fc1c5112f2975a23279ab2c7495b5e386c090b11a6",
       "cmd": "-B -m pytest -q --tb=short --disable-warnings tests/python/media_tools/test_blockout.py::test_matting_keeps_every_video_frame_when_audio_ends_early",
       "exit": 1,
-      "log": "F                                                                        [100%]\n================================== FAILURES ===================================\n_________ test_matting_keeps_every_video_frame_when_audio_ends_early __________\ntests\\python\\media_tools\\test_blockout.py:311: in test_matting_keeps_every_video_frame_when_audio_ends_early\n    assert info['duration'] == pytest.approx(1, abs=1 / 24)\nE   assert 1.230658 == 1 ± 0.0416667\nE     \nE     comparison failed\nE     Obtained: 1.230658\nE     Expected: 1 ± 0.0416667\n=========================== short test summary info ===========================\nFAILED tests/python/media_tools/test_blockout.py::test_matting_keeps_every_video_frame_when_audio_ends_early\n1 failed in 1.44s\n"
+      "log": "F                                                                        [100%]\n================================== FAILURES ===================================\n_________ test_matting_keeps_every_video_frame_when_audio_ends_early __________\ntests\\python\\media_tools\\test_blockout.py:311: in test_matting_keeps_every_video_frame_when_audio_ends_early\n    assert info['duration'] == pytest.approx(1, abs=1 / 24)\nE   assert 1.230658 == 1 ± 0.0416667\nE     \nE     comparison failed\nE     Obtained: 1.230658\nE     Expected: 1 ± 0.0416667\n=========================== short test summary info ===========================\nFAILED tests/python/media_tools/test_blockout.py::test_matting_keeps_every_video_frame_when_audio_ends_early\n1 failed in 1.27s\n"
     },
     {
       "label": "local-merge-with-1518",
-      "revision": "6e6ef5c6c30abe658db4949a9332be55fe46bf46",
+      "revision": "78fbd1c51796e9870531d20000c8bf443a9bffd2",
       "productionSha256": "0d1fef9b108cee5bfdd59cbc63fade79aed150cb5eb2cc42390265217e6c360c",
       "testSha256": "2396ee37a67313603a5475fc1c5112f2975a23279ab2c7495b5e386c090b11a6",
       "cmd": "-B -m pytest -q --tb=short --disable-warnings tests/python/media_tools/test_blockout.py::test_matting_keeps_every_video_frame_when_audio_ends_early tests/python/media_tools/test_tool_tasks.py::test_depth_capture_preserves_the_display_orientation",
       "exit": 0,
-      "log": "..                                                                       [100%]\n2 passed, 1 warning in 16.61s\n"
+      "log": "..                                                                       [100%]\n2 passed, 1 warning in 17.24s\n"
     }
   ]
 }

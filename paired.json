@@ -1,15 +1,15 @@
 {
-  "base": "538c7ccf9e6f007a17edf9f5386086d3b46ce00f",
-  "head": "dc42cf2c57fecd03dee2135b0da4f63be3530ac2",
+  "base": "26de8dd9a74dcf9147c30d5855c3ac241e11fc00",
+  "head": "857ef22d4690b317709ce53cb67d6472fa54c921",
   "diffSha256": "6a77f8f4c29394e010f287d14bf202145210c6bdd0da7324c9e42a54bd342057",
   "method": "Clean Git archives in isolated test projects. Real Chrome file import, Enhance & audio → Depth video → 480P → Generate, real task and VllmOmniDepth adapter. HTTPX MockTransport intercepts only /v1/videos/depth, stores the multipart video and returns a grayscale re-encode of the same frames using hue=s=0. No model inference.",
   "markers": "White square bounds are [x, y, width, height] in auto-rotated RGB frames where PIL L >= 225. The upper-right patch first appears at frame index 12. All frame indices start at zero.",
   "runs": {
     "base": {
-      "revision": "538c7ccf9e6f007a17edf9f5386086d3b46ce00f",
-      "tree": "47b01500427841c2cc60b9894beeea0876f0a1b4",
+      "revision": "26de8dd9a74dcf9147c30d5855c3ac241e11fc00",
+      "tree": "efdfed34b38777268fc7cd7b9cb22d5dc18a3f62",
       "browser": "159.0.8154.113",
-      "captured_utc": "2026-12-31T08:34:52.567553+00:00",
+      "captured_utc": "2026-12-31T08:53:50.676770+00:00",
       "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
       "httpStatus": 202,
       "finalPlacement": "placed",
@@ -244,18 +244,18 @@
         }
       },
       "files": {
-        "canvas.png": "3a655ea3ab2b94e7a27bec3df28fdc4da9d306024cd197a65da6dd0d5c9cffe7",
+        "canvas.png": "64f602183c92f1a787fac6dc7c816af6b828b61046a3652fc205981bf1fa490f",
         "depth.mp4": "06ed515d03b3e93f0d3b2152413953810d7de27cd5ea9787f54eff688c4f4bcb",
         "pattern.mp4": "2ac84dddae315031121859c1234e219e39e4e79d1207817f6861b8134c19f9ec",
         "request.mp4": "7e0fb00486ffa1b852d6a367e1d82b0a1e49232e27f45e3bce68040ad5c74f62",
-        "selection.png": "03ebdeab3372acc53b84d209ec25db151c100a9c79b6c2dba68ae61a08900846"
+        "selection.png": "ddb4f6ed0a75c5257ae8ce9af8d3b38b6c32a95b45f236aaa007005a0912ebe1"
       }
     },
     "head": {
-      "revision": "dc42cf2c57fecd03dee2135b0da4f63be3530ac2",
-      "tree": "b41d9d171aa3eb685e241ddd0badf3f6d7eb1861",
+      "revision": "857ef22d4690b317709ce53cb67d6472fa54c921",
+      "tree": "bdeb21572dbbd0056fecf23f288394422a0cfcde",
       "browser": "159.0.8154.113",
-      "captured_utc": "2026-12-31T08:38:10.421848+00:00",
+      "captured_utc": "2026-12-31T08:55:39.067556+00:00",
       "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
       "httpStatus": 202,
       "finalPlacement": "placed",
@@ -490,11 +490,11 @@
         }
       },
       "files": {
-        "canvas.png": "a12e7c288034801e3148454ed441956b93e656ac28b3e15af9e7574a048dec4c",
+        "canvas.png": "24e6cd7409bc3936c8e3d77d54a4cc55becd00b4e342bd2030d0f534d2c99b37",
         "depth.mp4": "bbd155bb7b569fd53d51da8c4649b5ef9928bd90c0c261b09427dc3c64c8b21c",
         "pattern.mp4": "2ac84dddae315031121859c1234e219e39e4e79d1207817f6861b8134c19f9ec",
         "request.mp4": "2d39f856a5decf112decf4beb0d4a1c9c1b162c36ce4484bbbb3fb8458a4867d",
-        "selection.png": "6573b37e86385e10c12dea254bf2ba41c208cc9c26a3a1a190ebb09debafeb41"
+        "selection.png": "0f91f0d803dcf346b572494e53983d8c8778222bde62ba430cf17ef38f09087a"
       }
     }
   },
