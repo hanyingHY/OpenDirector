@@ -1,10 +1,10 @@
 {
   "base": "26de8dd9a74dcf9147c30d5855c3ac241e11fc00",
-  "head": "02684bb2246c87ce2fa1f2f4226b009ec8ba9b28",
-  "captured": "2026-12-31T19:58:22+08:00",
-  "diffSha256": "9903af1636c84de6f892039c911454e347c0f0def78106a58f49b548be2feccd",
-  "baselineSha256": "748e02d328cf7771bc2e8797e8ae373089b448c86019da9799f5825725d2b38f",
-  "candidateSha256": "75fc6c1a9c7d8e740b0726592a5edef102c63fa70b0aa61fd5614623ff461b42",
+  "head": "9db13d6da9e6a9d2931987ebdb181ad035c3756c",
+  "captured": "2026-12-31T20:30:56+08:00",
+  "diffSha256": "2acc706fd2a65db6f00781e33014e8addbfd7d058579377ebf2c226102a6edc9",
+  "baselineSha256": "8b49d792f33d1c023d4a9d4ceab51e730f20e49a863965f7ed6e866f2e8338dc",
+  "candidateSha256": "dc443bcce469c78fedc8c453466900d70d04b5b16e10ffb23fd9bf4c1752a4e5",
   "ffmpeg": "9.0.2-full_build-www.gyan.dev",
   "method": "Local CPU. CreationUploads, asset.import, ToolTasks at 480P and the HTTPX depth fixture. The fixture saves the multipart video and returns flat gray frames. Every MP4 is silent H.264, square pixels, 24 frames at 24 fps. The first auto-oriented frame is thresholded at grayscale 128. Marker coordinates are x, y, width, height. sameUpload compares file bytes.",
   "cases": [

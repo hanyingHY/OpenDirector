@@ -1,67 +1,67 @@
 {
   "base": "26de8dd9a74dcf9147c30d5855c3ac241e11fc00",
   "prior": "857ef22d4690b317709ce53cb67d6472fa54c921",
-  "head": "02684bb2246c87ce2fa1f2f4226b009ec8ba9b28",
-  "diffSha256": "9903af1636c84de6f892039c911454e347c0f0def78106a58f49b548be2feccd",
-  "environment": "Windows, Python 3.12.12, FFmpeg 9.0.2. CPU. Local model doubles. The first two runs use the candidate test modules over each indicated production revision.",
+  "head": "9db13d6da9e6a9d2931987ebdb181ad035c3756c",
+  "diffSha256": "2acc706fd2a65db6f00781e33014e8addbfd7d058579377ebf2c226102a6edc9",
+  "environment": "Windows, Python 3.12.12, FFmpeg 9.0.2. Local CPU, HTTPX model doubles. The base and prior runs use the candidate test modules over the indicated production commits.",
   "red": {
-    "checked": "2026-12-31T19:51:00+08:00",
+    "checked": "2026-12-31T20:30:57+08:00",
     "target": "26de8dd9a74dcf9147c30d5855c3ac241e11fc00",
     "revision": "26de8dd9a74dcf9147c30d5855c3ac241e11fc00",
-    "command": "-B -m pytest -q --disable-warnings --tb=short tests/python/media_tools/test_tool_tasks.py tests/python/media_tools/test_video_blockout.py -k \"display_size_of_a_rotated_clip or depth_capture_preserves_the_display_orientation\"",
+    "command": "-B -m pytest -q --disable-warnings --tb=short tests/python/media_tools/test_tool_tasks.py tests/python/media_tools/test_video_blockout.py -k \"display_size_of_a_rotated_clip or depth_capture_preserves_the_display_orientation or matting_probes_the_stream\"",
     "files": {
       "packages/core/src/opendirector/media/processing.py": "839392abdbb2b9abf55db345462c27774a1bd9ff521eced7c7bd69b4bfe85a5e",
       "packages/core/src/opendirector/application/media_tools/tool_video_recipes.py": "fb2241d74cb86bab70fefb387f360415f913bae27222862721171f5114346c2d",
-      "tests/python/media_tools/test_tool_tasks.py": "73878d7a042915e9f80e9e09413f2186e929ef97980857123924055289cb9b46",
+      "tests/python/media_tools/test_tool_tasks.py": "d1261111589ac4ae3f8fec6d92984c6f6b2a4e2909c3e87ae972c0cf7acdc7ab",
       "tests/python/media_tools/test_video_blockout.py": "53a42efaa9a13418e71d16fc1d8910919dce8aeae436230a5ecf871b682c0c3f"
     },
     "exit": 1,
-    "log": "FFFFFF                                                                   [100%]\n================================== FAILURES ===================================\n____________ test_depth_capture_preserves_the_display_orientation _____________\ntests\\python\\media_tools\\test_tool_tasks.py:1068: in test_depth_capture_preserves_the_display_orientation\n    assert (log[0]['width'], log[0]['height'], log[0]['frames']) == (96, 160, 24)\nE   assert (160, 96, 24) == (96, 160, 24)\nE     \nE     At index 0 diff: 160 != 96\nE     Use -v to get more diff\n_ test_tracking_uses_the_display_size_of_a_rotated_clip[video-matting-parameters0] _\ntests\\python\\media_tools\\test_tool_tasks.py:1154: in test_tracking_uses_the_display_size_of_a_rotated_clip\n    assert (clip['width'], clip['height'], int(clip['nb_read_frames'])) == (64, 36, 24)\nE   assert (36, 64, 24) == (64, 36, 24)\nE     \nE     At index 0 diff: 36 != 64\nE     Use -v to get more diff\n_ test_tracking_uses_the_display_size_of_a_rotated_clip[video-matting-parameters1] _\ntests\\python\\media_tools\\test_tool_tasks.py:1154: in test_tracking_uses_the_display_size_of_a_rotated_clip\n    assert (clip['width'], clip['height'], int(clip['nb_read_frames'])) == (64, 36, 24)\nE   assert (36, 64, 24) == (64, 36, 24)\nE     \nE     At index 0 diff: 36 != 64\nE     Use -v to get more diff\n_ test_tracking_uses_the_display_size_of_a_rotated_clip[video-structure-reference-parameters2] _\ntests\\python\\media_tools\\test_tool_tasks.py:1154: in test_tracking_uses_the_display_size_of_a_rotated_clip\n    assert (clip['width'], clip['height'], int(clip['nb_read_frames'])) == (64, 36, 24)\nE   assert (36, 64, 24) == (64, 36, 24)\nE     \nE     At index 0 diff: 36 != 64\nE     Use -v to get more diff\n_ test_tracking_uses_the_display_size_of_a_rotated_clip[video-structure-reference-parameters3] _\ntests\\python\\media_tools\\test_tool_tasks.py:1154: in test_tracking_uses_the_display_size_of_a_rotated_clip\n    assert (clip['width'], clip['height'], int(clip['nb_read_frames'])) == (64, 36, 24)\nE   assert (36, 64, 24) == (64, 36, 24)\nE     \nE     At index 0 diff: 36 != 64\nE     Use -v to get more diff\n____________ test_blockout_uses_the_display_size_of_a_rotated_clip ____________\ntests\\python\\media_tools\\test_video_blockout.py:271: in test_blockout_uses_the_display_size_of_a_rotated_clip\n    assert task['status'] == 'succeeded', task['error']\nE   AssertionError: 跟踪结果与视频的帧数或画面尺寸不一致，无法逐帧对齐。请将视频重新导出为恒定帧率的 H.264 MP4 后再处理。\nE   assert 'failed' == 'succeeded'\nE     \nE     - succeeded\nE     + failed\n=========================== short test summary info ===========================\nFAILED tests/python/media_tools/test_tool_tasks.py::test_depth_capture_preserves_the_display_orientation\nFAILED tests/python/media_tools/test_tool_tasks.py::test_tracking_uses_the_display_size_of_a_rotated_clip[video-matting-parameters0]\nFAILED tests/python/media_tools/test_tool_tasks.py::test_tracking_uses_the_display_size_of_a_rotated_clip[video-matting-parameters1]\nFAILED tests/python/media_tools/test_tool_tasks.py::test_tracking_uses_the_display_size_of_a_rotated_clip[video-structure-reference-parameters2]\nFAILED tests/python/media_tools/test_tool_tasks.py::test_tracking_uses_the_display_size_of_a_rotated_clip[video-structure-reference-parameters3]\nFAILED tests/python/media_tools/test_video_blockout.py::test_blockout_uses_the_display_size_of_a_rotated_clip\n6 failed, 90 deselected, 1 warning in 16.33s\n"
+    "log": "FFFFF.FF                                                                 [100%]\n================================== FAILURES ===================================\n____________ test_depth_capture_preserves_the_display_orientation _____________\ntests\\python\\media_tools\\test_tool_tasks.py:1068: in test_depth_capture_preserves_the_display_orientation\n    assert (log[0]['width'], log[0]['height'], log[0]['frames']) == (96, 160, 24)\nE   assert (160, 96, 24) == (96, 160, 24)\nE     \nE     At index 0 diff: 160 != 96\nE     Use -v to get more diff\n_ test_tracking_uses_the_display_size_of_a_rotated_clip[video-matting-parameters0] _\ntests\\python\\media_tools\\test_tool_tasks.py:1154: in test_tracking_uses_the_display_size_of_a_rotated_clip\n    assert (clip['width'], clip['height'], int(clip['nb_read_frames'])) == (64, 36, 24)\nE   assert (36, 64, 24) == (64, 36, 24)\nE     \nE     At index 0 diff: 36 != 64\nE     Use -v to get more diff\n_ test_tracking_uses_the_display_size_of_a_rotated_clip[video-matting-parameters1] _\ntests\\python\\media_tools\\test_tool_tasks.py:1154: in test_tracking_uses_the_display_size_of_a_rotated_clip\n    assert (clip['width'], clip['height'], int(clip['nb_read_frames'])) == (64, 36, 24)\nE   assert (36, 64, 24) == (64, 36, 24)\nE     \nE     At index 0 diff: 36 != 64\nE     Use -v to get more diff\n_ test_tracking_uses_the_display_size_of_a_rotated_clip[video-structure-reference-parameters2] _\ntests\\python\\media_tools\\test_tool_tasks.py:1154: in test_tracking_uses_the_display_size_of_a_rotated_clip\n    assert (clip['width'], clip['height'], int(clip['nb_read_frames'])) == (64, 36, 24)\nE   assert (36, 64, 24) == (64, 36, 24)\nE     \nE     At index 0 diff: 36 != 64\nE     Use -v to get more diff\n_ test_tracking_uses_the_display_size_of_a_rotated_clip[video-structure-reference-parameters3] _\ntests\\python\\media_tools\\test_tool_tasks.py:1154: in test_tracking_uses_the_display_size_of_a_rotated_clip\n    assert (clip['width'], clip['height'], int(clip['nb_read_frames'])) == (64, 36, 24)\nE   assert (36, 64, 24) == (64, 36, 24)\nE     \nE     At index 0 diff: 36 != 64\nE     Use -v to get more diff\n___ test_matting_probes_the_stream_used_for_the_background[mask-expected1] ____\ntests\\python\\media_tools\\test_tool_tasks.py:1172: in test_matting_probes_the_stream_used_for_the_background\n    assert (tracked['width'], tracked['height']) == expected\nE   assert (64, 36) == (96, 160)\nE     \nE     At index 0 diff: 64 != 96\nE     Use -v to get more diff\n____________ test_blockout_uses_the_display_size_of_a_rotated_clip ____________\ntests\\python\\media_tools\\test_video_blockout.py:271: in test_blockout_uses_the_display_size_of_a_rotated_clip\n    assert task['status'] == 'succeeded', task['error']\nE   AssertionError: 跟踪结果与视频的帧数或画面尺寸不一致，无法逐帧对齐。请将视频重新导出为恒定帧率的 H.264 MP4 后再处理。\nE   assert 'failed' == 'succeeded'\nE     \nE     - succeeded\nE     + failed\n=========================== short test summary info ===========================\nFAILED tests/python/media_tools/test_tool_tasks.py::test_depth_capture_preserves_the_display_orientation\nFAILED tests/python/media_tools/test_tool_tasks.py::test_tracking_uses_the_display_size_of_a_rotated_clip[video-matting-parameters0]\nFAILED tests/python/media_tools/test_tool_tasks.py::test_tracking_uses_the_display_size_of_a_rotated_clip[video-matting-parameters1]\nFAILED tests/python/media_tools/test_tool_tasks.py::test_tracking_uses_the_display_size_of_a_rotated_clip[video-structure-reference-parameters2]\nFAILED tests/python/media_tools/test_tool_tasks.py::test_tracking_uses_the_display_size_of_a_rotated_clip[video-structure-reference-parameters3]\nFAILED tests/python/media_tools/test_tool_tasks.py::test_matting_probes_the_stream_used_for_the_background[mask-expected1]\nFAILED tests/python/media_tools/test_video_blockout.py::test_blockout_uses_the_display_size_of_a_rotated_clip\n7 failed, 1 passed, 90 deselected, 1 warning in 42.17s\n"
   },
   "published-control": {
-    "checked": "2026-12-31T19:51:17+08:00",
+    "checked": "2026-12-31T20:31:37+08:00",
     "target": "26de8dd9a74dcf9147c30d5855c3ac241e11fc00",
     "revision": "857ef22d4690b317709ce53cb67d6472fa54c921",
-    "command": "-B -m pytest -q --disable-warnings --tb=short tests/python/media_tools/test_tool_tasks.py tests/python/media_tools/test_video_blockout.py -k \"display_size_of_a_rotated_clip or depth_capture_preserves_the_display_orientation\"",
+    "command": "-B -m pytest -q --disable-warnings --tb=short tests/python/media_tools/test_tool_tasks.py tests/python/media_tools/test_video_blockout.py -k \"display_size_of_a_rotated_clip or depth_capture_preserves_the_display_orientation or matting_probes_the_stream\"",
     "files": {
       "packages/core/src/opendirector/media/processing.py": "a6999709e7866811ceb2f17132a0b264fd5f01966e66b42e91ba980eba9fd7ae",
       "packages/core/src/opendirector/application/media_tools/tool_video_recipes.py": "ce5d38cd6ca111d76da9f499fc4a5b7327fb872abadbf777b0607305ffea10c7",
-      "tests/python/media_tools/test_tool_tasks.py": "73878d7a042915e9f80e9e09413f2186e929ef97980857123924055289cb9b46",
+      "tests/python/media_tools/test_tool_tasks.py": "d1261111589ac4ae3f8fec6d92984c6f6b2a4e2909c3e87ae972c0cf7acdc7ab",
       "tests/python/media_tools/test_video_blockout.py": "53a42efaa9a13418e71d16fc1d8910919dce8aeae436230a5ecf871b682c0c3f"
     },
     "exit": 1,
-    "log": ".FFFFF                                                                   [100%]\n================================== FAILURES ===================================\n_ test_tracking_uses_the_display_size_of_a_rotated_clip[video-matting-parameters0] _\ntests\\python\\media_tools\\test_tool_tasks.py:1154: in test_tracking_uses_the_display_size_of_a_rotated_clip\n    assert (clip['width'], clip['height'], int(clip['nb_read_frames'])) == (64, 36, 24)\nE   assert (36, 64, 24) == (64, 36, 24)\nE     \nE     At index 0 diff: 36 != 64\nE     Use -v to get more diff\n_ test_tracking_uses_the_display_size_of_a_rotated_clip[video-matting-parameters1] _\ntests\\python\\media_tools\\test_tool_tasks.py:1154: in test_tracking_uses_the_display_size_of_a_rotated_clip\n    assert (clip['width'], clip['height'], int(clip['nb_read_frames'])) == (64, 36, 24)\nE   assert (36, 64, 24) == (64, 36, 24)\nE     \nE     At index 0 diff: 36 != 64\nE     Use -v to get more diff\n_ test_tracking_uses_the_display_size_of_a_rotated_clip[video-structure-reference-parameters2] _\ntests\\python\\media_tools\\test_tool_tasks.py:1154: in test_tracking_uses_the_display_size_of_a_rotated_clip\n    assert (clip['width'], clip['height'], int(clip['nb_read_frames'])) == (64, 36, 24)\nE   assert (36, 64, 24) == (64, 36, 24)\nE     \nE     At index 0 diff: 36 != 64\nE     Use -v to get more diff\n_ test_tracking_uses_the_display_size_of_a_rotated_clip[video-structure-reference-parameters3] _\ntests\\python\\media_tools\\test_tool_tasks.py:1154: in test_tracking_uses_the_display_size_of_a_rotated_clip\n    assert (clip['width'], clip['height'], int(clip['nb_read_frames'])) == (64, 36, 24)\nE   assert (36, 64, 24) == (64, 36, 24)\nE     \nE     At index 0 diff: 36 != 64\nE     Use -v to get more diff\n____________ test_blockout_uses_the_display_size_of_a_rotated_clip ____________\ntests\\python\\media_tools\\test_video_blockout.py:271: in test_blockout_uses_the_display_size_of_a_rotated_clip\n    assert task['status'] == 'succeeded', task['error']\nE   AssertionError: 跟踪结果与视频的帧数或画面尺寸不一致，无法逐帧对齐。请将视频重新导出为恒定帧率的 H.264 MP4 后再处理。\nE   assert 'failed' == 'succeeded'\nE     \nE     - succeeded\nE     + failed\n=========================== short test summary info ===========================\nFAILED tests/python/media_tools/test_tool_tasks.py::test_tracking_uses_the_display_size_of_a_rotated_clip[video-matting-parameters0]\nFAILED tests/python/media_tools/test_tool_tasks.py::test_tracking_uses_the_display_size_of_a_rotated_clip[video-matting-parameters1]\nFAILED tests/python/media_tools/test_tool_tasks.py::test_tracking_uses_the_display_size_of_a_rotated_clip[video-structure-reference-parameters2]\nFAILED tests/python/media_tools/test_tool_tasks.py::test_tracking_uses_the_display_size_of_a_rotated_clip[video-structure-reference-parameters3]\nFAILED tests/python/media_tools/test_video_blockout.py::test_blockout_uses_the_display_size_of_a_rotated_clip\n5 failed, 1 passed, 90 deselected, 1 warning in 12.42s\n"
+    "log": ".FFFF.FF                                                                 [100%]\n================================== FAILURES ===================================\n_ test_tracking_uses_the_display_size_of_a_rotated_clip[video-matting-parameters0] _\ntests\\python\\media_tools\\test_tool_tasks.py:1154: in test_tracking_uses_the_display_size_of_a_rotated_clip\n    assert (clip['width'], clip['height'], int(clip['nb_read_frames'])) == (64, 36, 24)\nE   assert (36, 64, 24) == (64, 36, 24)\nE     \nE     At index 0 diff: 36 != 64\nE     Use -v to get more diff\n_ test_tracking_uses_the_display_size_of_a_rotated_clip[video-matting-parameters1] _\ntests\\python\\media_tools\\test_tool_tasks.py:1154: in test_tracking_uses_the_display_size_of_a_rotated_clip\n    assert (clip['width'], clip['height'], int(clip['nb_read_frames'])) == (64, 36, 24)\nE   assert (36, 64, 24) == (64, 36, 24)\nE     \nE     At index 0 diff: 36 != 64\nE     Use -v to get more diff\n_ test_tracking_uses_the_display_size_of_a_rotated_clip[video-structure-reference-parameters2] _\ntests\\python\\media_tools\\test_tool_tasks.py:1154: in test_tracking_uses_the_display_size_of_a_rotated_clip\n    assert (clip['width'], clip['height'], int(clip['nb_read_frames'])) == (64, 36, 24)\nE   assert (36, 64, 24) == (64, 36, 24)\nE     \nE     At index 0 diff: 36 != 64\nE     Use -v to get more diff\n_ test_tracking_uses_the_display_size_of_a_rotated_clip[video-structure-reference-parameters3] _\ntests\\python\\media_tools\\test_tool_tasks.py:1154: in test_tracking_uses_the_display_size_of_a_rotated_clip\n    assert (clip['width'], clip['height'], int(clip['nb_read_frames'])) == (64, 36, 24)\nE   assert (36, 64, 24) == (64, 36, 24)\nE     \nE     At index 0 diff: 36 != 64\nE     Use -v to get more diff\n___ test_matting_probes_the_stream_used_for_the_background[mask-expected1] ____\ntests\\python\\media_tools\\test_tool_tasks.py:1172: in test_matting_probes_the_stream_used_for_the_background\n    assert (tracked['width'], tracked['height']) == expected\nE   assert (64, 36) == (96, 160)\nE     \nE     At index 0 diff: 64 != 96\nE     Use -v to get more diff\n____________ test_blockout_uses_the_display_size_of_a_rotated_clip ____________\ntests\\python\\media_tools\\test_video_blockout.py:271: in test_blockout_uses_the_display_size_of_a_rotated_clip\n    assert task['status'] == 'succeeded', task['error']\nE   AssertionError: 跟踪结果与视频的帧数或画面尺寸不一致，无法逐帧对齐。请将视频重新导出为恒定帧率的 H.264 MP4 后再处理。\nE   assert 'failed' == 'succeeded'\nE     \nE     - succeeded\nE     + failed\n=========================== short test summary info ===========================\nFAILED tests/python/media_tools/test_tool_tasks.py::test_tracking_uses_the_display_size_of_a_rotated_clip[video-matting-parameters0]\nFAILED tests/python/media_tools/test_tool_tasks.py::test_tracking_uses_the_display_size_of_a_rotated_clip[video-matting-parameters1]\nFAILED tests/python/media_tools/test_tool_tasks.py::test_tracking_uses_the_display_size_of_a_rotated_clip[video-structure-reference-parameters2]\nFAILED tests/python/media_tools/test_tool_tasks.py::test_tracking_uses_the_display_size_of_a_rotated_clip[video-structure-reference-parameters3]\nFAILED tests/python/media_tools/test_tool_tasks.py::test_matting_probes_the_stream_used_for_the_background[mask-expected1]\nFAILED tests/python/media_tools/test_video_blockout.py::test_blockout_uses_the_display_size_of_a_rotated_clip\n6 failed, 2 passed, 90 deselected, 1 warning in 28.78s\n"
   },
   "focused": {
-    "checked": "2026-12-31T19:55:46+08:00",
+    "checked": "2026-12-31T20:29:54+08:00",
     "target": "26de8dd9a74dcf9147c30d5855c3ac241e11fc00",
-    "revision": "02684bb2246c87ce2fa1f2f4226b009ec8ba9b28",
-    "command": "-B -m pytest -q --disable-warnings --tb=short tests/python/media_tools/test_tool_tasks.py tests/python/media_tools/test_video_blockout.py -k \"display_size_of_a_rotated_clip or depth_capture_preserves_the_display_orientation\"",
+    "revision": "9db13d6da9e6a9d2931987ebdb181ad035c3756c",
+    "command": "-B -m pytest -q --disable-warnings --tb=short tests/python/media_tools/test_tool_tasks.py tests/python/media_tools/test_video_blockout.py -k \"display_size_of_a_rotated_clip or depth_capture_preserves_the_display_orientation or matting_probes_the_stream\"",
     "files": {
-      "packages/core/src/opendirector/media/processing.py": "dac04e1fe48364250688d882f6b3398f04295c982d3b4cd71896ca67c9654e2d",
-      "packages/core/src/opendirector/application/media_tools/tool_video_recipes.py": "e835014ffb89540b2154335493a27fb96a675b8a5a5228c3b912da6a851cc2f0",
-      "tests/python/media_tools/test_tool_tasks.py": "73878d7a042915e9f80e9e09413f2186e929ef97980857123924055289cb9b46",
+      "packages/core/src/opendirector/media/processing.py": "68018f44964d98978f4b260131f7a2adfdee8a28118ef83ddaf4006b195779d1",
+      "packages/core/src/opendirector/application/media_tools/tool_video_recipes.py": "cd6166d34ce42c5b2f7382f90beac583f18d2c6c5728846c6245001aa82ddb58",
+      "tests/python/media_tools/test_tool_tasks.py": "d1261111589ac4ae3f8fec6d92984c6f6b2a4e2909c3e87ae972c0cf7acdc7ab",
       "tests/python/media_tools/test_video_blockout.py": "53a42efaa9a13418e71d16fc1d8910919dce8aeae436230a5ecf871b682c0c3f"
     },
     "exit": 0,
-    "log": "......                                                                   [100%]\n6 passed, 90 deselected, 1 warning in 21.15s\n"
+    "log": "........                                                                 [100%]\n8 passed, 90 deselected, 1 warning in 20.19s\n"
   },
   "related": {
-    "checked": "2026-12-31T20:03:19+08:00",
+    "checked": "2026-12-31T20:38:01+08:00",
     "target": "26de8dd9a74dcf9147c30d5855c3ac241e11fc00",
-    "revision": "02684bb2246c87ce2fa1f2f4226b009ec8ba9b28",
+    "revision": "9db13d6da9e6a9d2931987ebdb181ad035c3756c",
     "command": "-B -m pytest -q --disable-warnings --tb=short tests/python/media_tools/test_tool_tasks.py tests/python/media_tools/test_video_blockout.py tests/python/media_tools/test_blockout.py tests/python/assets/test_creation_assets.py",
     "files": {
-      "packages/core/src/opendirector/media/processing.py": "dac04e1fe48364250688d882f6b3398f04295c982d3b4cd71896ca67c9654e2d",
-      "packages/core/src/opendirector/application/media_tools/tool_video_recipes.py": "e835014ffb89540b2154335493a27fb96a675b8a5a5228c3b912da6a851cc2f0",
-      "tests/python/media_tools/test_tool_tasks.py": "73878d7a042915e9f80e9e09413f2186e929ef97980857123924055289cb9b46",
+      "packages/core/src/opendirector/media/processing.py": "68018f44964d98978f4b260131f7a2adfdee8a28118ef83ddaf4006b195779d1",
+      "packages/core/src/opendirector/application/media_tools/tool_video_recipes.py": "cd6166d34ce42c5b2f7382f90beac583f18d2c6c5728846c6245001aa82ddb58",
+      "tests/python/media_tools/test_tool_tasks.py": "d1261111589ac4ae3f8fec6d92984c6f6b2a4e2909c3e87ae972c0cf7acdc7ab",
       "tests/python/media_tools/test_video_blockout.py": "53a42efaa9a13418e71d16fc1d8910919dce8aeae436230a5ecf871b682c0c3f"
     },
     "exit": 1,
-    "log": "........................................................................ [ 39%]\n....................................F................................... [ 79%]\n....................s..s..............                                   [100%]\n================================== FAILURES ===================================\n_________ test_matting_keeps_every_video_frame_when_audio_ends_early __________\ntests\\python\\media_tools\\test_blockout.py:311: in test_matting_keeps_every_video_frame_when_audio_ends_early\n    assert info['duration'] == pytest.approx(1, abs=1 / 24)\nE   assert 1.230658 == 1 ± 0.0416667\nE     \nE     comparison failed\nE     Obtained: 1.230658\nE     Expected: 1 ± 0.0416667\n=========================== short test summary info ===========================\nFAILED tests/python/media_tools/test_blockout.py::test_matting_keeps_every_video_frame_when_audio_ends_early\n1 failed, 179 passed, 2 skipped, 1 warning in 448.79s (0:07:28)\n"
+    "log": "........................................................................ [ 39%]\n......................................F................................. [ 78%]\n......................s..s..............                                 [100%]\n================================== FAILURES ===================================\n_________ test_matting_keeps_every_video_frame_when_audio_ends_early __________\ntests\\python\\media_tools\\test_blockout.py:311: in test_matting_keeps_every_video_frame_when_audio_ends_early\n    assert info['duration'] == pytest.approx(1, abs=1 / 24)\nE   assert 1.230658 == 1 ± 0.0416667\nE     \nE     comparison failed\nE     Obtained: 1.230658\nE     Expected: 1 ± 0.0416667\n=========================== short test summary info ===========================\nFAILED tests/python/media_tools/test_blockout.py::test_matting_keeps_every_video_frame_when_audio_ends_early\n1 failed, 181 passed, 2 skipped, 1 warning in 481.63s (0:08:01)\n"
   },
   "matte-baseline": {
-    "checked": "2026-12-31T19:59:46+08:00",
+    "checked": "2026-12-31T20:31:48+08:00",
     "target": "26de8dd9a74dcf9147c30d5855c3ac241e11fc00",
     "revision": "26de8dd9a74dcf9147c30d5855c3ac241e11fc00",
     "command": "-B -m pytest -q --disable-warnings --tb=short tests/python/media_tools/test_blockout.py::test_matting_keeps_every_video_frame_when_audio_ends_early",
@@ -72,96 +72,63 @@
       "tests/python/media_tools/test_video_blockout.py": "619391203bfe4a708045d73f26b261b12e0e8a1ed99a0e29dfe5596fd93e72d3"
     },
     "exit": 1,
-    "log": "F                                                                        [100%]\n================================== FAILURES ===================================\n_________ test_matting_keeps_every_video_frame_when_audio_ends_early __________\ntests\\python\\media_tools\\test_blockout.py:311: in test_matting_keeps_every_video_frame_when_audio_ends_early\n    assert info['duration'] == pytest.approx(1, abs=1 / 24)\nE   assert 1.230658 == 1 ± 0.0416667\nE     \nE     comparison failed\nE     Obtained: 1.230658\nE     Expected: 1 ± 0.0416667\n=========================== short test summary info ===========================\nFAILED tests/python/media_tools/test_blockout.py::test_matting_keeps_every_video_frame_when_audio_ends_early\n1 failed in 1.64s\n"
+    "log": "F                                                                        [100%]\n================================== FAILURES ===================================\n_________ test_matting_keeps_every_video_frame_when_audio_ends_early __________\ntests\\python\\media_tools\\test_blockout.py:311: in test_matting_keeps_every_video_frame_when_audio_ends_early\n    assert info['duration'] == pytest.approx(1, abs=1 / 24)\nE   assert 1.230658 == 1 ± 0.0416667\nE     \nE     comparison failed\nE     Obtained: 1.230658\nE     Expected: 1 ± 0.0416667\n=========================== short test summary info ===========================\nFAILED tests/python/media_tools/test_blockout.py::test_matting_keeps_every_video_frame_when_audio_ends_early\n1 failed in 1.98s\n"
   },
   "with-1518": {
-    "checked": "2026-12-31T20:00:24+08:00",
+    "checked": "2026-12-31T20:31:05+08:00",
     "base": "26de8dd9a74dcf9147c30d5855c3ac241e11fc00",
-    "tracking": "02684bb2246c87ce2fa1f2f4226b009ec8ba9b28",
+    "tracking": "9db13d6da9e6a9d2931987ebdb181ad035c3756c",
     "matting": "6099fdc89f3d1499becdaee61e5d2f60c92af396",
-    "combinedTree": "53e407d7b0963d1b29833b007bb6ac72a9f0b4a4",
-    "method": "Isolated merge-tree archive with the separate audio fix. Replayed the same local segmentation doubles. All eight uploads match the tracking candidate. All four black results have its exact H.264 and RGB24 hashes.",
-    "pairedRecord": "fa5b64cca784803bca4d8c048335b825f3252b4a8450c500e39ac3dbb1f2be75",
-    "cases": [
-      {
-        "angle": 0,
-        "fixture": "stock",
-        "candidateAudioSeconds": "16.192000",
-        "combined": {
-          "h264Sha256": "f2cea07bb3f9f2511f60bf65b984aae70530ee9cf7c225cf9ad8c2188dff7b4b",
-          "rgb24Sha256": "c187510c91506e7f1f1e9915b74afd61d70e4fad5105e2137e72b35340074cb0",
-          "videoSeconds": "1.000000",
-          "aacSeconds": "1.000000",
-          "aacFrames": 48
-        }
+    "combinedTree": "26d835bca1afe22f99b9150f867dcc3b3f527f1d",
+    "method": "Local merge-tree archive with the audio fix. Ran the eight candidate cases and the four audio regressions. Then restored the original test module from the base and ran the original early-audio test.",
+    "tests": {
+      "checked": "2026-12-31T20:31:02+08:00",
+      "target": "26de8dd9a74dcf9147c30d5855c3ac241e11fc00",
+      "revision": "26d835bca1afe22f99b9150f867dcc3b3f527f1d",
+      "command": "-B -m pytest -q --disable-warnings --tb=short tests/python/media_tools/test_tool_tasks.py tests/python/media_tools/test_video_blockout.py tests/python/media_tools/test_blockout.py -k \"display_size_of_a_rotated_clip or depth_capture_preserves_the_display_orientation or matting_probes_the_stream or matting_keeps_every_video_frame_and_matches_audio_to_picture\"",
+      "files": {
+        "packages/core/src/opendirector/media/processing.py": "8342bbc022d99d4441ef1bfa911df322394a5ad9fe5971936ae68dd9803a294b",
+        "packages/core/src/opendirector/application/media_tools/tool_video_recipes.py": "cd6166d34ce42c5b2f7382f90beac583f18d2c6c5728846c6245001aa82ddb58",
+        "tests/python/media_tools/test_tool_tasks.py": "d1261111589ac4ae3f8fec6d92984c6f6b2a4e2909c3e87ae972c0cf7acdc7ab",
+        "tests/python/media_tools/test_video_blockout.py": "53a42efaa9a13418e71d16fc1d8910919dce8aeae436230a5ecf871b682c0c3f"
       },
-      {
-        "angle": 0,
-        "fixture": "marker",
-        "candidateAudioSeconds": "15.082667",
-        "combined": {
-          "h264Sha256": "d3aa1080545b74ef971118687042f59966d5b3799c17c1952a71b4e0e9441f30",
-          "rgb24Sha256": "7e7ae32db126cf04e6bf3c5df5761945171f82ab70886ffcd2dfb3b9dcbd164e",
-          "videoSeconds": "1.000000",
-          "aacSeconds": "1.000000",
-          "aacFrames": 48
-        }
-      },
-      {
-        "angle": 90,
-        "fixture": "stock",
-        "candidateAudioSeconds": "6.357333",
-        "combined": {
-          "h264Sha256": "4b3d2384750a9fd81e5d6f0c71302a5c8a2bfbad54633314d0c478486569ae8c",
-          "rgb24Sha256": "8d49df3b6c306ae2d3f5ef0788ca3c361f0cfd3aea772f5c37df673daccf7ece",
-          "videoSeconds": "1.000000",
-          "aacSeconds": "1.000000",
-          "aacFrames": 48
-        }
-      },
-      {
-        "angle": 90,
-        "fixture": "marker",
-        "candidateAudioSeconds": "7.040000",
-        "combined": {
-          "h264Sha256": "880801f1456ed437de1d05f78b6e3c4782f9eb20356706961924611f1ab8a3de",
-          "rgb24Sha256": "38f76e48497f4b2428048a05e9597ddb818c53d3962255d7083e757544f29092",
-          "videoSeconds": "1.000000",
-          "aacSeconds": "1.000000",
-          "aacFrames": 48
-        }
-      }
-    ],
-    "modules": {
-      "packages/core/src/opendirector/media/processing.py": "632db346e59a66689c6d8b002974a8dc1dc5aed047e76d448d8de399b34fe984",
-      "packages/core/src/opendirector/application/media_tools/tool_video_recipes.py": "e835014ffb89540b2154335493a27fb96a675b8a5a5228c3b912da6a851cc2f0",
-      "tests/python/media_tools/test_tool_tasks.py": "73878d7a042915e9f80e9e09413f2186e929ef97980857123924055289cb9b46",
-      "tests/python/media_tools/test_video_blockout.py": "53a42efaa9a13418e71d16fc1d8910919dce8aeae436230a5ecf871b682c0c3f",
-      "tests/python/media_tools/test_blockout.py": "8b15423666fd5eb68de958d08a06cc61ac551e762663c610076ce45d525abc52"
+      "exit": 0,
+      "log": "............                                                             [100%]\n12 passed, 102 deselected, 1 warning in 47.03s\n"
     },
-    "command": "-B -m pytest -q --disable-warnings --tb=short -v tests/python/media_tools/test_tool_tasks.py tests/python/media_tools/test_video_blockout.py tests/python/media_tools/test_blockout.py -k \"display_size_of_a_rotated_clip or depth_capture_preserves_the_display_orientation or matting_keeps_every_video_frame_and_matches_audio_to_picture\"",
-    "exit": 0,
-    "log": "============================= test session starts =============================\nplatform win32 -- Python 3.12.12, pytest-9.1.1, pluggy-1.7.0\nrootdir: <archive>\nconfigfile: pyproject.toml\nplugins: anyio-4.15.1, platformdirs-4.16.0, xdist-3.9.0\ncollected 112 items / 102 deselected / 10 selected\n\ntests\\python\\media_tools\\test_tool_tasks.py .....                        [ 50%]\ntests\\python\\media_tools\\test_video_blockout.py .                        [ 60%]\ntests\\python\\media_tools\\test_blockout.py ....                           [100%]\n\n=============== 10 passed, 102 deselected, 1 warning in 15.00s ================\n"
+    "original": {
+      "checked": "2026-12-31T20:31:05+08:00",
+      "target": "26de8dd9a74dcf9147c30d5855c3ac241e11fc00",
+      "revision": "26d835bca1afe22f99b9150f867dcc3b3f527f1d",
+      "command": "-B -m pytest -q --disable-warnings --tb=short tests/python/media_tools/test_blockout.py::test_matting_keeps_every_video_frame_when_audio_ends_early",
+      "files": {
+        "packages/core/src/opendirector/media/processing.py": "8342bbc022d99d4441ef1bfa911df322394a5ad9fe5971936ae68dd9803a294b",
+        "packages/core/src/opendirector/application/media_tools/tool_video_recipes.py": "cd6166d34ce42c5b2f7382f90beac583f18d2c6c5728846c6245001aa82ddb58",
+        "tests/python/media_tools/test_tool_tasks.py": "d1261111589ac4ae3f8fec6d92984c6f6b2a4e2909c3e87ae972c0cf7acdc7ab",
+        "tests/python/media_tools/test_video_blockout.py": "53a42efaa9a13418e71d16fc1d8910919dce8aeae436230a5ecf871b682c0c3f"
+      },
+      "exit": 0,
+      "log": ".                                                                        [100%]\n1 passed in 1.06s\n"
+    }
   },
   "static": {
     "diff": {
+      "command": "git diff --check 26de8dd9a74dcf9147c30d5855c3ac241e11fc00...9db13d6da9e6a9d2931987ebdb181ad035c3756c",
       "exit": 0,
-      "command": "git diff --check 26de8dd9a74dcf9147c30d5855c3ac241e11fc00...02684bb2246c87ce2fa1f2f4226b009ec8ba9b28",
       "output": ""
     },
     "hooks": {
+      "command": "python.exe -m pre_commit run --from-ref 26de8dd9a74dcf9147c30d5855c3ac241e11fc00 --to-ref 9db13d6da9e6a9d2931987ebdb181ad035c3756c",
       "exit": 0,
-      "command": "python.exe -m pre_commit run --from-ref 26de8dd9a74dcf9147c30d5855c3ac241e11fc00 --to-ref 02684bb2246c87ce2fa1f2f4226b009ec8ba9b28",
       "output": "check yaml...........................................(no files to check)Skipped\ncheck json...........................................(no files to check)Skipped\ncheck toml...........................................(no files to check)Skipped\ncheck python ast.........................................................Passed\ncheck for merge conflicts................................................Passed\ndebug statements (python)................................................Passed\nfix end of files.........................................................Passed\nmixed line ending........................................................Passed\ntrim trailing whitespace.................................................Passed\nLint GitHub Actions workflow files...................(no files to check)Skipped\n"
     },
-    "imports": {
-      "exit": 0,
+    "import": {
       "command": "lint-imports.exe",
+      "exit": 0,
       "output": "---------\n\nAnalyzed 326 files, 1522 dependencies.\n--------------------------------------\n\nApplication does not depend on infrastructure KEPT\nInfrastructure does not depend on application KEPT\nPorts stay inside the boundary KEPT\nDomain stays inside the boundary KEPT\nShared ComfyUI services do not depend on model implementations KEPT\n\nContracts: 5 kept, 0 broken.\n"
     },
     "generated": {
-      "exit": 0,
       "command": "python.exe scripts/generate_contracts.py --check",
+      "exit": 0,
       "output": "Creation contracts verified\n"
     }
   },
@@ -332,5 +299,6 @@
         ]
       }
     ]
-  }
+  },
+  "ffmpegScope": "Standalone one-frame framecrc probe on the same synthetic MP4. The version matrix covers the default stream-selection branch only."
 }
