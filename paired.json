@@ -1,0 +1,668 @@
+{
+  "base": "34f1f13df46ee35ed16266cfe1f7dd4c54ee8fac",
+  "head": "647477e90f3a6197fb51bb4b70ac439c29a1c74b",
+  "diffSha256": "26b43e82879a799b20333dc76f284db129c066cf8af99b77c98853edc98e8fea",
+  "method": "Isolated Chrome canvas, real Product replacement task and OpenAIImages HTTP multipart adapter. The loopback server declares image editing capabilities and returns the primary image bytes in b64_json. Default 2K output with empty prompt. The browser test server solid-red image substitute is disabled. No model inference.",
+  "product": "Synthetic 192x192 PNG, RGB (255,0,0). Alpha is 0 on x=0..47, 128 on x=48..143 and 255 on x=144..191.",
+  "scene": "Synthetic solid blue RGB (0,0,255). Selection uses the same proportions on each canvas. The scene long edge equals the requested 2K output for native masking. The smaller scene takes the legacy path.",
+  "sourceOver": "Expected center RGB = (255,0,0) * 128/255 + (0,0,255) * 127/255 = (128,0,127). Each output retains the default feather around the selection.",
+  "screenshotCenterXY": [
+    1200,
+    442
+  ],
+  "runs": {
+    "native": {
+      "base": {
+        "revision": "34f1f13df46ee35ed16266cfe1f7dd4c54ee8fac",
+        "tree": "828c1251254c74b99afa4a96c9d7b480edca7096",
+        "capturedUtc": "2026-12-31T06:25:50.336704+00:00",
+        "browser": "159.0.8154.113",
+        "inputs": {
+          "scene.png": "ae1b4bc8061caba064f2e861153450d96419f087b843b40182ea11b3d720db7e",
+          "product.png": "82ca93530e626d740850635f4395c121b8345d0a4ec1f610f502522d1afc6d04"
+        },
+        "boxes": [
+          {
+            "x": 256,
+            "y": 255.9999740178757,
+            "width": 1536,
+            "height": 1023.9999740178757
+          }
+        ],
+        "mode": "native_mask",
+        "httpStatus": 202,
+        "placement": "placed",
+        "canvasCenter": [
+          74,
+          48,
+          203
+        ],
+        "samples": {
+          "image.png": {
+            "size": [
+              2048,
+              1536
+            ],
+            "mode": "RGB",
+            "values": {
+              "outside": [
+                0,
+                0,
+                255
+              ],
+              "padding": [
+                0,
+                0,
+                255
+              ],
+              "transparent": [
+                0,
+                0,
+                255
+              ],
+              "translucent": [
+                74,
+                48,
+                203
+              ],
+              "opaque": [
+                255,
+                0,
+                0
+              ]
+            }
+          },
+          "output.png": {
+            "size": [
+              2048,
+              1536
+            ],
+            "mode": "RGBA",
+            "values": {
+              "outside": [
+                0,
+                0,
+                255
+              ],
+              "padding": [
+                0,
+                0,
+                255
+              ],
+              "transparent": [
+                0,
+                0,
+                255
+              ],
+              "translucent": [
+                74,
+                48,
+                203
+              ],
+              "opaque": [
+                255,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "echo": {
+          "method": "POST",
+          "path": "/v1/images/edits",
+          "fields": {
+            "model": "product-echo",
+            "prompt": "商品自然融入场景，光影、透视和色调一致，保留商品外观和文字",
+            "size": "2048x1536",
+            "response_format": "b64_json",
+            "strength": "0.420"
+          },
+          "files": [
+            {
+              "name": "image",
+              "size": 12903,
+              "sha256": "d364bd0f29ddf7d74428185b619eaf7fd9b95d089ec6400f6241327753231766"
+            },
+            {
+              "name": "mask_image",
+              "size": 5338,
+              "sha256": "c30f6f8759d3c03bfd26fd52e2475c9999a11c660fdf3d5cd04c20de4603c89a"
+            }
+          ],
+          "responseSha256": "d364bd0f29ddf7d74428185b619eaf7fd9b95d089ec6400f6241327753231766",
+          "fixture": "Loopback capability declaration and image echo, no model inference. The real OpenAIImages adapter sends a multipart request. The endpoint returns the original image part as b64_json."
+        },
+        "sampleCoordinatesAt512x384": {
+          "outside": [
+            32,
+            192
+          ],
+          "padding": [
+            96,
+            192
+          ],
+          "transparent": [
+            160,
+            192
+          ],
+          "translucent": [
+            256,
+            192
+          ],
+          "opaque": [
+            352,
+            192
+          ]
+        },
+        "folder": "nativeBase",
+        "screenshotCenter": [
+          74,
+          48,
+          203
+        ],
+        "files": {
+          "canvas.png": "a0ee0729b6268b26cca22c68d6c6a1e1b949c9c7db868ff9a49ec5a2285b5187",
+          "image.png": "d364bd0f29ddf7d74428185b619eaf7fd9b95d089ec6400f6241327753231766",
+          "mask_image.png": "c30f6f8759d3c03bfd26fd52e2475c9999a11c660fdf3d5cd04c20de4603c89a",
+          "output.png": "d4f2f0795462852000c138a341beeef798f8009f3e90af18dfdd254562e6b43a",
+          "product.png": "82ca93530e626d740850635f4395c121b8345d0a4ec1f610f502522d1afc6d04",
+          "scene.png": "ae1b4bc8061caba064f2e861153450d96419f087b843b40182ea11b3d720db7e",
+          "selection.png": "aa308fccadccd76722dc2b4d9b5f2d823cffa2b5797a4aa1ee819137ccf37294",
+          "setup.png": "ffd169c8c28d0d09db3928c43ece69acc707b5ba6ecaec1c22928e745ff54731"
+        },
+        "mask": {
+          "mode": "L",
+          "bounds": [
+            256,
+            256,
+            1792,
+            1280
+          ],
+          "whitePixels": 1572864
+        }
+      },
+      "head": {
+        "revision": "647477e90f3a6197fb51bb4b70ac439c29a1c74b",
+        "tree": "2da80aba2641016b0da3cbac77ffb3f4ec99c88f",
+        "capturedUtc": "2026-12-31T06:27:08.509692+00:00",
+        "browser": "159.0.8154.113",
+        "inputs": {
+          "scene.png": "ae1b4bc8061caba064f2e861153450d96419f087b843b40182ea11b3d720db7e",
+          "product.png": "82ca93530e626d740850635f4395c121b8345d0a4ec1f610f502522d1afc6d04"
+        },
+        "boxes": [
+          {
+            "x": 256,
+            "y": 255.9999740178757,
+            "width": 1536,
+            "height": 1023.9999740178757
+          }
+        ],
+        "mode": "native_mask",
+        "httpStatus": 202,
+        "placement": "placed",
+        "canvasCenter": [
+          128,
+          0,
+          127
+        ],
+        "samples": {
+          "image.png": {
+            "size": [
+              2048,
+              1536
+            ],
+            "mode": "RGB",
+            "values": {
+              "outside": [
+                0,
+                0,
+                255
+              ],
+              "padding": [
+                0,
+                0,
+                255
+              ],
+              "transparent": [
+                0,
+                0,
+                255
+              ],
+              "translucent": [
+                128,
+                0,
+                127
+              ],
+              "opaque": [
+                255,
+                0,
+                0
+              ]
+            }
+          },
+          "output.png": {
+            "size": [
+              2048,
+              1536
+            ],
+            "mode": "RGBA",
+            "values": {
+              "outside": [
+                0,
+                0,
+                255
+              ],
+              "padding": [
+                0,
+                0,
+                255
+              ],
+              "transparent": [
+                0,
+                0,
+                255
+              ],
+              "translucent": [
+                128,
+                0,
+                127
+              ],
+              "opaque": [
+                255,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "echo": {
+          "method": "POST",
+          "path": "/v1/images/edits",
+          "fields": {
+            "model": "product-echo",
+            "prompt": "商品自然融入场景，光影、透视和色调一致，保留商品外观和文字",
+            "size": "2048x1536",
+            "response_format": "b64_json",
+            "strength": "0.420"
+          },
+          "files": [
+            {
+              "name": "image",
+              "size": 12865,
+              "sha256": "1aa7cc0ba5a595718a31e51c235631172bb0150e14df1db0c8fe6a549d9f97d7"
+            },
+            {
+              "name": "mask_image",
+              "size": 5338,
+              "sha256": "c30f6f8759d3c03bfd26fd52e2475c9999a11c660fdf3d5cd04c20de4603c89a"
+            }
+          ],
+          "responseSha256": "1aa7cc0ba5a595718a31e51c235631172bb0150e14df1db0c8fe6a549d9f97d7",
+          "fixture": "Loopback capability declaration and image echo, no model inference. The real OpenAIImages adapter sends a multipart request. The endpoint returns the original image part as b64_json."
+        },
+        "sampleCoordinatesAt512x384": {
+          "outside": [
+            32,
+            192
+          ],
+          "padding": [
+            96,
+            192
+          ],
+          "transparent": [
+            160,
+            192
+          ],
+          "translucent": [
+            256,
+            192
+          ],
+          "opaque": [
+            352,
+            192
+          ]
+        },
+        "folder": "nativeHead",
+        "screenshotCenter": [
+          128,
+          0,
+          127
+        ],
+        "files": {
+          "canvas.png": "50e8273c0b1686f1cb7e5c61a0f1afe465b2bbfc746a4d8942f144a45f74d5a7",
+          "image.png": "1aa7cc0ba5a595718a31e51c235631172bb0150e14df1db0c8fe6a549d9f97d7",
+          "mask_image.png": "c30f6f8759d3c03bfd26fd52e2475c9999a11c660fdf3d5cd04c20de4603c89a",
+          "output.png": "3e55f579c1da9c06e55173ce3432511660c960071ef5515f229358ddbaf1b0f4",
+          "product.png": "82ca93530e626d740850635f4395c121b8345d0a4ec1f610f502522d1afc6d04",
+          "scene.png": "ae1b4bc8061caba064f2e861153450d96419f087b843b40182ea11b3d720db7e",
+          "selection.png": "1b9177acbe477ae40d04adccf871a51624099613aba1dd6466b991b06ef78c4a",
+          "setup.png": "c6b42f3240517540d5d1ebed4ecd2bb9f2562f3eac5ad8f1ba7cf4e0ad485177"
+        },
+        "mask": {
+          "mode": "L",
+          "bounds": [
+            256,
+            256,
+            1792,
+            1280
+          ],
+          "whitePixels": 1572864
+        }
+      }
+    },
+    "legacy": {
+      "base": {
+        "revision": "34f1f13df46ee35ed16266cfe1f7dd4c54ee8fac",
+        "tree": "828c1251254c74b99afa4a96c9d7b480edca7096",
+        "capturedUtc": "2026-12-31T06:34:21.184804+00:00",
+        "browser": "159.0.8154.113",
+        "inputs": {
+          "scene.png": "cc2b217bc210c42b59968800285942f89b14367f41a57ec6e6cc395f0c3bf189",
+          "product.png": "82ca93530e626d740850635f4395c121b8345d0a4ec1f610f502522d1afc6d04"
+        },
+        "boxes": [
+          {
+            "x": 64,
+            "y": 64,
+            "width": 384,
+            "height": 256
+          }
+        ],
+        "mode": "legacy",
+        "httpStatus": 202,
+        "placement": "placed",
+        "canvasCenter": [
+          74,
+          48,
+          203
+        ],
+        "samples": {
+          "image.png": {
+            "size": [
+              512,
+              384
+            ],
+            "mode": "RGB",
+            "values": {
+              "outside": [
+                0,
+                0,
+                255
+              ],
+              "padding": [
+                0,
+                0,
+                255
+              ],
+              "transparent": [
+                0,
+                0,
+                255
+              ],
+              "translucent": [
+                74,
+                48,
+                203
+              ],
+              "opaque": [
+                255,
+                0,
+                0
+              ]
+            }
+          },
+          "output.png": {
+            "size": [
+              2048,
+              1536
+            ],
+            "mode": "RGBA",
+            "values": {
+              "outside": [
+                0,
+                0,
+                255
+              ],
+              "padding": [
+                0,
+                0,
+                255
+              ],
+              "transparent": [
+                0,
+                0,
+                255
+              ],
+              "translucent": [
+                74,
+                48,
+                203
+              ],
+              "opaque": [
+                255,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "echo": {
+          "method": "POST",
+          "path": "/v1/images/edits",
+          "fields": {
+            "model": "product-echo",
+            "prompt": "商品自然融入场景，光影、透视和色调一致，保留商品外观和文字",
+            "size": "1536x1024",
+            "response_format": "b64_json"
+          },
+          "files": [
+            {
+              "name": "image",
+              "size": 1505,
+              "sha256": "fcb5358c9e101860601d5ae0c1987b941da5d5ab2513bd3edf2af9bcfcdeca8e"
+            }
+          ],
+          "responseSha256": "fcb5358c9e101860601d5ae0c1987b941da5d5ab2513bd3edf2af9bcfcdeca8e",
+          "fixture": "Loopback capability declaration and image echo, no model inference. The real OpenAIImages adapter sends a multipart request. The endpoint returns the original image part as b64_json."
+        },
+        "sampleCoordinatesAt512x384": {
+          "outside": [
+            32,
+            192
+          ],
+          "padding": [
+            96,
+            192
+          ],
+          "transparent": [
+            160,
+            192
+          ],
+          "translucent": [
+            256,
+            192
+          ],
+          "opaque": [
+            352,
+            192
+          ]
+        },
+        "folder": "legacyBase2",
+        "screenshotCenter": [
+          74,
+          48,
+          203
+        ],
+        "files": {
+          "canvas.png": "15c3afbd5bd07efa6c4deb0e5ebea727c66ea34d7eac06fb8cbd80105be329c1",
+          "image.png": "fcb5358c9e101860601d5ae0c1987b941da5d5ab2513bd3edf2af9bcfcdeca8e",
+          "output.png": "93559b3584f9742c8a082c801fb6dfcdfce3f08f2439c502b8324ddf6e3352cf",
+          "product.png": "82ca93530e626d740850635f4395c121b8345d0a4ec1f610f502522d1afc6d04",
+          "scene.png": "cc2b217bc210c42b59968800285942f89b14367f41a57ec6e6cc395f0c3bf189",
+          "selection.png": "d7ae52fc9188eb85b5215f7ce252f2a547a872b86adcb31a1e18f7cac803098b",
+          "setup.png": "af2d2872961be84b05eafd2908ca7bf9e084ec7796a006bd7e75f90f39a1b327"
+        }
+      },
+      "head": {
+        "revision": "647477e90f3a6197fb51bb4b70ac439c29a1c74b",
+        "tree": "2da80aba2641016b0da3cbac77ffb3f4ec99c88f",
+        "capturedUtc": "2026-12-31T06:30:36.859483+00:00",
+        "browser": "159.0.8154.113",
+        "inputs": {
+          "scene.png": "cc2b217bc210c42b59968800285942f89b14367f41a57ec6e6cc395f0c3bf189",
+          "product.png": "82ca93530e626d740850635f4395c121b8345d0a4ec1f610f502522d1afc6d04"
+        },
+        "boxes": [
+          {
+            "x": 64,
+            "y": 64,
+            "width": 384,
+            "height": 256
+          }
+        ],
+        "mode": "legacy",
+        "httpStatus": 202,
+        "placement": "placed",
+        "canvasCenter": [
+          128,
+          0,
+          127
+        ],
+        "samples": {
+          "image.png": {
+            "size": [
+              512,
+              384
+            ],
+            "mode": "RGB",
+            "values": {
+              "outside": [
+                0,
+                0,
+                255
+              ],
+              "padding": [
+                0,
+                0,
+                255
+              ],
+              "transparent": [
+                0,
+                0,
+                255
+              ],
+              "translucent": [
+                128,
+                0,
+                127
+              ],
+              "opaque": [
+                255,
+                0,
+                0
+              ]
+            }
+          },
+          "output.png": {
+            "size": [
+              2048,
+              1536
+            ],
+            "mode": "RGBA",
+            "values": {
+              "outside": [
+                0,
+                0,
+                255
+              ],
+              "padding": [
+                0,
+                0,
+                255
+              ],
+              "transparent": [
+                0,
+                0,
+                255
+              ],
+              "translucent": [
+                128,
+                0,
+                127
+              ],
+              "opaque": [
+                255,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "echo": {
+          "method": "POST",
+          "path": "/v1/images/edits",
+          "fields": {
+            "model": "product-echo",
+            "prompt": "商品自然融入场景，光影、透视和色调一致，保留商品外观和文字",
+            "size": "1536x1024",
+            "response_format": "b64_json"
+          },
+          "files": [
+            {
+              "name": "image",
+              "size": 1494,
+              "sha256": "cfc9cc9c57c15fb44d5b4ace05406632ea48f0d5f68966715b6f7e37ca461e89"
+            }
+          ],
+          "responseSha256": "cfc9cc9c57c15fb44d5b4ace05406632ea48f0d5f68966715b6f7e37ca461e89",
+          "fixture": "Loopback capability declaration and image echo, no model inference. The real OpenAIImages adapter sends a multipart request. The endpoint returns the original image part as b64_json."
+        },
+        "sampleCoordinatesAt512x384": {
+          "outside": [
+            32,
+            192
+          ],
+          "padding": [
+            96,
+            192
+          ],
+          "transparent": [
+            160,
+            192
+          ],
+          "translucent": [
+            256,
+            192
+          ],
+          "opaque": [
+            352,
+            192
+          ]
+        },
+        "folder": "legacyHead",
+        "screenshotCenter": [
+          128,
+          0,
+          127
+        ],
+        "files": {
+          "canvas.png": "5f604721e1f472933986c5d62e01c7cd115c193f49628eb4ab211b0948f9afd6",
+          "image.png": "cfc9cc9c57c15fb44d5b4ace05406632ea48f0d5f68966715b6f7e37ca461e89",
+          "output.png": "a2d23a47e427ac1ae28e78e55589381ab71bd7134dcb82bc871a6951ebb6cc7c",
+          "product.png": "82ca93530e626d740850635f4395c121b8345d0a4ec1f610f502522d1afc6d04",
+          "scene.png": "cc2b217bc210c42b59968800285942f89b14367f41a57ec6e6cc395f0c3bf189",
+          "selection.png": "9b65894c9a9732e68a257abfb355ddadb681121085cf29a976fe9ee51ba6b3ec",
+          "setup.png": "38754b13eb7588438405314702425e046688fa3339a4788beac82108cae6719a"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "OD17/browser/run.py": "7b951b52392ad6df774b8da933ab22b199daa50ff2e9aca936591bfdc1661552",
+    "OD17/browser/fixture.py": "ac95008078a20a7d33088ab5023ea260c5d17124b6099ab15a3ef80cc8e14706",
+    "OD17/browser/capture.mjs": "db97874b3864a04a34478ba4b32ed3c63d19bf9ec0c1bd092c2b90fbb328e628",
+    "OD16/browser/run.py": "5df81de5ce190081f6c2dcd3f3c9f9df14e0954ea399d1ed9de876620c3769cc",
+    "OD12/browser/run.py": "3c55523706f2038fd77a6f5c5479b74d68814b814173c7b3a3624b4f89956ce4"
+  }
+}

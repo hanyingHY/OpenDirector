@@ -1,0 +1,380 @@
+{
+  "base": "34f1f13df46ee35ed16266cfe1f7dd4c54ee8fac",
+  "head": "647477e90f3a6197fb51bb4b70ac439c29a1c74b",
+  "scope": "CPU recipe control, no HTTP. product_replacement through ToolContext.edit with an image echo. Compare the RGB request across 256 8-bit alpha values on each of three blue backgrounds, with native mask on and off. Opaque red source color before applying its alpha. R = A + G, G = round((255 - A) * (255 - sceneAlpha) / 255), B = 255 - A over white.",
+  "probeSha256": "ce20c140982dd6dcaa817ca2510d907d58f33184d6f9e37f9571edd5167a2c59",
+  "runs": [
+    {
+      "revision": "34f1f13df46ee35ed16266cfe1f7dd4c54ee8fac",
+      "pillow": "13.0.0",
+      "rows": [
+        {
+          "sceneAlpha": 255,
+          "native": true,
+          "imageSha256": "03b758e3a4e98ab3d21feaea1d0f864308586532846c4a9d699ea8df86cd996b",
+          "exactMatches": 2,
+          "withinOne": 3,
+          "maxComponentError": 85,
+          "sampleAt128": [
+            74,
+            48,
+            203
+          ],
+          "expectedAt128": [
+            128,
+            0,
+            127
+          ],
+          "endpoints": [
+            [
+              0,
+              0,
+              255
+            ],
+            [
+              255,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "sceneAlpha": 255,
+          "native": false,
+          "imageSha256": "03b758e3a4e98ab3d21feaea1d0f864308586532846c4a9d699ea8df86cd996b",
+          "exactMatches": 2,
+          "withinOne": 3,
+          "maxComponentError": 85,
+          "sampleAt128": [
+            74,
+            48,
+            203
+          ],
+          "expectedAt128": [
+            128,
+            0,
+            127
+          ],
+          "endpoints": [
+            [
+              0,
+              0,
+              255
+            ],
+            [
+              255,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "sceneAlpha": 96,
+          "native": true,
+          "imageSha256": "b2824bdf7f2da1f9c33512305c700b51e2c5d137a7225efae131efc765ee8e4e",
+          "exactMatches": 2,
+          "withinOne": 3,
+          "maxComponentError": 125,
+          "sampleAt128": [
+            178,
+            167,
+            233
+          ],
+          "expectedAt128": [
+            207,
+            79,
+            127
+          ],
+          "endpoints": [
+            [
+              159,
+              159,
+              255
+            ],
+            [
+              255,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "sceneAlpha": 96,
+          "native": false,
+          "imageSha256": "b2824bdf7f2da1f9c33512305c700b51e2c5d137a7225efae131efc765ee8e4e",
+          "exactMatches": 2,
+          "withinOne": 3,
+          "maxComponentError": 125,
+          "sampleAt128": [
+            178,
+            167,
+            233
+          ],
+          "expectedAt128": [
+            207,
+            79,
+            127
+          ],
+          "endpoints": [
+            [
+              159,
+              159,
+              255
+            ],
+            [
+              255,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "sceneAlpha": 0,
+          "native": true,
+          "imageSha256": "c50cf51d69e0acd650bf719da4195cb3257e31ade49e82bc54f6b3d963eac6b9",
+          "exactMatches": 2,
+          "withinOne": 3,
+          "maxComponentError": 149,
+          "sampleAt128": [
+            241,
+            239,
+            251
+          ],
+          "expectedAt128": [
+            255,
+            127,
+            127
+          ],
+          "endpoints": [
+            [
+              255,
+              255,
+              255
+            ],
+            [
+              255,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "sceneAlpha": 0,
+          "native": false,
+          "imageSha256": "c50cf51d69e0acd650bf719da4195cb3257e31ade49e82bc54f6b3d963eac6b9",
+          "exactMatches": 2,
+          "withinOne": 3,
+          "maxComponentError": 149,
+          "sampleAt128": [
+            241,
+            239,
+            251
+          ],
+          "expectedAt128": [
+            255,
+            127,
+            127
+          ],
+          "endpoints": [
+            [
+              255,
+              255,
+              255
+            ],
+            [
+              255,
+              0,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "revision": "647477e90f3a6197fb51bb4b70ac439c29a1c74b",
+      "pillow": "13.0.0",
+      "rows": [
+        {
+          "sceneAlpha": 255,
+          "native": true,
+          "imageSha256": "7612908f750b76b06f1007c320540b219f0d1ea5da0f3c77781c7dd3aa7736b9",
+          "exactMatches": 256,
+          "withinOne": 256,
+          "maxComponentError": 0,
+          "sampleAt128": [
+            128,
+            0,
+            127
+          ],
+          "expectedAt128": [
+            128,
+            0,
+            127
+          ],
+          "endpoints": [
+            [
+              0,
+              0,
+              255
+            ],
+            [
+              255,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "sceneAlpha": 255,
+          "native": false,
+          "imageSha256": "7612908f750b76b06f1007c320540b219f0d1ea5da0f3c77781c7dd3aa7736b9",
+          "exactMatches": 256,
+          "withinOne": 256,
+          "maxComponentError": 0,
+          "sampleAt128": [
+            128,
+            0,
+            127
+          ],
+          "expectedAt128": [
+            128,
+            0,
+            127
+          ],
+          "endpoints": [
+            [
+              0,
+              0,
+              255
+            ],
+            [
+              255,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "sceneAlpha": 96,
+          "native": true,
+          "imageSha256": "4435bb72ebb5e6e652c3066d4913ea673826306d0785283a63c73fdc90577d5a",
+          "exactMatches": 235,
+          "withinOne": 256,
+          "maxComponentError": 1,
+          "sampleAt128": [
+            207,
+            79,
+            127
+          ],
+          "expectedAt128": [
+            207,
+            79,
+            127
+          ],
+          "endpoints": [
+            [
+              159,
+              159,
+              255
+            ],
+            [
+              255,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "sceneAlpha": 96,
+          "native": false,
+          "imageSha256": "4435bb72ebb5e6e652c3066d4913ea673826306d0785283a63c73fdc90577d5a",
+          "exactMatches": 235,
+          "withinOne": 256,
+          "maxComponentError": 1,
+          "sampleAt128": [
+            207,
+            79,
+            127
+          ],
+          "expectedAt128": [
+            207,
+            79,
+            127
+          ],
+          "endpoints": [
+            [
+              159,
+              159,
+              255
+            ],
+            [
+              255,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "sceneAlpha": 0,
+          "native": true,
+          "imageSha256": "55616db27967c3d5d327e115305a6593ffb2684ca4d82dab8910dcc6fae57d8b",
+          "exactMatches": 256,
+          "withinOne": 256,
+          "maxComponentError": 0,
+          "sampleAt128": [
+            255,
+            127,
+            127
+          ],
+          "expectedAt128": [
+            255,
+            127,
+            127
+          ],
+          "endpoints": [
+            [
+              255,
+              255,
+              255
+            ],
+            [
+              255,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "sceneAlpha": 0,
+          "native": false,
+          "imageSha256": "55616db27967c3d5d327e115305a6593ffb2684ca4d82dab8910dcc6fae57d8b",
+          "exactMatches": 256,
+          "withinOne": 256,
+          "maxComponentError": 0,
+          "sampleAt128": [
+            255,
+            127,
+            127
+          ],
+          "expectedAt128": [
+            255,
+            127,
+            127
+          ],
+          "endpoints": [
+            [
+              255,
+              255,
+              255
+            ],
+            [
+              255,
+              0,
+              0
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
