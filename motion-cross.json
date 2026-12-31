@@ -1,0 +1,307 @@
+{
+  "checkedAt": "2026-12-31T13:05:19+08:00",
+  "base": "23dd72ef647dd2ec00561cc7624f5f93b439f112",
+  "productionRevision": "1ce999a1682b9b4f9070860aa53587b47e24e7ec",
+  "module": "packages/core/src/opendirector/media/processing.py",
+  "moduleSha256": "aeb6b4cf098873d8e34e01a603aaa120856a7eabdbf4aa33240dd9e6a916761b",
+  "scope": "Windows CPU FFmpeg commands from interpolate and frames_of. Each build creates its source, encodes both outputs and decodes each to RGB24 PNG. Independent of pytest.",
+  "fixture": "A white 4 px bar steps left by 8 px per input frame when cropped. It jumps from x=48..51 to x=40..43 over source frames 2 to 3. A full red last frame follows the blue background.",
+  "probe": {
+    "greenXY": [
+      46,
+      32
+    ],
+    "lastRgbXY": [
+      48,
+      32
+    ],
+    "frameIndices": "zero-based",
+    "window": "first second",
+    "thresholdExclusive": 200,
+    "pillow": "13.0.0"
+  },
+  "commands": {
+    "source": [
+      "ffmpeg",
+      "-nostdin",
+      "-v",
+      "error",
+      "-f",
+      "lavfi",
+      "-i",
+      "color=blue:size=160x64:rate={source_fps}:duration=2",
+      "-f",
+      "lavfi",
+      "-i",
+      "sine=duration={audio_seconds}",
+      "-vf",
+      "drawbox=x=64:w=4:color=white:t=fill,crop=96:64:x=8*n:y=0,drawbox=color=red:t=fill:enable='eq(n,{last_frame})'",
+      "-c:v",
+      "libx264",
+      "-c:a",
+      "aac",
+      "clip.mp4"
+    ],
+    "convert": [
+      "ffmpeg",
+      "-v",
+      "error",
+      "-y",
+      "-i",
+      "clip.mp4",
+      "-vf",
+      "{filter_graph}",
+      "-c:v",
+      "libx264",
+      "-preset",
+      "medium",
+      "-crf",
+      "18",
+      "-c:a",
+      "copy",
+      "-movflags",
+      "+faststart",
+      "{name}.mp4"
+    ],
+    "decode": [
+      "ffmpeg",
+      "-v",
+      "error",
+      "-y",
+      "-i",
+      "{name}.mp4",
+      "-vf",
+      "format=rgb24",
+      "-fps_mode",
+      "passthrough",
+      "-compression_level",
+      "1",
+      "{name}/%05d.png"
+    ],
+    "filter_graph": {
+      "candidate": "split[time][video];[time]fps={fps}:round=up[clock];[video]tpad=stop_mode=clone:stop=2,minterpolate=fps={fps}:mi_mode=mci:mc_mode=aobmc:vsbmc=1[motion];[motion][clock]blend=shortest=1",
+      "swapped": "split[time][video];[time]fps={fps}:round=up[clock];[video]tpad=stop_mode=clone:stop=2,minterpolate=fps={fps}:mi_mode=mci:mc_mode=aobmc:vsbmc=1[motion];[clock][motion]blend=shortest=1"
+    }
+  },
+  "runs": [
+    {
+      "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev",
+      "libavfilter": "libavfilter    12.  1.102 / 12.  1.102",
+      "exeSha256": "589e50b766d251afdf181dd664d40bd94407e200b019989fd7468c7d118a28d0",
+      "cases": [
+        {
+          "parameters": {
+            "source_fps": 8,
+            "fps": 30,
+            "audio_seconds": 1.5,
+            "last_frame": 15
+          },
+          "clip": {
+            "mp4Sha256": "33a8a4965ab325244e1d59217c189af7dbe6f68fb69b1dd5e30ce7b175cc1957",
+            "frames": 16,
+            "lastRgb": [
+              253,
+              0,
+              0
+            ],
+            "greenMaxAll": 0,
+            "greenMaxFirstSecond": 0,
+            "greenMaxAtFirstSecond": "all first-second frames",
+            "framesAbove200FirstSecond": []
+          },
+          "candidate": {
+            "mp4Sha256": "f6213e69b32877f70ffe132e424ec3f3f4eca14d7ed455646b1eae25b03665d7",
+            "frames": 60,
+            "lastRgb": [
+              253,
+              0,
+              0
+            ],
+            "greenMaxAll": 255,
+            "greenMaxFirstSecond": 255,
+            "greenMaxAtFirstSecond": [
+              9
+            ],
+            "framesAbove200FirstSecond": [
+              9
+            ]
+          },
+          "swapped": {
+            "mp4Sha256": "e7daacb78e652a26fd9fc37a6751f30b0687a6e374af2b62e6a561e803122d94",
+            "frames": 60,
+            "lastRgb": [
+              253,
+              0,
+              0
+            ],
+            "greenMaxAll": 0,
+            "greenMaxFirstSecond": 0,
+            "greenMaxAtFirstSecond": "all first-second frames",
+            "framesAbove200FirstSecond": []
+          }
+        },
+        {
+          "parameters": {
+            "source_fps": 24,
+            "fps": 60,
+            "audio_seconds": 2.5,
+            "last_frame": 47
+          },
+          "clip": {
+            "mp4Sha256": "2dac8d09ebdeee8aacc538c5d6345795e6728447bad7cf709fb06a745e445897",
+            "frames": 48,
+            "lastRgb": [
+              253,
+              0,
+              0
+            ],
+            "greenMaxAll": 0,
+            "greenMaxFirstSecond": 0,
+            "greenMaxAtFirstSecond": "all first-second frames",
+            "framesAbove200FirstSecond": []
+          },
+          "candidate": {
+            "mp4Sha256": "e58e1e8225b6ee7ce582ce9d22f187578adc16451af50076cdb68d2e39eb2b5a",
+            "frames": 120,
+            "lastRgb": [
+              253,
+              0,
+              0
+            ],
+            "greenMaxAll": 248,
+            "greenMaxFirstSecond": 248,
+            "greenMaxAtFirstSecond": [
+              6
+            ],
+            "framesAbove200FirstSecond": [
+              6
+            ]
+          },
+          "swapped": {
+            "mp4Sha256": "7db86677145e3212255378b5c016f11ebf4e9610077ce799ce706a8045f7b82f",
+            "frames": 120,
+            "lastRgb": [
+              253,
+              0,
+              0
+            ],
+            "greenMaxAll": 0,
+            "greenMaxFirstSecond": 0,
+            "greenMaxAtFirstSecond": "all first-second frames",
+            "framesAbove200FirstSecond": []
+          }
+        }
+      ]
+    },
+    {
+      "ffmpeg": "ffmpeg version 7.1-essentials_build-www.gyan.dev",
+      "libavfilter": "libavfilter    10.  4.100 / 10.  4.100",
+      "exeSha256": "2ce797a0f88d7f067180338fb227f7b1928ea727bd9a4d7a1d022f7c52af71a3",
+      "cases": [
+        {
+          "parameters": {
+            "source_fps": 8,
+            "fps": 30,
+            "audio_seconds": 1.5,
+            "last_frame": 15
+          },
+          "clip": {
+            "mp4Sha256": "7df88a16b2449ad2dcd018eb16ca54dd5a438a20be3f1a51ed0cc1ba56319fe4",
+            "frames": 16,
+            "lastRgb": [
+              253,
+              0,
+              0
+            ],
+            "greenMaxAll": 0,
+            "greenMaxFirstSecond": 0,
+            "greenMaxAtFirstSecond": "all first-second frames",
+            "framesAbove200FirstSecond": []
+          },
+          "candidate": {
+            "mp4Sha256": "035fffed6fd8045fb815ddb6f79c3c323f467349f433b9c716dc68cf333b852e",
+            "frames": 60,
+            "lastRgb": [
+              253,
+              0,
+              0
+            ],
+            "greenMaxAll": 255,
+            "greenMaxFirstSecond": 255,
+            "greenMaxAtFirstSecond": [
+              9
+            ],
+            "framesAbove200FirstSecond": [
+              9
+            ]
+          },
+          "swapped": {
+            "mp4Sha256": "3dd1c7eec06ed0fca3bf51e3f3cd7fa8de6f180a86aa59d2afd1d4acdb332d13",
+            "frames": 60,
+            "lastRgb": [
+              253,
+              0,
+              0
+            ],
+            "greenMaxAll": 0,
+            "greenMaxFirstSecond": 0,
+            "greenMaxAtFirstSecond": "all first-second frames",
+            "framesAbove200FirstSecond": []
+          }
+        },
+        {
+          "parameters": {
+            "source_fps": 24,
+            "fps": 60,
+            "audio_seconds": 2.5,
+            "last_frame": 47
+          },
+          "clip": {
+            "mp4Sha256": "e63d68fd0a5338f65c3465b9e353e0e89b6061b06a8e85ffb8c1bbf1a8014310",
+            "frames": 48,
+            "lastRgb": [
+              253,
+              0,
+              0
+            ],
+            "greenMaxAll": 0,
+            "greenMaxFirstSecond": 0,
+            "greenMaxAtFirstSecond": "all first-second frames",
+            "framesAbove200FirstSecond": []
+          },
+          "candidate": {
+            "mp4Sha256": "52394021c6c314f720d880d68dd1f291c293b9ef6fc05f0e31bc42cafeb51992",
+            "frames": 120,
+            "lastRgb": [
+              253,
+              0,
+              0
+            ],
+            "greenMaxAll": 248,
+            "greenMaxFirstSecond": 248,
+            "greenMaxAtFirstSecond": [
+              6
+            ],
+            "framesAbove200FirstSecond": [
+              6
+            ]
+          },
+          "swapped": {
+            "mp4Sha256": "b3aee42d82a4627f9fa254c5f95597de506a028ca7aec13a54b347d77db5ad44",
+            "frames": 120,
+            "lastRgb": [
+              253,
+              0,
+              0
+            ],
+            "greenMaxAll": 0,
+            "greenMaxFirstSecond": 0,
+            "greenMaxAtFirstSecond": "all first-second frames",
+            "framesAbove200FirstSecond": []
+          }
+        }
+      ]
+    }
+  ],
+  "finishedAt": "2026-12-31T13:05:38+08:00"
+}

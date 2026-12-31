@@ -1,12 +1,12 @@
 {
-  "base": "23dd72ef647dd2ec00561cc7624f5f93b439f112",
-  "head": "1ce999a1682b9b4f9070860aa53587b47e24e7ec",
-  "diffSha256": "f1cf3134c9f8ee15bc39be262f3e08a2a9df4d175a2bf198439b047d6d47e233",
+  "base": "34f1f13df46ee35ed16266cfe1f7dd4c54ee8fac",
+  "head": "716bef1e62fd44d9548d7447715ca8d874cba0c8",
+  "diffSha256": "5323fe4f00f6efd7cb17a4cdfbafa49d360caa944cff99c2c3ba2f02b22e2aec",
   "method": "Chrome with the isolated creation server, empty model list, CPU FFmpeg. Play the downloaded output to the end and separately hover over the output node until the canvas video ends. Measure center RGB on the canvas and on FFmpeg RGB24 frames. Hash the ordered list of AAC packet timestamps, durations and payload SHA-256 values.",
   "before": {
-    "revision": "23dd72ef647dd2ec00561cc7624f5f93b439f112",
-    "tree": "0f624dd5d08e8caaab210c3617fb6be67482ce54",
-    "captured_utc": "2026-12-31T03:32:08.887378+00:00",
+    "revision": "34f1f13df46ee35ed16266cfe1f7dd4c54ee8fac",
+    "tree": "828c1251254c74b99afa4a96c9d7b480edca7096",
+    "captured_utc": "2026-12-31T05:21:15.141890+00:00",
     "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
     "browser": "159.0.8154.113",
     "sourceCommand": [
@@ -489,12 +489,13 @@
       ],
       "redFramesZeroBased": []
     },
-    "screenshotSha256": "f19c5eb1af936f9637b6c4767f15e7c788f8466c68fed99534701a12803df503"
+    "screenshotSha256": "2a89ba197c57dcce8382d13b49d62075326e5b686b188f06c896eb2ee82aba13",
+    "captureNote": "The launcher timed out while the browser fixture was running. capture.json and screenshots completed. Media checks were performed separately on the saved files."
   },
   "after": {
-    "revision": "1ce999a1682b9b4f9070860aa53587b47e24e7ec",
-    "tree": "33332e1795c26112787523a4f1e19c0f841df74b",
-    "captured_utc": "2026-12-31T03:32:50.770057+00:00",
+    "revision": "716bef1e62fd44d9548d7447715ca8d874cba0c8",
+    "tree": "310420fd661b4d2fc0eca210ac4870e453dfff05",
+    "captured_utc": "2026-12-31T05:30:56.574362+00:00",
     "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
     "browser": "159.0.8154.113",
     "sourceCommand": [
@@ -1018,6 +1019,34 @@
         59
       ]
     },
-    "screenshotSha256": "6c86870aa7ff447a20bc059df045fd1ca5155c78c7820a9117a39d9f29ca3c51"
+    "screenshotSha256": "1ff5d814a115172a5f1df583154610c53bc9b5dad6be7cb7b2338d17e25f4c83"
+  },
+  "integrated": {
+    "tree": "e3f4813552a2ece1a071bd1645e11a595ea2cf51",
+    "playback": {
+      "sha256": "e4740abf7beb09c58171b5443221297e9843ad17e403657de54fecf9c3928d28",
+      "width": 320,
+      "height": 180,
+      "start": 0,
+      "end": 2,
+      "duration": 2,
+      "totalFrames": 60,
+      "droppedFrames": 0,
+      "ended": true,
+      "error": null
+    },
+    "canvasEnd": {
+      "time": 2,
+      "duration": 2,
+      "ended": true,
+      "rgb": [
+        254,
+        0,
+        0
+      ]
+    },
+    "inputSha256": "32bb0532c80bd715ba82bb434a6a544b3364e4ccd81e203c4298e000e9707ae4",
+    "status": "succeeded",
+    "method": "Local git merge-tree of the target and candidate. Its diff from the target is byte-identical to the PR diff."
   }
 }

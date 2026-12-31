@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-31T11:24:11+08:00",
+  "checkedAt": "2026-12-31T13:39:24+08:00",
   "base": "23dd72ef647dd2ec00561cc7624f5f93b439f112",
-  "head": "1ce999a1682b9b4f9070860aa53587b47e24e7ec",
+  "head": "716bef1e62fd44d9548d7447715ca8d874cba0c8",
   "module": "packages/core/src/opendirector/media/processing.py",
   "moduleSha256": "aeb6b4cf098873d8e34e01a603aaa120856a7eabdbf4aa33240dd9e6a916761b",
   "reference": "research/media-1231/od15/ffmpeg-9.0.2.json",
@@ -982,5 +982,7 @@
       }
     }
   ],
-  "scriptSha256": "577dbb452945ad33554d50596118dcb46e3b21c06f744848aeea1f833d058229"
+  "scriptSha256": "577dbb452945ad33554d50596118dcb46e3b21c06f744848aeea1f833d058229",
+  "reviewTarget": "34f1f13df46ee35ed16266cfe1f7dd4c54ee8fac",
+  "referenceNote": "The original measurements use the common ancestor as reference. Its processing.py blob equals the target blob. The runner redirected only the output path for this repetition."
 }
